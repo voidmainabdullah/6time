@@ -1,0 +1,5 @@
+chat: answer after 1076 ms (connection closed after 1529 ms), 1 model calls (other), 1 database calls, ends applied
+question: answer after 3305 ms (connection closed after 3305 ms), 2 model calls (classify, other), 35 database calls, ends applied
+field: answer after 4740 ms (connection closed after 4740 ms), 3 model calls (classify, plan, judge), 39 database calls, ends awaiting_approval
+fields: answer after 4716 ms (connection closed after 4716 ms), 3 model calls (classify, plan, judge), 39 database calls, ends awaiting_approval
+build: answer after 4718 ms (connection closed after 4718 ms), 3 model calls (classify, plan, judge), 39 database calls, ends awaiting_approval

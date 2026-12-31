@@ -1,0 +1,167 @@
+app,toolkit,documented,nondeprecated,deprecated,expanded_only_uncertain,mock_reads,mock_approved_writes,policy_blocked,protected_field_refused,missing_public_schema,other_fixture_gaps,live_provider_verified,source
+21RISK,_21risk,8,8,0,0,2,0,6,0,0,0,No,https://docs.composio.dev/toolkits/_21risk
+ActiveCampaign,active_campaign,511,511,0,0,230,169,88,1,23,0,No,https://docs.composio.dev/toolkits/active_campaign
+Acuity Scheduling,acuity_scheduling,36,36,0,0,16,9,4,0,7,0,No,https://docs.composio.dev/toolkits/acuity_scheduling
+Adobe Acrobat Sign,adobe_acrobat_sign,168,168,0,0,7,1,160,0,0,0,No,https://docs.composio.dev/toolkits/adobe_acrobat_sign
+Aircall,aircall,49,49,0,0,17,3,29,0,0,0,No,https://docs.composio.dev/toolkits/aircall
+airSlate SignNow,sign_now,333,317,16,0,81,169,57,0,10,0,No,https://docs.composio.dev/toolkits/sign_now
+Airtable,airtable,28,26,2,0,6,4,14,0,2,0,No,https://docs.composio.dev/toolkits/airtable
+Amplitude,amplitude,54,54,0,0,26,20,6,0,2,0,No,https://docs.composio.dev/toolkits/amplitude
+Apollo.io,apollo,80,80,0,0,3,3,74,0,0,0,No,https://docs.composio.dev/toolkits/apollo
+Asana,asana,247,247,0,0,117,90,39,0,1,0,No,https://docs.composio.dev/toolkits/asana
+Attio,attio,114,105,9,0,43,46,12,0,4,0,No,https://docs.composio.dev/toolkits/attio
+Avoma,avoma,16,16,0,0,9,0,7,0,0,0,No,https://docs.composio.dev/toolkits/avoma
+Better Proposals,better_proposals,23,23,0,0,16,3,1,0,3,0,No,https://docs.composio.dev/toolkits/better_proposals
+BigCommerce,bigcommerce,532,532,0,0,177,221,113,1,20,0,No,https://docs.composio.dev/toolkits/bigcommerce
+Bigin,zoho_bigin,54,54,0,0,20,21,9,0,4,0,No,https://docs.composio.dev/toolkits/zoho_bigin
+BigQuery,googlebigquery,179,179,0,0,76,78,25,0,0,0,No,https://docs.composio.dev/toolkits/googlebigquery
+Box,box,286,284,2,0,12,4,268,0,0,0,No,https://docs.composio.dev/toolkits/box
+Brevo,brevo,62,62,0,0,27,23,7,0,5,0,No,https://docs.composio.dev/toolkits/brevo
+Cal.com,cal,177,170,7,0,57,62,36,0,15,0,No,https://docs.composio.dev/toolkits/cal
+Calendly,calendly,57,53,4,0,33,12,7,0,1,0,No,https://docs.composio.dev/toolkits/calendly
+CallPage,callpage,26,26,0,0,9,13,3,0,1,0,No,https://docs.composio.dev/toolkits/callpage
+CallRail,callrail,65,65,0,0,14,2,49,0,0,0,No,https://docs.composio.dev/toolkits/callrail
+ChartMogul,chartmogul,121,121,0,109,56,45,19,0,1,0,No,https://docs.composio.dev/toolkits/chartmogul
+Clay,clay,15,15,0,0,0,0,12,0,2,1,No,https://docs.composio.dev/toolkits/clay
+ClickFunnels,clickfunnels,476,476,0,0,217,185,71,0,3,0,No,https://docs.composio.dev/toolkits/clickfunnels
+ClickMeeting,clickmeeting,39,39,0,0,10,7,7,9,5,1,No,https://docs.composio.dev/toolkits/clickmeeting
+ClickSend,clicksend,166,166,0,0,1,1,162,0,0,2,No,https://docs.composio.dev/toolkits/clicksend
+ClickUp,clickup,165,163,2,0,61,69,31,0,2,0,No,https://docs.composio.dev/toolkits/clickup
+Close,close,75,75,0,0,37,24,10,0,4,0,No,https://docs.composio.dev/toolkits/close
+Constant Contact,constant_contact,99,99,0,0,49,34,13,0,3,0,No,https://docs.composio.dev/toolkits/constant_contact
+Conveyor,conveyor,25,25,0,0,2,0,23,0,0,0,No,https://docs.composio.dev/toolkits/conveyor
+Copper,copper,65,65,0,0,22,24,13,0,6,0,No,https://docs.composio.dev/toolkits/copper
+Crisp,crisp,12,12,0,0,4,0,0,7,1,0,No,https://docs.composio.dev/toolkits/crisp
+Crunchbase,crunchbase,7,7,0,0,0,1,6,0,0,0,No,https://docs.composio.dev/toolkits/crunchbase
+Crustdata,crustdata,15,15,0,0,6,8,1,0,0,0,No,https://docs.composio.dev/toolkits/crustdata
+Customer.io,customerio,46,45,1,0,22,12,1,0,10,0,No,https://docs.composio.dev/toolkits/customerio
+Databricks,databricks,427,410,17,0,15,255,127,1,12,0,No,https://docs.composio.dev/toolkits/databricks
+Demio,demio,6,6,0,0,4,2,0,0,0,0,No,https://docs.composio.dev/toolkits/demio
+Dialpad,dialpad,394,394,0,0,12,2,379,0,1,0,No,https://docs.composio.dev/toolkits/dialpad
+DocuSign,docusign,338,335,3,0,119,120,83,0,5,8,No,https://docs.composio.dev/toolkits/docusign
+Dropbox,dropbox,178,175,3,0,7,3,165,0,0,0,No,https://docs.composio.dev/toolkits/dropbox
+Dropbox Sign,dropbox_sign,56,56,0,0,18,28,8,0,2,0,No,https://docs.composio.dev/toolkits/dropbox_sign
+Dropcontact,dropcontact,7,7,0,0,1,1,5,0,0,0,No,https://docs.composio.dev/toolkits/dropcontact
+Dynamics 365 Business Central,microsoft_dynamics_365_business_central,298,298,0,0,111,133,54,0,0,0,No,https://docs.composio.dev/toolkits/microsoft_dynamics_365_business_central
+Dynamics 365 Sales,dynamics365,120,120,0,0,33,63,22,0,2,0,No,https://docs.composio.dev/toolkits/dynamics365
+Enigma,enigma,19,19,0,0,1,3,15,0,0,0,No,https://docs.composio.dev/toolkits/enigma
+Eventbrite,eventbrite,95,95,0,0,53,34,6,0,2,0,No,https://docs.composio.dev/toolkits/eventbrite
+Facebook Pages and Messenger,facebook,146,141,5,0,3,1,137,0,0,0,No,https://docs.composio.dev/toolkits/facebook
+Fathom,fathom,10,10,0,0,3,0,7,0,0,0,No,https://docs.composio.dev/toolkits/fathom
+Fillout,fillout_forms,40,40,0,0,8,17,13,0,2,0,No,https://docs.composio.dev/toolkits/fillout_forms
+Fireflies.ai,fireflies,26,26,0,0,5,1,20,0,0,0,No,https://docs.composio.dev/toolkits/fireflies
+folk,folk,97,97,0,0,34,37,24,0,2,0,No,https://docs.composio.dev/toolkits/folk
+FreshBooks,freshbooks,10,10,0,0,5,2,1,1,1,0,No,https://docs.composio.dev/toolkits/freshbooks
+Freshdesk,freshdesk,184,184,0,0,53,79,36,0,15,1,No,https://docs.composio.dev/toolkits/freshdesk
+Freshsales,freshsales,104,104,0,0,33,48,20,0,3,0,No,https://docs.composio.dev/toolkits/freshsales
+Front,front,180,180,0,0,73,74,26,0,7,0,No,https://docs.composio.dev/toolkits/front
+FullEnrich,fullenrich,24,24,0,0,0,1,21,0,1,1,No,https://docs.composio.dev/toolkits/fullenrich
+Gainsight,gainsight_mcp,20,20,0,0,5,0,15,0,0,0,No,https://docs.composio.dev/toolkits/gainsight_mcp
+Gmail,gmail,63,61,2,0,24,18,18,0,1,0,No,https://docs.composio.dev/toolkits/gmail
+GoHighLevel,highlevel_location,555,554,1,0,8,427,96,5,18,0,No,https://docs.composio.dev/toolkits/highlevel_location
+Gong,gong,58,57,1,0,7,0,50,0,0,0,No,https://docs.composio.dev/toolkits/gong
+Google Address Validation,google_address_validation,2,2,0,0,0,1,1,0,0,0,No,https://docs.composio.dev/toolkits/google_address_validation
+Google Ads,googleads,78,78,0,0,18,54,6,0,0,0,No,https://docs.composio.dev/toolkits/googleads
+Google Analytics,google_analytics,84,82,2,0,47,29,6,0,0,0,No,https://docs.composio.dev/toolkits/google_analytics
+Google Calendar,googlecalendar,50,47,3,0,17,21,7,0,2,0,No,https://docs.composio.dev/toolkits/googlecalendar
+Google Chat,google_chat,46,46,0,0,21,19,6,0,0,0,No,https://docs.composio.dev/toolkits/google_chat
+Google Contacts,googlecontacts,25,25,0,0,11,7,6,0,1,0,No,https://docs.composio.dev/toolkits/googlecontacts
+Google Docs,googledocs,48,46,2,0,5,8,33,0,0,0,No,https://docs.composio.dev/toolkits/googledocs
+Google Drive,googledrive,105,92,13,0,11,5,76,0,0,0,No,https://docs.composio.dev/toolkits/googledrive
+Google Forms,googleforms,10,10,0,0,4,4,2,0,0,0,No,https://docs.composio.dev/toolkits/googleforms
+Google Meet,googlemeet,25,25,0,0,18,2,5,0,0,0,No,https://docs.composio.dev/toolkits/googlemeet
+Google Sheets,googlesheets,58,50,8,0,9,4,37,0,0,0,No,https://docs.composio.dev/toolkits/googlesheets
+Google Slides,googleslides,8,7,1,0,2,3,2,0,0,0,No,https://docs.composio.dev/toolkits/googleslides
+Google Tasks,googletasks,18,16,2,0,5,8,3,0,0,0,No,https://docs.composio.dev/toolkits/googletasks
+HubSpot,hubspot,356,355,1,0,158,115,75,0,7,0,No,https://docs.composio.dev/toolkits/hubspot
+Hunter,hunter,39,39,0,0,2,4,33,0,0,0,No,https://docs.composio.dev/toolkits/hunter
+IdentityCheck,identitycheck,11,11,0,0,1,1,9,0,0,0,No,https://docs.composio.dev/toolkits/identitycheck
+Instagram Business,instagram,61,54,7,0,4,1,49,0,0,0,No,https://docs.composio.dev/toolkits/instagram
+Instantly,instantly,123,121,2,0,44,51,16,0,8,2,No,https://docs.composio.dev/toolkits/instantly
+Intercom,intercom,267,267,0,0,96,114,37,0,18,2,No,https://docs.composio.dev/toolkits/intercom
+Jira,jira,172,167,5,0,95,42,18,0,12,0,No,https://docs.composio.dev/toolkits/jira
+Jotform,jotform,34,34,0,0,16,9,4,1,4,0,No,https://docs.composio.dev/toolkits/jotform
+Kickbox,kickbox,2,2,0,0,0,2,0,0,0,0,No,https://docs.composio.dev/toolkits/kickbox
+Klaviyo,klaviyo,443,389,54,0,175,138,74,1,0,1,No,https://docs.composio.dev/toolkits/klaviyo
+Leadfeeder,leadfeeder,6,6,0,0,5,0,0,0,1,0,No,https://docs.composio.dev/toolkits/leadfeeder
+LeadIQ,leadiq,9,9,0,0,0,1,4,0,3,1,No,https://docs.composio.dev/toolkits/leadiq
+lemlist,lemlist,66,66,0,0,29,26,3,0,8,0,No,https://docs.composio.dev/toolkits/lemlist
+Linear,linear,48,47,1,0,18,20,7,0,2,0,No,https://docs.composio.dev/toolkits/linear
+LinkedIn,linkedin,31,31,0,0,1,0,27,0,2,1,No,https://docs.composio.dev/toolkits/linkedin
+LinkedIn Ads,linkedin_ads,28,28,0,0,21,6,0,0,1,0,No,https://docs.composio.dev/toolkits/linkedin_ads
+LiveChat,livechat,111,111,0,0,30,52,19,1,9,0,No,https://docs.composio.dev/toolkits/livechat
+Lusha,lusha,67,67,0,0,0,0,64,0,1,2,No,https://docs.composio.dev/toolkits/lusha
+Mailchimp,mailchimp,315,312,3,0,138,112,56,0,6,0,No,https://docs.composio.dev/toolkits/mailchimp
+Make,make,66,66,0,0,33,13,5,0,15,0,No,https://docs.composio.dev/toolkits/make
+MeetGeek,meetgeek,12,12,0,0,6,0,6,0,0,0,No,https://docs.composio.dev/toolkits/meetgeek
+Meta Lead Ads,metaads,311,309,2,0,170,111,28,0,0,0,No,https://docs.composio.dev/toolkits/metaads
+Metabase,metabase,211,206,5,0,64,97,19,0,26,0,No,https://docs.composio.dev/toolkits/metabase
+Microsoft Advertising,microsoft_advertising,14,14,0,0,5,7,2,0,0,0,No,https://docs.composio.dev/toolkits/microsoft_advertising
+Microsoft Bookings,microsoft_bookings,35,35,0,0,14,15,6,0,0,0,No,https://docs.composio.dev/toolkits/microsoft_bookings
+Microsoft Excel,excel,125,125,0,0,24,6,95,0,0,0,No,https://docs.composio.dev/toolkits/excel
+Microsoft Outlook,outlook,336,317,19,0,132,130,54,0,1,0,No,https://docs.composio.dev/toolkits/outlook
+Microsoft Planner,microsoft_planner,46,46,0,0,20,19,5,0,2,0,No,https://docs.composio.dev/toolkits/microsoft_planner
+Microsoft Teams,microsoft_teams,394,378,16,0,170,168,35,3,2,0,No,https://docs.composio.dev/toolkits/microsoft_teams
+Microsoft To Do,microsoft_todo,25,25,0,0,9,11,4,0,1,0,No,https://docs.composio.dev/toolkits/microsoft_todo
+Microsoft Word,microsoft_word,23,22,1,0,5,4,13,0,0,0,No,https://docs.composio.dev/toolkits/microsoft_word
+Mixpanel,mixpanel,107,100,7,0,20,43,20,15,1,1,No,https://docs.composio.dev/toolkits/mixpanel
+monday.com,monday,126,122,4,0,19,71,23,0,9,0,No,https://docs.composio.dev/toolkits/monday
+NetSuite,netsuite,86,85,1,0,32,34,16,0,3,0,No,https://docs.composio.dev/toolkits/netsuite
+Notion,notion,62,59,3,0,23,31,4,0,1,0,No,https://docs.composio.dev/toolkits/notion
+OneDrive,one_drive,103,101,2,0,12,4,85,0,0,0,No,https://docs.composio.dev/toolkits/one_drive
+Otter.ai,otter_ai_mcp,3,3,0,0,2,0,0,0,1,0,No,https://docs.composio.dev/toolkits/otter_ai_mcp
+PandaDoc,pandadoc,111,111,0,0,45,49,12,0,3,2,No,https://docs.composio.dev/toolkits/pandadoc
+PayPal,paypal,81,81,0,0,6,1,74,0,0,0,No,https://docs.composio.dev/toolkits/paypal
+Pipedrive,pipedrive,408,405,3,0,184,136,69,0,16,0,No,https://docs.composio.dev/toolkits/pipedrive
+PostHog,posthog,690,686,4,0,306,269,105,4,2,0,No,https://docs.composio.dev/toolkits/posthog
+Postmark,postmark,64,64,0,0,32,18,10,0,4,0,No,https://docs.composio.dev/toolkits/postmark
+Power BI,microsoft_power_bi,279,279,0,0,112,112,39,1,12,3,No,https://docs.composio.dev/toolkits/microsoft_power_bi
+PowerPoint,microsoft_powerpoint,30,28,2,0,6,5,16,0,1,0,No,https://docs.composio.dev/toolkits/microsoft_powerpoint
+PredictLeads,predict_leads,11,11,0,0,7,3,0,0,1,0,No,https://docs.composio.dev/toolkits/predict_leads
+QuickBooks,quickbooks,219,219,0,58,91,93,33,0,2,0,No,https://docs.composio.dev/toolkits/quickbooks
+Razorpay,razorpay,42,42,0,0,8,1,33,0,0,0,No,https://docs.composio.dev/toolkits/razorpay
+RealPhoneValidation,realphonevalidation,10,10,0,0,0,1,9,0,0,0,No,https://docs.composio.dev/toolkits/realphonevalidation
+Reply.io,reply_io,36,36,0,0,14,10,8,0,4,0,No,https://docs.composio.dev/toolkits/reply_io
+Resend,resend,113,113,0,0,48,43,20,0,2,0,No,https://docs.composio.dev/toolkits/resend
+RingCentral,ring_central,803,773,30,0,9,0,762,0,0,2,No,https://docs.composio.dev/toolkits/ring_central
+Salesforce,salesforce,595,556,39,0,268,173,83,0,32,0,No,https://docs.composio.dev/toolkits/salesforce
+Salesforce Data 360,salesforce_data_360,424,424,0,0,184,152,75,0,13,0,No,https://docs.composio.dev/toolkits/salesforce_data_360
+Salesforce Service Cloud,salesforce_service_cloud,24,22,2,0,3,10,4,1,4,0,No,https://docs.composio.dev/toolkits/salesforce_service_cloud
+SAP S/4HANA,sap_s4hana,552,535,17,0,0,534,1,0,0,0,No,https://docs.composio.dev/toolkits/sap_s4hana
+SavvyCal,savvycal,22,22,0,0,11,8,2,0,1,0,No,https://docs.composio.dev/toolkits/savvycal
+Segment,segment,17,17,0,0,5,9,3,0,0,0,No,https://docs.composio.dev/toolkits/segment
+SendGrid,sendgrid,364,359,5,0,111,138,68,3,39,0,No,https://docs.composio.dev/toolkits/sendgrid
+SharePoint,sharepoint_graph,190,189,1,0,19,5,165,0,0,0,No,https://docs.composio.dev/toolkits/sharepoint_graph
+Shopify,shopify,478,386,92,0,139,161,52,6,28,0,No,https://docs.composio.dev/toolkits/shopify
+Slack,slack,176,167,9,0,59,80,19,0,9,0,No,https://docs.composio.dev/toolkits/slack
+Smartlead,smartlead,51,51,0,0,29,13,3,1,5,0,No,https://docs.composio.dev/toolkits/smartlead
+Snowflake,snowflake,409,408,1,0,121,216,63,0,8,0,No,https://docs.composio.dev/toolkits/snowflake
+Square,square,122,122,0,0,6,0,115,0,1,0,No,https://docs.composio.dev/toolkits/square
+Stripe,stripe,435,428,7,0,17,1,410,0,0,0,No,https://docs.composio.dev/toolkits/stripe
+Tableau,tableau,437,437,0,0,97,203,100,0,37,0,No,https://docs.composio.dev/toolkits/tableau
+Tally,tally,18,18,0,0,10,5,2,0,1,0,No,https://docs.composio.dev/toolkits/tally
+Telegram,telegram,18,18,0,0,1,1,15,0,1,0,No,https://docs.composio.dev/toolkits/telegram
+TikTok Ads,tiktok_ads,404,400,4,0,179,187,27,4,2,1,No,https://docs.composio.dev/toolkits/tiktok_ads
+tl;dv,tldv,7,7,0,0,4,0,3,0,0,0,No,https://docs.composio.dev/toolkits/tldv
+Trello,trello,336,329,7,0,139,147,39,1,3,0,No,https://docs.composio.dev/toolkits/trello
+Twilio,twilio,454,452,2,0,2,1,449,0,0,0,No,https://docs.composio.dev/toolkits/twilio
+Typeform,typeform,36,36,0,0,15,13,6,0,2,0,No,https://docs.composio.dev/toolkits/typeform
+Webex,webex,26,26,0,0,12,5,9,0,0,0,No,https://docs.composio.dev/toolkits/webex
+Webflow,webflow,61,60,1,0,26,24,9,0,1,0,No,https://docs.composio.dev/toolkits/webflow
+WhatsApp Business,whatsapp,127,127,0,0,3,1,123,0,0,0,No,https://docs.composio.dev/toolkits/whatsapp
+Whop,whop,47,47,0,0,7,0,40,0,0,0,No,https://docs.composio.dev/toolkits/whop
+Wix,wix,147,142,5,0,17,56,56,1,12,0,No,https://docs.composio.dev/toolkits/wix
+Woodpecker,woodpecker_co,8,8,0,0,2,4,1,0,1,0,No,https://docs.composio.dev/toolkits/woodpecker_co
+WordPress.com,wordpress_com,26,26,0,0,11,11,3,0,1,0,No,https://docs.composio.dev/toolkits/wordpress_com
+Xero,xero,109,109,0,0,68,32,8,0,1,0,No,https://docs.composio.dev/toolkits/xero
+Zendesk,zendesk,484,483,1,0,229,155,65,0,34,0,No,https://docs.composio.dev/toolkits/zendesk
+ZeroBounce,zerobounce,81,81,0,59,0,1,79,0,1,0,No,https://docs.composio.dev/toolkits/zerobounce
+Zoho Books,zoho_books,337,337,0,0,120,158,58,0,1,0,No,https://docs.composio.dev/toolkits/zoho_books
+Zoho CRM,zoho,115,115,0,0,59,40,13,0,3,0,No,https://docs.composio.dev/toolkits/zoho
+Zoho Desk,zoho_desk,53,53,0,0,36,17,0,0,0,0,No,https://docs.composio.dev/toolkits/zoho_desk
+Zoho Mail,zoho_mail,51,46,5,0,19,22,5,0,0,0,No,https://docs.composio.dev/toolkits/zoho_mail
+Zoho Sheet,zoho_sheet,127,127,0,0,16,4,107,0,0,0,No,https://docs.composio.dev/toolkits/zoho_sheet
+Zoho Sign,zoho_sign,43,43,0,0,12,24,5,0,2,0,No,https://docs.composio.dev/toolkits/zoho_sign
+Zoom,zoom,113,98,15,0,16,4,78,0,0,0,No,https://docs.composio.dev/toolkits/zoom
+Zoom Phone,zoom_phone,413,382,31,0,7,1,370,4,0,0,No,https://docs.composio.dev/toolkits/zoom_phone
+ZoomInfo,zoominfo,16,16,0,0,0,2,14,0,0,0,No,https://docs.composio.dev/toolkits/zoominfo

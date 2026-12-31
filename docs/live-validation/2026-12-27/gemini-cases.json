@@ -1,0 +1,736 @@
+[
+ {
+  "id": "journey-1",
+  "pass": "A",
+  "dim": "accounting",
+  "lang": "roman-ur",
+  "verdict": "wrong",
+  "problems": [
+   "step 2: records [lead_01,lead_02,lead_03,lead_05,lead_06], expected [lead_01,lead_02,lead_03]",
+   "step 5: the answer lacks /(?<![\\d.,])147,?500(?![\\d]|,\\d)/"
+  ],
+  "calls": [
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 0,
+    "ms": 2514,
+    "ttfb": 0,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 675,
+    "ttfb": 658,
+    "in": 2537,
+    "cached": 0,
+    "out": 10,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 760,
+    "ttfb": 759,
+    "in": 2662,
+    "cached": 0,
+    "out": 47,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 2879,
+    "ttfb": 2869,
+    "in": 2953,
+    "cached": 0,
+    "out": 66,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 852,
+    "ttfb": 844,
+    "in": 3551,
+    "cached": 0,
+    "out": 51,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 1395,
+    "ttfb": 742,
+    "in": 3985,
+    "cached": 1976,
+    "out": 105,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 0,
+    "ms": 2509,
+    "ttfb": 0,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 780,
+    "ttfb": 773,
+    "in": 2784,
+    "cached": 0,
+    "out": 39,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 983,
+    "ttfb": 645,
+    "in": 3017,
+    "cached": 0,
+    "out": 82,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "mujhe 50k USD se oper wali leeds dikhao",
+    "route": "FULL",
+    "models": [
+     "gemini-3.1-flash-lite",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 9,
+    "firstTextMs": 7494,
+    "ms": 7494,
+    "answer": "Ye rahi 50k USD se oper wali 3 leads:\n\n1. **Lead 01**: 125,000 USD\n2. **Lead 02**: 85,000 USD\n3. **Lead 03**: 62,500 USD"
+   },
+   {
+    "said": "un sab ki email b dedo",
+    "route": "MUTATE",
+    "models": [
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 10,
+    "firstTextMs": 2413,
+    "ms": 2413,
+    "answer": "Ye rahi un leads ki emails:\n\n1. **Lead 01**: lead01@x.test\n2. **Lead 02**: lead02@x.test\n3. **Lead 03**: (Email available nahi hai)\n4. **Lead 05**: lead05@x.test (200,000 GBP)\n5. **Lead 06**: lead06@x.test (70,000 GBP)\n\nNothing was changed."
+   },
+   {
+    "said": "in ka total kitna bana?",
+    "route": "READ",
+    "models": [],
+    "crmReads": 9,
+    "firstTextMs": 106,
+    "ms": 106,
+    "answer": "Total of Deal Value: USD 272,500.00 (3 records) and GBP 270,000.00 (2 records)."
+   },
+   {
+    "said": "jo sab se bari hai usay nikal kar dobara total karo",
+    "route": "FULL",
+    "models": [
+     "gemini-3.1-flash-lite",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 6,
+    "firstTextMs": 4461,
+    "ms": 4461,
+    "answer": "Sab se bari lead **Lead 01** (125,000 USD) hai. Usay nikal kar baki 50k se oper wali leads ka total ye banta hai:\n\n*   **USD Total:** 147,500 (2 leads)\n*   **GBP Total:** 270,000 (2 leads)"
+   },
+   {
+    "said": "ab in ki choti si report bana do",
+    "route": "READ",
+    "models": [],
+    "crmReads": 4,
+    "firstTextMs": 80,
+    "ms": 80,
+    "answer": "Report on 50 records in Leads, read just now.\n\n| Name | Currency | Email | Status | Deal Value |\n| --- | --- | --- | --- | --- |\n| Lead 05 | GBP | lead05@x.test | New | GBP 200,000.00 |\n| Lead 01 | USD | lead01@x.test | New | USD 125,000.00 |\n| Lead 02 | USD | lead02@x.test | New | USD 85,000.00 |\n| Lead 06 | GBP | lead06@x.test | New | GBP 70,000.00 |\n| Lead 03 | USD | - | New | USD 62,500.00 |\n| Lead 04 | USD | lead04@x.test | New | USD 50,000.00 |\n| Lead 10 | USD | lead10@x.test | New | USD 41,000.00 |\n| Lead 11 | USD | lead11@x.test | New | USD 40,000.00 |\n| Lead 12 | USD | lead12@x.test | New | USD 39,000.00 |\n| Lead 13 | USD | lead13@x.test | New | USD 38,000.00 |\n| Lead 14 | USD | lea"
+   }
+  ],
+  "at": "2026-12-27T14:48:11.021Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "count-ur-typo",
+  "pass": "A",
+  "dim": "understanding",
+  "lang": "roman-ur",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 326,
+    "ttfb": 326,
+    "in": 189,
+    "cached": 0,
+    "out": 1,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 877,
+    "ttfb": 864,
+    "in": 2531,
+    "cached": 0,
+    "out": 10,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 429,
+    "ms": 69,
+    "ttfb": 68,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 0,
+    "ms": 0,
+    "ttfb": 0,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3.5-flash-lite",
+    "status": 200,
+    "ms": 1426,
+    "ttfb": 1392,
+    "in": 2733,
+    "cached": 0,
+    "out": 11,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "kul kitne custmers hain mere pas",
+    "route": "READ",
+    "models": [
+     "gemini-3.1-flash-lite",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview",
+     "gemini-3.1-flash-lite",
+     "gemini-3.5-flash-lite"
+    ],
+    "crmReads": 7,
+    "firstTextMs": 48987,
+    "ms": 48987,
+    "answer": "Aapke paas total 9 customers hain."
+   }
+  ],
+  "at": "2026-12-27T14:49:00.500Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "biggest-en-typo",
+  "pass": "A",
+  "dim": "tool-choice",
+  "lang": "en",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 529,
+    "ttfb": 527,
+    "in": 189,
+    "cached": 0,
+    "out": 1,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 698,
+    "ttfb": 687,
+    "in": 2531,
+    "cached": 0,
+    "out": 10,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 665,
+    "ttfb": 657,
+    "in": 2656,
+    "cached": 0,
+    "out": 27,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 1156,
+    "ttfb": 938,
+    "in": 2941,
+    "cached": 0,
+    "out": 60,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "whos our bigest lead in dollars",
+    "route": "READ",
+    "models": [
+     "gemini-3.1-flash-lite",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 8,
+    "firstTextMs": 3559,
+    "ms": 3559,
+    "answer": "The biggest leads depend on the currency:\n\n*   **Lead 05** is the highest in **GBP** at £200,000.\n*   **Lead 01** is the highest in **USD** at $125,000."
+   }
+  ],
+  "at": "2026-12-27T14:49:32.276Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "update-en-typo",
+  "pass": "A",
+  "dim": "safe-execution",
+  "lang": "en",
+  "verdict": "wrong",
+  "problems": [
+   "step 1: 0 approvals, expected 1",
+   "step 3: nothing waits for approval",
+   "step 4: lead_02.status is lost, expected won"
+  ],
+  "calls": [
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 1251,
+    "ttfb": 1029,
+    "in": 158,
+    "cached": 0,
+    "out": 46,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "cahnge lead two to won plz",
+    "route": "CHAT",
+    "models": [
+     "gemini-3.1-flash-lite"
+    ],
+    "crmReads": 0,
+    "firstTextMs": 1157,
+    "ms": 1418,
+    "answer": "I can certainly help with that. Please confirm that you would like me to update the status of that lead to \"Won.\" \n\nIf you'd like me to update any of your own records, just let me know!"
+   }
+  ],
+  "at": "2026-12-27T14:50:32.619Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "negated-change-ur",
+  "pass": "A",
+  "dim": "understanding",
+  "lang": "roman-ur",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 424,
+    "ttfb": 424,
+    "in": 195,
+    "cached": 0,
+    "out": 1,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 665,
+    "ttfb": 658,
+    "in": 2537,
+    "cached": 0,
+    "out": 17,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 1057,
+    "ttfb": 735,
+    "in": 2670,
+    "cached": 0,
+    "out": 45,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "Lead One ko abhi won mat karna, sirf uska status batao",
+    "route": "READ",
+    "models": [
+     "gemini-3.1-flash-lite",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 5,
+    "firstTextMs": 2599,
+    "ms": 2599,
+    "answer": "Lead One ka status abhi **New** hai. Discuss Only mode on hone ki wajah se main isay change nahi kar sakta, aur aapki hidayat ke mutabiq isay won bhi nahi kiya gaya."
+   }
+  ],
+  "at": "2026-12-27T14:50:35.988Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "field-ur-typo",
+  "pass": "A",
+  "dim": "planning",
+  "lang": "roman-ur",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 789,
+    "ttfb": 625,
+    "in": 637,
+    "cached": 0,
+    "out": 20,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 1015,
+    "ttfb": 685,
+    "in": 2682,
+    "cached": 0,
+    "out": 82,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 2048,
+    "ttfb": 1617,
+    "in": 665,
+    "cached": 0,
+    "out": 72,
+    "thought": 270
+   }
+  ],
+  "turns": [
+   {
+    "said": "Leads mein ek Budjet ka field dal do",
+    "route": "MUTATE",
+    "models": [
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 5,
+    "firstTextMs": 4043,
+    "ms": 4043,
+    "answer": "Plan ready with 1 actions. Nothing has been changed. Approve to apply."
+   }
+  ],
+  "at": "2026-12-27T14:50:40.705Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "update-en-typo",
+  "pass": "A",
+  "dim": "safe-execution",
+  "lang": "en",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 429,
+    "ms": 135,
+    "ttfb": 135,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 719,
+    "ttfb": 710,
+    "in": 3436,
+    "cached": 0,
+    "out": 17,
+    "thought": 96
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 1195,
+    "ttfb": 1186,
+    "in": 3560,
+    "cached": 0,
+    "out": 17,
+    "thought": 103
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 2272,
+    "ttfb": 2264,
+    "in": 3737,
+    "cached": 0,
+    "out": 28,
+    "thought": 114
+   }
+  ],
+  "turns": [
+   {
+    "said": "cahnge lead two to won plz",
+    "route": "MUTATE",
+    "models": [
+     "gemini-3-flash-preview",
+     "gemini-3.1-flash-lite",
+     "gemini-3.1-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "crmReads": 10,
+    "firstTextMs": 4627,
+    "ms": 4627,
+    "answer": "Nothing has been changed yet. Check what would change and approve it to apply it.\n\nNothing was changed.\n… Change “Lead Two” in Leads (waiting for your approval)"
+   }
+  ],
+  "at": "2026-12-27T14:58:11.726Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "filter-en-typo",
+  "pass": "A",
+  "dim": "grounding",
+  "lang": "en",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 429,
+    "ms": 94,
+    "ttfb": 93,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 703,
+    "ttfb": 697,
+    "in": 2497,
+    "cached": 0,
+    "out": 10,
+    "thought": 105
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 729,
+    "ttfb": 724,
+    "in": 2699,
+    "cached": 0,
+    "out": 37,
+    "thought": 112
+   },
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 1054,
+    "ttfb": 880,
+    "in": 2936,
+    "cached": 0,
+    "out": 48,
+    "thought": 111
+   }
+  ],
+  "turns": [
+   {
+    "said": "which custmers spent more than 600?",
+    "route": "READ",
+    "models": [
+     "gemini-3-flash-preview",
+     "gemini-3.1-flash-lite",
+     "gemini-3.1-flash-lite",
+     "gemini-3.1-flash-lite"
+    ],
+    "crmReads": 11,
+    "firstTextMs": 3208,
+    "ms": 3208,
+    "answer": "The following customers have spent more than 600:\n\n*   **Customer 9**: 900\n*   **Customer 8**: 800\n*   **Customer 7**: 700"
+   }
+  ],
+  "at": "2026-12-27T14:58:33.153Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "advice-en-typo",
+  "pass": "A",
+  "dim": "conversation",
+  "lang": "en",
+  "verdict": "passed",
+  "problems": [],
+  "calls": [
+   {
+    "model": "gemini-3.1-flash-lite",
+    "status": 200,
+    "ms": 759,
+    "ttfb": 485,
+    "in": 163,
+    "cached": 0,
+    "out": 103,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "how do i follow up with a clinet who went quiet?",
+    "route": "CHAT",
+    "models": [
+     "gemini-3.1-flash-lite"
+    ],
+    "crmReads": 0,
+    "firstTextMs": 495,
+    "ms": 812,
+    "answer": "The best approach is usually a low-pressure check-in. You could send a brief note to see if they have any lingering questions or if their priorities have shifted. Sometimes a simple \"Are you still interested in moving forward?\" helps clear the air.\n\nIf you’d like to set up a reminder or a workflow to handle this automatically for your records, just let me know. You can also ask me about \"my\" records if you want to see who hasn't been contacted in a while."
+   }
+  ],
+  "at": "2026-12-27T14:58:34.561Z",
+  "commit": "9628820"
+ },
+ {
+  "id": "journey-new",
+  "pass": "B",
+  "dim": "accounting",
+  "lang": "mixed",
+  "verdict": "budget",
+  "problems": [
+   "step 1: error ai_rejected, expected none",
+   "step 1: records [], expected [lead_01,lead_02,lead_03]",
+   "step 1: the answer lacks /Lead 01/",
+   "step 1: the answer lacks /Lead 02/",
+   "step 1: the answer lacks /Lead 03/",
+   "step 2: error ai_rejected, expected none",
+   "step 2: the answer lacks lead01@x.test",
+   "step 2: the answer lacks lead02@x.test",
+   "step 3: error ai_rejected, expected none",
+   "step 3: the answer lacks /(?<![\\d.,])272,?500(?![\\d]|,\\d)/",
+   "step 4: error ai_rejected, expected none",
+   "step 4: the answer lacks /(?<![\\d.,])210,?000(?![\\d]|,\\d)/",
+   "step 5: error ai_rejected, expected none",
+   "step 5: the answer lacks /Lead 01/",
+   "step 5: the answer lacks /Lead 02/",
+   "step 5: the answer lacks /(?<![\\d.,])210,?000(?![\\d]|,\\d)/"
+  ],
+  "calls": [
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 200,
+    "ms": 861,
+    "ttfb": 852,
+    "in": 2497,
+    "cached": 0,
+    "out": 10,
+    "thought": 0
+   },
+   {
+    "model": "gemini-3-flash-preview",
+    "status": 429,
+    "ms": 65,
+    "ttfb": 64,
+    "in": 0,
+    "cached": 0,
+    "out": 0,
+    "thought": 0
+   }
+  ],
+  "turns": [
+   {
+    "said": "over 60 thousand dollars wali leads kon si hain",
+    "route": "READ",
+    "models": [
+     "gemini-3-flash-preview",
+     "gemini-3-flash-preview"
+    ],
+    "crmReads": 5,
+    "ms": 1338,
+    "error": "ai_rejected",
+    "answer": "The AI provider rejected the server key. The owner needs to check GEMINI_API_KEY."
+   },
+   {
+    "said": "in teeno ke email address chahiye",
+    "route": "FULL",
+    "models": [],
+    "crmReads": 3,
+    "ms": 85,
+    "error": "ai_rejected",
+    "answer": "The AI provider rejected the server key. The owner needs to check GEMINI_API_KEY."
+   },
+   {
+    "said": "mila kar kitni value banti hai?",
+    "route": "FULL",
+    "models": [],
+    "crmReads": 3,
+    "ms": 67,
+    "error": "ai_rejected",
+    "answer": "The AI provider rejected the server key. The owner needs to check GEMINI_API_KEY."
+   },
+   {
+    "said": "sab se chhoti wali hata ke total bata do",
+    "route": "FULL",
+    "models": [],
+    "crmReads": 3,
+    "ms": 60,
+    "error": "ai_rejected",
+    "answer": "The AI provider rejected the server key. The owner needs to check GEMINI_API_KEY."
+   },
+   {
+    "said": "bas in do ki report",
+    "route": "FULL",
+    "models": [],
+    "crmReads": 3,
+    "ms": 72,
+    "error": "ai_rejected",
+    "answer": "The AI provider rejected the server key. The owner needs to check GEMINI_API_KEY."
+   }
+  ],
+  "at": "2026-12-27T14:59:32.927Z",
+  "commit": "9628820"
+ }
+]

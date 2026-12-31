@@ -1,0 +1,190 @@
+Priority,App,Category,Toolkit,Status,First workflow to validate
+P0,Salesforce,Core CRM,salesforce,Candidate - needs live test,"Find leads, contacts and opportunities. Preview stage, amount, owner and next-step changes before writeback."
+P0,HubSpot,Core CRM,hubspot,Candidate - needs live test,"Find contacts, companies and deals. Map pipelines, maintain associations and log follow-up tasks."
+P0,Gmail,Email and contacts,gmail,Candidate - needs live test,"Find the last unanswered thread, draft a reply and log the approved send on the deal."
+P0,Microsoft Outlook,Email and contacts,outlook,Candidate - needs live test,"Read mail, contacts and calendar. Draft a reply or book a follow-up from the same account."
+P0,Google Calendar,Calendars and scheduling,googlecalendar,Candidate - needs live test,Find free slots across time zones and book an approved follow-up.
+P0,Calendly,Calendars and scheduling,calendly,Candidate - needs live test,"Match bookings, cancellations and reschedules to the same deal."
+P0,Google Meet,Video meetings,googlemeet,Candidate - needs live test,Link a meeting space to the right calendar event and deal.
+P0,Zoom,Video meetings,zoom,Candidate - needs live test,Prepare a demo link and reconcile the meeting with its attendees.
+P0,Slack,Team collaboration,slack,Candidate - needs live test,Send an approved deal alert to the selected channel with a record link.
+P0,Microsoft Teams,Team collaboration,microsoft_teams,Candidate - needs live test,Coordinate meetings and share an approved deal summary in the right channel.
+P0,Google Sheets,Spreadsheets and imports,googlesheets,Candidate - needs live test,"Map lead columns, preview duplicates and write approved row updates."
+P0,Microsoft Excel,Spreadsheets and imports,excel,Candidate - needs live test,Import a selected workbook table and reconcile row totals after sync.
+P0,Google Drive,Files and documents,googledrive,Candidate - needs live test,Find the latest proposal and attach a permission-aware link to a deal.
+P0,OneDrive,Files and documents,one_drive,Candidate - needs live test,Find a sales document in the connected Microsoft account and link it to an opportunity.
+P0,WhatsApp Business,Business messaging,whatsapp,Candidate - needs live test,Link inbound messages to leads and prepare approved replies. Requires a WhatsApp Business Account.
+P1,Google Contacts,Email and contacts,googlecontacts,Candidate - needs live test,Preview contact matches and import selected people without overwriting known fields.
+P1,Cal.com,Calendars and scheduling,cal,Candidate - needs live test,Match a booking to a prospect and its assigned rep.
+P1,Airtable,Spreadsheets and imports,airtable,Candidate - needs live test,Map linked records into custom Zedue objects.
+P1,Google Docs,Files and documents,googledocs,Candidate - needs live test,Draft a proposal from approved deal fields.
+P1,SharePoint,Files and documents,sharepoint_graph,Candidate - needs live test,Locate account documents in a team site without changing access.
+P1,Dropbox,Files and documents,dropbox,Candidate - needs live test,Link an existing proposal to the customer record.
+P1,Twilio,Business messaging,twilio,Candidate - needs live test,Send an approved SMS reminder and reconcile delivery status.
+P1,Facebook Pages and Messenger,Business messaging,facebook,Candidate - needs live test,Handle Page conversations and identify leads from messages.
+P1,Instagram Business,Business messaging,instagram,Candidate - needs live test,Match professional account enquiries to leads. Check DM permissions separately.
+P1,Aircall,Calling and dialers,aircall,Candidate - needs live test,Match inbound calls by phone and create a missed-call task.
+P1,Dialpad,Calling and dialers,dialpad,Candidate - needs live test,Log a call outcome and the next follow-up.
+P1,RingCentral,Calling and dialers,ring_central,Candidate - needs live test,Link a call log to its contact and open opportunity.
+P1,KrispCall,Calling and dialers,,Unconfirmed,"Check call history, dispositions and missed-call events for current users."
+P1,Fathom,Meeting notes and coaching,fathom,Candidate - needs live test,Use an available summary to propose next steps and an email draft.
+P1,Fireflies.ai,Meeting notes and coaching,fireflies,Candidate - needs live test,Extract action items from an authorized transcript.
+P1,Gong,Meeting notes and coaching,gong,Candidate - needs live test,Identify deal objections and cite the relevant call.
+P1,Apollo.io,Prospecting and enrichment,apollo,Candidate - needs live test,Find target accounts and fill missing contact fields after review.
+P1,Clay,Prospecting and enrichment,clay,Candidate - needs live test,Request enrichment and compare returned fields with existing values.
+P1,ZoomInfo,Prospecting and enrichment,zoominfo,Candidate - needs live test,Look up company size and business contact details within licensed access.
+P1,Hunter,Prospecting and enrichment,hunter,Candidate - needs live test,Find a business email for a matched company domain.
+P1,Lusha,Prospecting and enrichment,lusha,Candidate - needs live test,Enrich selected business contacts within the customer’s credits.
+P1,LinkedIn,Prospecting and enrichment,linkedin,Candidate - needs live test,Show permitted company or profile information. Keep Sales Navigator separate.
+P1,LinkedIn Sales Navigator,Prospecting and enrichment,,Unconfirmed,Offer saved record links first. CRM Sync and embedded sales features require separate access.
+P1,ZeroBounce,Data quality and verification,zerobounce,Candidate - needs live test,Flag invalid email addresses before outreach.
+P1,Kickbox,Data quality and verification,kickbox,Candidate - needs live test,Classify risky addresses for manual review.
+P1,Leadfeeder,Intent and account research,leadfeeder,Candidate - needs live test,Identify returning target accounts from site activity.
+P1,Instantly,Sales sequences,instantly,Candidate - needs live test,Prepare enrollment and pause follow-ups after replies.
+P1,Smartlead,Sales sequences,smartlead,Candidate - needs live test,Review campaign responses and reconcile suppression lists.
+P1,lemlist,Sales sequences,lemlist,Candidate - needs live test,Match campaign replies and schedule the next task.
+P1,Outreach,Sales sequences,,Unconfirmed,"Verify access to sequences, replies and opt-out handling."
+P1,Salesloft,Sales sequences,,Unconfirmed,"Verify cadence enrollment, activity logging and suppression."
+P1,Typeform,Forms and websites,typeform,Candidate - needs live test,Map a demo request into contact and deal fields.
+P1,Google Forms,Forms and websites,googleforms,Candidate - needs live test,Import sales enquiries from structured form responses.
+P1,Jotform,Forms and websites,jotform,Candidate - needs live test,Capture request details and assign the lead.
+P1,Tally,Forms and websites,tally,Candidate - needs live test,Match inbound submissions and preserve source fields.
+P1,Webflow,Forms and websites,webflow,Candidate - needs live test,Route website submissions to the right pipeline.
+P1,Meta Lead Ads,Ads and attribution,metaads,Candidate - needs live test,Retrieve Facebook and Instagram leads by form and retain the campaign ID.
+P1,Google Ads,Ads and attribution,googleads,Candidate - needs live test,Compare campaign activity with won deals. Check offline conversion upload separately.
+P1,LinkedIn Ads,Ads and attribution,linkedin_ads,Candidate - needs live test,Inspect lead forms and campaigns. Verify lead response access separately.
+P1,Google Analytics,Ads and attribution,google_analytics,Candidate - needs live test,Compare attributed traffic with CRM conversions.
+P1,Eventbrite,Webinars and events,eventbrite,Candidate - needs live test,Match registrations and attendance to the attendee record.
+P1,Intercom,Live chat and support,intercom,Candidate - needs live test,Surface high-intent conversations and unresolved issues before a demo.
+P1,Zendesk,Live chat and support,zendesk,Candidate - needs live test,Flag open support tickets on an active renewal.
+P1,Freshdesk,Live chat and support,freshdesk,Candidate - needs live test,Link customer tickets to the right company.
+P1,Mailchimp,Marketing and nurture,mailchimp,Candidate - needs live test,Sync consented audiences and protect unsubscribed contacts.
+P1,ActiveCampaign,Marketing and nurture,active_campaign,Candidate - needs live test,Match lifecycle stages to eligible nurture lists.
+P1,Brevo,Marketing and nurture,brevo,Candidate - needs live test,Reconcile contact preferences and campaign engagement.
+P1,Resend,Transactional email,resend,Candidate - needs live test,Keep app notifications separate from personal sales mail. Check existing send IDs before retries.
+P1,Docusign,"Quotes, proposals and signatures",docusign,Candidate - needs live test,Prepare a signature request and verify envelope completion.
+P1,PandaDoc,"Quotes, proposals and signatures",pandadoc,Candidate - needs live test,Generate a draft proposal and track its signature status.
+P1,Dropbox Sign,"Quotes, proposals and signatures",dropbox_sign,Candidate - needs live test,Track agreement status against a deal.
+P1,Stripe,Payments and subscriptions,stripe,Candidate - needs live test,Match payment and subscription status to a deal. Keep revenue and cash received separate.
+P1,PayPal,Payments and subscriptions,paypal,Candidate - needs live test,Reconcile received payments against invoices.
+P1,QuickBooks,Accounting and ERP,quickbooks,Candidate - needs live test,Show open invoices and outstanding balances to authorized reps.
+P1,Xero,Accounting and ERP,xero,Candidate - needs live test,Match invoices to companies and surface overdue payments.
+P1,Shopify,Commerce and orders,shopify,Candidate - needs live test,"Link buyers, orders and repeat purchases to CRM contacts."
+P1,Asana,Tasks and handoffs,asana,Candidate - needs live test,Open an approved onboarding project when a deal closes.
+P1,ClickUp,Tasks and handoffs,clickup,Candidate - needs live test,Create a handoff task with an owner and due date.
+P1,monday.com,Tasks and handoffs,monday,Candidate - needs live test,Sync handoff status to an onboarding board.
+P1,Notion,Tasks and handoffs,notion,Candidate - needs live test,Create an account brief linked to the deal.
+P1,Jira,Tasks and handoffs,jira,Candidate - needs live test,Track a deal-blocking implementation issue.
+P1,PostHog,Retention and expansion,posthog,Candidate - needs live test,Identify trial accounts that reached a product milestone.
+P1,Power BI,Forecasting and reporting,microsoft_power_bi,Candidate - needs live test,Link a sales dashboard and verify dataset refresh rights.
+P1,Tableau,Forecasting and reporting,tableau,Candidate - needs live test,Surface authorized pipeline views.
+P1,Pipedrive,Other sales CRMs,pipedrive,Candidate - needs live test,"Import people, organizations, pipelines and activities."
+P1,Zoho CRM,Other sales CRMs,zoho,Candidate - needs live test,Map leads and converted contacts into Zedue.
+P1,Dynamics 365 Sales,Other sales CRMs,dynamics365,Candidate - needs live test,Read opportunities and match enterprise accounts.
+P1,Close,Other sales CRMs,close,Candidate - needs live test,"Import leads, opportunities and communication history."
+P1,Attio,Other sales CRMs,attio,Candidate - needs live test,Map custom objects and record relationships.
+P1,Make,Automation and custom connections,make,Candidate - needs live test,Route a reviewed workflow to a customer-owned scenario.
+P1,Zapier,Automation and custom connections,,Unconfirmed,"Connect through a dedicated, authorized webhook if needed."
+P1,n8n,Automation and custom connections,,Unconfirmed,"Check webhook delivery, retries and duplicate suppression."
+P2,Zoho Mail,Email and contacts,zoho_mail,Candidate - needs live test,Find a customer conversation and prepare a reply.
+P2,Front,Email and contacts,front,Candidate - needs live test,Surface unassigned sales threads in a shared inbox.
+P2,Microsoft Bookings,Calendars and scheduling,microsoft_bookings,Candidate - needs live test,Link a sales appointment to the correct rep.
+P2,SavvyCal,Calendars and scheduling,savvycal,Candidate - needs live test,Capture meeting changes against the same contact.
+P2,Acuity Scheduling,Calendars and scheduling,acuity_scheduling,Candidate - needs live test,Track consultations and no-show follow-ups.
+P2,Chili Piper,Calendars and scheduling,,Unconfirmed,Check routing and handoff access for enterprise inbound teams.
+P2,Webex,Video meetings,webex,Candidate - needs live test,Show meeting context for enterprise accounts.
+P2,Google Chat,Team collaboration,google_chat,Candidate - needs live test,Notify the assigned sales team of a qualified lead.
+P2,Zoho Sheet,Spreadsheets and imports,zoho_sheet,Candidate - needs live test,Import a sales tracker and report skipped rows.
+P2,Box,Files and documents,box,Candidate - needs live test,Retrieve contract metadata for a sales handoff.
+P2,Google Slides,Files and documents,googleslides,Candidate - needs live test,Prepare a pitch deck from an approved template.
+P2,Microsoft Word,Files and documents,microsoft_word,Candidate - needs live test,Populate a sales document from approved fields.
+P2,PowerPoint,Files and documents,microsoft_powerpoint,Candidate - needs live test,Prepare account review slides.
+P2,Telegram,Business messaging,telegram,Candidate - needs live test,Route opted-in bot enquiries to the right owner.
+P2,ClickSend,Business messaging,clicksend,Candidate - needs live test,Prepare SMS follow-ups for eligible recipients.
+P2,Zoom Phone,Calling and dialers,zoom_phone,Candidate - needs live test,Reconcile phone calls against the activity timeline.
+P2,CallRail,Calling and dialers,callrail,Candidate - needs live test,Attribute inbound calls to marketing campaigns.
+P2,JustCall,Calling and dialers,,Unconfirmed,Evaluate call and text logging for outbound teams.
+P2,CloudTalk,Calling and dialers,,Unconfirmed,Check access to agent dispositions and callback events.
+P2,Avoma,Meeting notes and coaching,avoma,Candidate - needs live test,Summarize qualification notes for a handoff.
+P2,tl;dv,Meeting notes and coaching,tldv,Candidate - needs live test,Link relevant recording moments to the opportunity.
+P2,MeetGeek,Meeting notes and coaching,meetgeek,Candidate - needs live test,Prepare a recap and tasks for review.
+P2,Otter.ai,Meeting notes and coaching,otter_ai_mcp,Candidate - needs live test,Check transcript export and sharing rights.
+P2,LeadIQ,Prospecting and enrichment,leadiq,Candidate - needs live test,Match prospect data to existing account records.
+P2,Crunchbase,Prospecting and enrichment,crunchbase,Candidate - needs live test,Add funding context to an account brief.
+P2,FullEnrich,Prospecting and enrichment,fullenrich,Candidate - needs live test,Fill missing business details with source tracking.
+P2,Cognism,Prospecting and enrichment,,Unconfirmed,Check licensed contact access and permitted CRM export.
+P2,Clearbit / Breeze Intelligence,Prospecting and enrichment,,Unconfirmed,Check the HubSpot subscription and available enrichment endpoints.
+P2,Dropcontact,Data quality and verification,dropcontact,Candidate - needs live test,Normalize and enrich selected B2B records.
+P2,Google Address Validation,Data quality and verification,google_address_validation,Candidate - needs live test,Review inconsistent account addresses.
+P2,RealPhoneValidation,Data quality and verification,realphonevalidation,Candidate - needs live test,Flag unreachable numbers before calling.
+P2,PredictLeads,Intent and account research,predict_leads,Candidate - needs live test,Surface hiring and other company signals.
+P2,Crustdata,Intent and account research,crustdata,Candidate - needs live test,Add company changes to the rep’s account brief.
+P2,6sense,Intent and account research,,Unconfirmed,Check access to account intent and buying stages.
+P2,Demandbase,Intent and account research,,Unconfirmed,Evaluate account scoring and campaign context.
+P2,G2 Buyer Intent,Intent and account research,,Unconfirmed,Check licensed buyer intent feeds.
+P2,Reply.io,Sales sequences,reply_io,Candidate - needs live test,Map sequence activity to the right sales rep.
+P2,Woodpecker,Sales sequences,woodpecker_co,Candidate - needs live test,Reconcile prospect campaign status.
+P2,Fillout,Forms and websites,fillout_forms,Candidate - needs live test,Map form answers onto custom fields.
+P2,WordPress.com,Forms and websites,wordpress_com,Candidate - needs live test,Check how the site’s form plugin exposes submissions.
+P2,Wix,Forms and websites,wix,Candidate - needs live test,Match website enquiries to contacts.
+P2,ClickFunnels,Forms and websites,clickfunnels,Candidate - needs live test,Track funnel entries and conversion milestones.
+P2,TikTok Ads,Ads and attribution,tiktok_ads,Candidate - needs live test,Match ad campaign IDs to inbound leads.
+P2,Microsoft Advertising,Ads and attribution,microsoft_advertising,Candidate - needs live test,Attribute paid search activity to accounts.
+P2,CallPage,Ads and attribution,callpage,Candidate - needs live test,Match a web callback request to the lead source.
+P2,Demio,Webinars and events,demio,Candidate - needs live test,Prepare follow-ups for webinar attendees and no-shows.
+P2,ClickMeeting,Webinars and events,clickmeeting,Candidate - needs live test,Import event participation for the sales team.
+P2,GoTo Webinar,Webinars and events,,Unconfirmed,Evaluate registration and attendance feeds.
+P2,Salesforce Service Cloud,Live chat and support,salesforce_service_cloud,Candidate - needs live test,Show which existing cases could affect an opportunity.
+P2,Crisp,Live chat and support,crisp,Candidate - needs live test,Convert a qualified chat into a proposed lead.
+P2,LiveChat,Live chat and support,livechat,Candidate - needs live test,Route presales conversations to the owner.
+P2,Zoho Desk,Live chat and support,zoho_desk,Candidate - needs live test,Surface ticket status before an account review.
+P2,Drift,Live chat and support,,Unconfirmed,Check handoff access for qualified conversations.
+P2,Klaviyo,Marketing and nurture,klaviyo,Candidate - needs live test,Connect customer segments to purchase history.
+P2,Customer.io,Marketing and nurture,customerio,Candidate - needs live test,Map lifecycle events to sales handoffs.
+P2,Constant Contact,Marketing and nurture,constant_contact,Candidate - needs live test,Review eligible contact lists before enrollment.
+P2,Adobe Marketo Engage,Marketing and nurture,,Unconfirmed,Check access to marketing engagement and qualified leads.
+P2,Salesforce Account Engagement,Marketing and nurture,,Unconfirmed,Evaluate Pardot prospect activity and campaign membership.
+P2,SendGrid,Transactional email,sendgrid,Candidate - needs live test,Track system email delivery and suppression events.
+P2,Postmark,Transactional email,postmark,Candidate - needs live test,Reconcile transactional message status.
+P2,airSlate SignNow,"Quotes, proposals and signatures",sign_now,Candidate - needs live test,Route an approved document for signature.
+P2,Zoho Sign,"Quotes, proposals and signatures",zoho_sign,Candidate - needs live test,Check which signer is pending.
+P2,Better Proposals,"Quotes, proposals and signatures",better_proposals,Candidate - needs live test,Review outstanding proposals and follow-up dates.
+P2,Salesforce CPQ / Revenue Cloud,"Quotes, proposals and signatures",,Unconfirmed,"Validate licensed quote, price book and approval operations."
+P2,HubSpot Commerce Hub,"Quotes, proposals and signatures",,Unconfirmed,Check quote publishing and payment features for the connected portal.
+P2,Adobe Acrobat Sign,"Quotes, proposals and signatures",adobe_acrobat_sign,Candidate - needs live test,Verify agreement creation and event access.
+P2,DocSend,"Quotes, proposals and signatures",,Unconfirmed,Check proposal-view events for follow-up reminders.
+P2,Square,Payments and subscriptions,square,Candidate - needs live test,Link transactions with customer records.
+P2,Razorpay,Payments and subscriptions,razorpay,Candidate - needs live test,Show payment-link status in supported markets.
+P2,Whop,Payments and subscriptions,whop,Candidate - needs live test,Match membership purchases and renewals to accounts.
+P2,Chargebee,Payments and subscriptions,,Unconfirmed,Check subscription changes and renewal dates.
+P2,Paddle,Payments and subscriptions,,Unconfirmed,Verify billing and cancellation events.
+P2,Zoho Books,Accounting and ERP,zoho_books,Candidate - needs live test,Link approved quotes and invoice records.
+P2,FreshBooks,Accounting and ERP,freshbooks,Candidate - needs live test,Review invoices and payment status.
+P2,NetSuite,Accounting and ERP,netsuite,Candidate - needs live test,Reconcile orders and invoicing against the account.
+P2,SAP S/4HANA,Accounting and ERP,sap_s4hana,Candidate - needs live test,Check order and fulfillment status.
+P2,Dynamics 365 Business Central,Accounting and ERP,microsoft_dynamics_365_business_central,Candidate - needs live test,Link sales orders and invoice references.
+P2,BigCommerce,Commerce and orders,bigcommerce,Candidate - needs live test,Match customer and order history.
+P2,WooCommerce,Commerce and orders,,Unconfirmed,Verify order webhooks and customer matching for WordPress stores.
+P2,Trello,Tasks and handoffs,trello,Candidate - needs live test,Move a handoff card when onboarding starts.
+P2,Linear,Tasks and handoffs,linear,Candidate - needs live test,Surface deal-blocking product requests.
+P2,Google Tasks,Tasks and handoffs,googletasks,Candidate - needs live test,Sync selected personal follow-ups.
+P2,Microsoft To Do,Tasks and handoffs,microsoft_todo,Candidate - needs live test,Sync selected rep tasks and due dates.
+P2,Microsoft Planner,Tasks and handoffs,microsoft_planner,Candidate - needs live test,Assign handoff work to a delivery team.
+P2,Mixpanel,Retention and expansion,mixpanel,Candidate - needs live test,Surface declining feature use before renewal.
+P2,Amplitude,Retention and expansion,amplitude,Candidate - needs live test,Show product adoption by customer cohort.
+P2,ChartMogul,Retention and expansion,chartmogul,Candidate - needs live test,Review subscription movements and expansion potential.
+P2,Gainsight,Retention and expansion,gainsight_mcp,Candidate - needs live test,Verify customer health and renewal fields.
+P2,ChurnZero,Retention and expansion,,Unconfirmed,Check access to customer success risks.
+P2,Metabase,Forecasting and reporting,metabase,Candidate - needs live test,Retrieve approved sales reporting queries.
+P2,Clari,Forecasting and reporting,,Unconfirmed,Verify forecast submissions and forecast category access.
+P2,BigQuery,Data platforms,googlebigquery,Candidate - needs live test,Query authorized account metrics and reconcile reporting totals.
+P2,Snowflake,Data platforms,snowflake,Candidate - needs live test,Join approved customer metrics to company records.
+P2,Segment,Data platforms,segment,Candidate - needs live test,Receive qualified product events for sales follow-up.
+P2,Databricks,Data platforms,databricks,Candidate - needs live test,Retrieve governed account cohorts.
+P2,Salesforce Data 360,Data platforms,salesforce_data_360,Candidate - needs live test,Evaluate unified profile access separately from Sales Cloud.
+P2,Freshsales,Other sales CRMs,freshsales,Candidate - needs live test,Import deal ownership and sales activities.
+P2,GoHighLevel,Other sales CRMs,highlevel_location,Candidate - needs live test,Scope agency imports to one location at a time.
+P2,Copper,Other sales CRMs,copper,Candidate - needs live test,Import account and opportunity history.
+P2,folk,Other sales CRMs,folk,Candidate - needs live test,Map relationships and pipeline groups.
+P2,Bigin,Other sales CRMs,zoho_bigin,Candidate - needs live test,Import small-team pipelines.
+P2,Workato,Automation and custom connections,,Unconfirmed,Evaluate enterprise workflow handoffs.

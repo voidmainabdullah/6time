@@ -1,0 +1,333 @@
+[
+  {
+    "app": "gmail",
+    "prompt": "Create a follow-up but leave it in drafts until I check the wording.",
+    "expectedIds": [
+      "GMAIL_CREATE_EMAIL_DRAFT"
+    ]
+  },
+  {
+    "app": "gmail",
+    "prompt": "Mujhe mail ke attached document ka data chahiye, mail dobara mat bhejna",
+    "expectedIds": [
+      "GMAIL_GET_ATTACHMENT"
+    ]
+  },
+  {
+    "app": "gmail",
+    "prompt": "I accidentally trashed the email. Bring it back to the mailbox.",
+    "expectedIds": [
+      "GMAIL_UNTRASH_MESSAGE"
+    ]
+  },
+  {
+    "app": "gmail",
+    "prompt": "Gmail में नया लेबल बनाना है जिसका नाम Sales हो",
+    "expectedIds": [
+      "GMAIL_CREATE_LABEL"
+    ]
+  },
+  {
+    "app": "googlecalendar",
+    "prompt": "Next week aisa waqt dhoondo jab mera calendar khaali ho",
+    "expectedIds": [
+      "GOOGLECALENDAR_FIND_FREE_SLOTS"
+    ]
+  },
+  {
+    "app": "googlecalendar",
+    "prompt": "What recurring instances belong to this calendar event?",
+    "expectedIds": [
+      "GOOGLECALENDAR_EVENTS_INSTANCES"
+    ]
+  },
+  {
+    "app": "googlemeet",
+    "prompt": "वो मीटिंग किस-किस ने जॉइन की थी, प्रतिभागियों की सूची बताओ",
+    "expectedIds": [
+      "GOOGLEMEET_LIST_PARTICIPANTS"
+    ]
+  },
+  {
+    "app": "googlemeet",
+    "prompt": "Using the conference identifier, find any transcript documents",
+    "expectedIds": [
+      "GOOGLEMEET_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID"
+    ]
+  },
+  {
+    "app": "googlesheets",
+    "prompt": "Pull values from range A3:C8, no editing.",
+    "expectedIds": [
+      "GOOGLESHEETS_VALUES_GET"
+    ]
+  },
+  {
+    "app": "googlesheets",
+    "prompt": "Is sheet me aik aur tab add krdo",
+    "expectedIds": [
+      "GOOGLESHEETS_ADD_SHEET"
+    ]
+  },
+  {
+    "app": "googledrive",
+    "prompt": "Make another folder in Drive named Contracts 2027",
+    "expectedIds": [
+      "GOOGLEDRIVE_CREATE_FOLDER"
+    ]
+  },
+  {
+    "app": "googledrive",
+    "prompt": "Get the comments people left on this file",
+    "expectedIds": [
+      "GOOGLEDRIVE_LIST_COMMENTS"
+    ]
+  },
+  {
+    "app": "box",
+    "prompt": "Box folder ke andar jo documents hain unki list chahiye",
+    "expectedIds": [
+      "BOX_LIST_ITEMS_IN_FOLDER"
+    ]
+  },
+  {
+    "app": "box",
+    "prompt": "Look up the information for this particular Box file identifier",
+    "expectedIds": [
+      "BOX_GET_FILE_INFORMATION"
+    ]
+  },
+  {
+    "app": "microsoft_word",
+    "prompt": "Append another paragraph to my existing Word document, don't replace any text",
+    "expectedIds": [
+      "MICROSOFT_WORD_APPEND_CONTENT"
+    ]
+  },
+  {
+    "app": "microsoft_word",
+    "prompt": "पिछले Word डॉक्यूमेंट को पढ़ो, कोई बदलाव नहीं करो",
+    "expectedIds": [
+      "MICROSOFT_WORD_READ_DOCX"
+    ]
+  },
+  {
+    "app": "hubspot",
+    "prompt": "Show the notes already associated with this contact record",
+    "expectedIds": [
+      "HUBSPOT_LIST_CONTACT_NOTES"
+    ]
+  },
+  {
+    "app": "hubspot",
+    "prompt": "CRM ka naya company record Northstar ke naam se banana hai HubSpot me",
+    "expectedIds": [
+      "HUBSPOT_CREATE_COMPANY"
+    ]
+  },
+  {
+    "app": "salesforce",
+    "prompt": "Search our existing lead database by name in Salesforce",
+    "expectedIds": [
+      "SALESFORCE_SEARCH_LEADS"
+    ]
+  },
+  {
+    "app": "salesforce",
+    "prompt": "Associate this contact with an existing account rather than creating another account",
+    "expectedIds": [
+      "SALESFORCE_ASSOCIATE_CONTACT_TO_ACCOUNT"
+    ]
+  },
+  {
+    "app": "salesforce",
+    "prompt": "Get a list of our contacts, not leads",
+    "expectedIds": [
+      "SALESFORCE_LIST_CONTACTS"
+    ]
+  },
+  {
+    "app": "zendesk",
+    "prompt": "Read all comments already attached to this Zendesk support ticket.",
+    "expectedIds": [
+      "ZENDESK_GET_TICKET_COMMENTS"
+    ]
+  },
+  {
+    "app": "slack",
+    "prompt": "Find the file uploaded to Slack, don't search the conversation text",
+    "expectedIds": [
+      "SLACK_SEARCH_FILES"
+    ]
+  },
+  {
+    "app": "slack",
+    "prompt": "Show the replies under this message thread",
+    "expectedIds": [
+      "SLACK_FETCH_MESSAGE_THREAD_FROM_A_CONVERSATION"
+    ]
+  },
+  {
+    "app": "twilio",
+    "prompt": "SMS ka pura delivery detail message SID se dekhna hai",
+    "expectedIds": [
+      "TWILIO_FETCH_MESSAGE"
+    ]
+  },
+  {
+    "app": "whatsapp",
+    "prompt": "Template abhi approved hai ya pending, WhatsApp par status check karo",
+    "expectedIds": [
+      "WHATSAPP_GET_TEMPLATE_STATUS"
+    ]
+  },
+  {
+    "app": "aircall",
+    "prompt": "Read the availability status of this Aircall agent",
+    "expectedIds": [
+      "AIRCALL_GET_USER_AVAILABILITY"
+    ]
+  },
+  {
+    "app": "aircall",
+    "prompt": "Locate past calls made to the given number, no new call",
+    "expectedIds": [
+      "AIRCALL_SEARCH_CALLS"
+    ]
+  },
+  {
+    "app": "fireflies",
+    "prompt": "Summarize the topics detected in this meeting transcript",
+    "expectedIds": [
+      "FIREFLIES_GET_MEETING_TOPICS"
+    ]
+  },
+  {
+    "app": "gong",
+    "prompt": "Get the transcript of this Gong call by its ID",
+    "expectedIds": [
+      "GONG_GET_CALL_TRANSCRIPT"
+    ]
+  },
+  {
+    "app": "paypal",
+    "prompt": "Draft an invoice in PayPal, don't send or charge yet",
+    "expectedIds": [
+      "PAYPAL_CREATE_INVOICE"
+    ]
+  },
+  {
+    "app": "razorpay",
+    "prompt": "Mujhe order ID se related payments check karne hain",
+    "expectedIds": [
+      "RAZORPAY_FETCH_PAYMENTS_BY_ORDER"
+    ]
+  },
+  {
+    "app": "stripe",
+    "prompt": "A checkout session is showing pending; retrieve it by session identifier",
+    "expectedIds": [
+      "STRIPE_RETRIEVE_CHECKOUT_SESSION"
+    ]
+  },
+  {
+    "app": "enigma",
+    "prompt": "Look up the outcome of this previous decision ID, no new verification",
+    "expectedIds": [
+      "ENIGMA_GET_DECISION"
+    ]
+  },
+  {
+    "app": "identitycheck",
+    "prompt": "KYC ki pehle wali onboarding progress ka status retrieve karo",
+    "expectedIds": [
+      "IDENTITYCHECK_RETRIEVE_ONBOARDING_STATUS"
+    ]
+  },
+  {
+    "app": "webex",
+    "prompt": "Show existing Webex messaging rooms",
+    "expectedIds": [
+      "WEBEX_MESSAGING_LIST_ROOMS"
+    ]
+  },
+  {
+    "app": "webex",
+    "prompt": "Create a new chat room, not a video meeting",
+    "expectedIds": [
+      "WEBEX_MESSAGING_CREATE_ROOM"
+    ]
+  },
+  {
+    "app": "zoho_mail",
+    "prompt": "All mail folders in Zoho, please list them",
+    "expectedIds": [
+      "ZOHO_MAIL_FOLDERS_LIST_FOLDERS"
+    ]
+  },
+  {
+    "app": "calendly",
+    "prompt": "Generate a single-use scheduling link for one customer",
+    "expectedIds": [
+      "CALENDLY_CREATE_SINGLE_USE_SCHEDULING_LINK"
+    ]
+  },
+  {
+    "app": "calendly",
+    "prompt": "Is invitee ki event ID se details nikaalo",
+    "expectedIds": [
+      "CALENDLY_GET_EVENT_INVITEE"
+    ]
+  },
+  {
+    "app": "adobe_acrobat_sign",
+    "prompt": "Give me the events recorded for this agreement, don't sign it",
+    "expectedIds": [
+      "ADOBE_ACROBAT_SIGN_LIST_AGREEMENT_EVENTS"
+    ]
+  },
+  {
+    "apps": [
+      "gmail",
+      "googlecontacts"
+    ],
+    "prompt": "Find this person's entry in Google Contacts, then prepare a new Gmail draft for the same person",
+    "expectedIds": [
+      "GOOGLECONTACTS_SEARCH_CONTACTS",
+      "GMAIL_CREATE_EMAIL_DRAFT"
+    ]
+  },
+  {
+    "apps": [
+      "salesforce",
+      "slack"
+    ],
+    "prompt": "Read the list of Salesforce contacts and post an update to the Slack sales channel",
+    "expectedIds": [
+      "SALESFORCE_LIST_CONTACTS",
+      "SLACK_SEND_MESSAGE"
+    ]
+  },
+  {
+    "apps": [
+      "googledrive",
+      "notion"
+    ],
+    "prompt": "Find my contract file in Drive and search Notion for the contract page",
+    "expectedIds": [
+      "GOOGLEDRIVE_FIND_FILE",
+      "NOTION_SEARCH_NOTION_PAGE"
+    ]
+  },
+  {
+    "apps": [
+      "googlemeet",
+      "googlesheets"
+    ],
+    "prompt": "Google Meet ke participants list kro, phir Sheet me rows append kro",
+    "expectedIds": [
+      "GOOGLEMEET_LIST_PARTICIPANTS",
+      "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"
+    ]
+  }
+]

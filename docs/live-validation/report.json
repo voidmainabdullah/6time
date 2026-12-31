@@ -1,0 +1,1810 @@
+{
+  "intent": {
+    "total": 22,
+    "wrong": 0,
+    "falseChange": 0,
+    "modelAsked": 6,
+    "rows": [
+      {
+        "msg": "How can I create an automation?",
+        "expected": false,
+        "gate": "question/false",
+        "arbitrated": true,
+        "verdict": {
+          "wantsChange": false,
+          "confidence": 1,
+          "speechAct": "question",
+          "reason": "The user is asking for information on how to perform a task rather than requesting a specific change to the CRM."
+        },
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 2,
+          "ms": 1152,
+          "inTokens": 393,
+          "outTokens": 43,
+          "thoughtTokens": 99,
+          "models": [
+            "gemini-3-flash-preview",
+            "gemini-3.1-flash-lite"
+          ]
+        }
+      },
+      {
+        "msg": "Let's discuss an automation for emails",
+        "expected": false,
+        "gate": "conversation/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "What would happen if I deleted the Deals module?",
+        "expected": false,
+        "gate": "question/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "maan lo main Deals module delete kar dun to kya hoga",
+        "expected": false,
+        "gate": "question/false",
+        "arbitrated": true,
+        "verdict": {
+          "wantsChange": false,
+          "confidence": 1,
+          "speechAct": "question",
+          "reason": "The user is asking a hypothetical question about the consequences of an action, not requesting the action itself."
+        },
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 1,
+          "ms": 749,
+          "inTokens": 397,
+          "outTokens": 41,
+          "thoughtTokens": 111,
+          "models": [
+            "gemini-3.1-flash-lite"
+          ]
+        }
+      },
+      {
+        "msg": "I was thinking maybe a pipeline for renewals?",
+        "expected": false,
+        "gate": "question/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "shayad hum ek form bana sakte hain",
+        "expected": false,
+        "gate": "conversation/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "sales ko behtar karna hai",
+        "expected": false,
+        "gate": "brainstorm/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "kya hum email automation ke baare mein baat kar sakte hain?",
+        "expected": false,
+        "gate": "question/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "automation kaise banate hain?",
+        "expected": false,
+        "gate": "question/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "Show analytics aur report banao",
+        "expected": false,
+        "gate": "analysis/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "Leads analyze karo aur companies ke duplicate records find karo.",
+        "expected": false,
+        "gate": "analysis/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "Check all existing relationships and fix broken field mappings.",
+        "expected": true,
+        "gate": "conversation/false",
+        "arbitrated": true,
+        "verdict": {
+          "wantsChange": true,
+          "confidence": 1,
+          "speechAct": "instruction",
+          "reason": "The user explicitly asks to 'fix' broken field mappings, which constitutes a change request."
+        },
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 1,
+          "ms": 767,
+          "inTokens": 396,
+          "outTokens": 37,
+          "thoughtTokens": 112,
+          "models": [
+            "gemini-3.1-flash-lite"
+          ]
+        }
+      },
+      {
+        "msg": "Fix broken field mappings",
+        "expected": true,
+        "gate": "ambiguous/false",
+        "arbitrated": true,
+        "verdict": {
+          "wantsChange": true,
+          "confidence": 1,
+          "speechAct": "instruction",
+          "reason": "The user is explicitly asking to fix/modify field mappings in the CRM."
+        },
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 1,
+          "ms": 785,
+          "inTokens": 390,
+          "outTokens": 36,
+          "thoughtTokens": 99,
+          "models": [
+            "gemini-3.1-flash-lite"
+          ]
+        }
+      },
+      {
+        "msg": "agar deal won ho jaye to company ka status customer kar do",
+        "expected": true,
+        "gate": "question/false",
+        "arbitrated": true,
+        "verdict": {
+          "wantsChange": true,
+          "confidence": 1,
+          "speechAct": "conditional_instruction",
+          "reason": "The user is setting up a conditional rule to update a company status when a deal is won."
+        },
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 1,
+          "ms": 780,
+          "inTokens": 398,
+          "outTokens": 40,
+          "thoughtTokens": 106,
+          "models": [
+            "gemini-3.1-flash-lite"
+          ]
+        }
+      },
+      {
+        "msg": "If a deal is won, update the company status to customer",
+        "expected": true,
+        "gate": "modify/true",
+        "arbitrated": false,
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "Can you add a phone field to Leads?",
+        "expected": true,
+        "gate": "modify/true",
+        "arbitrated": false,
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "kya aap Leads mein phone field add kar sakte ho?",
+        "expected": true,
+        "gate": "question/false",
+        "arbitrated": true,
+        "verdict": {
+          "wantsChange": true,
+          "confidence": 1,
+          "speechAct": "polite_request",
+          "reason": "The user is explicitly asking to add a new field to the CRM."
+        },
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 1,
+          "ms": 728,
+          "inTokens": 397,
+          "outTokens": 36,
+          "thoughtTokens": 113,
+          "models": [
+            "gemini-3.1-flash-lite"
+          ]
+        }
+      },
+      {
+        "msg": "Leads module bana do",
+        "expected": true,
+        "gate": "modify/true",
+        "arbitrated": false,
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "\u0645\u062c\u06be\u06d2 \u0644\u06cc\u0688\u0632 \u06a9\u0627 \u0627\u06cc\u06a9 \u0645\u0627\u0688\u06cc\u0648\u0644 \u0628\u0646\u0627 \u062f\u0648",
+        "expected": true,
+        "gate": "modify/true",
+        "arbitrated": false,
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "Create a Sales CRM",
+        "expected": true,
+        "gate": "build/true",
+        "arbitrated": false,
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "actually make that field required",
+        "expected": true,
+        "gate": "modify/true",
+        "arbitrated": false,
+        "final": true,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      },
+      {
+        "msg": "nahi rehne do",
+        "expected": false,
+        "gate": "followup/false",
+        "arbitrated": false,
+        "final": false,
+        "ok": true,
+        "usage": {
+          "calls": 0,
+          "ms": 0,
+          "inTokens": 0,
+          "outTokens": 0,
+          "thoughtTokens": 0,
+          "models": []
+        }
+      }
+    ]
+  },
+  "core/How can I create an automation?": {
+    "note": "question",
+    "expected": [
+      "conversation"
+    ],
+    "strategy": "conversation",
+    "mode": "workflow",
+    "reason": "nothing to change or compute: one reply, no agents",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "automation",
+        "instruction": "How can I create an automation?",
+        "dependsOn": []
+      }
+    ],
+    "ops": [],
+    "revisions": 0,
+    "stats": {
+      "proposals": 0,
+      "routerCalls": 0,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 0,
+      "ms": 0,
+      "inTokens": 0,
+      "outTokens": 0,
+      "thoughtTokens": 0,
+      "models": []
+    }
+  },
+  "core/automation kaise banate hain?": {
+    "note": "Roman Urdu question",
+    "expected": [
+      "conversation"
+    ],
+    "strategy": "conversation",
+    "mode": "workflow",
+    "reason": "nothing to change or compute: one reply, no agents",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "automation",
+        "instruction": "automation kaise banate hain?",
+        "dependsOn": []
+      }
+    ],
+    "ops": [],
+    "revisions": 0,
+    "stats": {
+      "proposals": 0,
+      "routerCalls": 0,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 0,
+      "ms": 0,
+      "inTokens": 0,
+      "outTokens": 0,
+      "thoughtTokens": 0,
+      "models": []
+    }
+  },
+  "core/Add a Phone field to Leads": {
+    "note": "one specialist job",
+    "expected": [
+      "single_agent"
+    ],
+    "strategy": "single_agent",
+    "mode": "workflow",
+    "reason": "one specialist job",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "struct",
+        "instruction": "Add a Phone field to Leads",
+        "dependsOn": []
+      }
+    ],
+    "ops": [
+      "field.add:add_phone_field_to_leads"
+    ],
+    "evaluation": {
+      "ok": true,
+      "failed": [],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Add a Phone field to the Leads module",
+            "satisfied": true,
+            "evidence": "add_phone_field_to_leads adds a field with id 'phone' and type 'phone' to the 'leads' module",
+            "severity": "low"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "revisions": 0,
+    "stats": {
+      "proposals": 1,
+      "routerCalls": 0,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 3,
+      "ms": 2309,
+      "inTokens": 2209,
+      "outTokens": 159,
+      "thoughtTokens": 321,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/Create a Sales Notes module. Add an automation that creates a task when a note is created.": {
+    "note": "dependent jobs",
+    "expected": [
+      "sequential"
+    ],
+    "strategy": "sequential",
+    "mode": "workflow",
+    "reason": "jobs build on each other: fixed order",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "schema",
+        "instruction": "Create a Sales Notes module.",
+        "dependsOn": []
+      },
+      {
+        "agent": "automation",
+        "instruction": "Add an automation that creates a task when a note is created.",
+        "dependsOn": [
+          "task_schema"
+        ]
+      }
+    ],
+    "ops": [
+      "module.create:sales_notes_module",
+      "workflow.create:create_task_on_note_creation"
+    ],
+    "evaluation": {
+      "ok": true,
+      "failed": [],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Create a Sales Notes module",
+            "satisfied": true,
+            "evidence": "sales_notes_module creates the module",
+            "severity": "low"
+          },
+          {
+            "text": "Add an automation that creates a task when a note is created",
+            "satisfied": true,
+            "evidence": "create_task_on_note_creation triggers on record_created in sales_notes and creates a task",
+            "severity": "low"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "revisions": 0,
+    "stats": {
+      "proposals": 2,
+      "routerCalls": 0,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 3,
+      "ms": 3202,
+      "inTokens": 4349,
+      "outTokens": 584,
+      "thoughtTokens": 350,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/Create Leads and Deals modules linked together. Keep the lead status in sync with the deal stage with a data flow. Add an automation that notifies when a deal is won.": {
+    "note": "multi-domain",
+    "expected": [
+      "sequential",
+      "hierarchical",
+      "orchestrator_workers"
+    ],
+    "strategy": "sequential",
+    "mode": "workflow",
+    "reason": "jobs build on each other: fixed order",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "schema",
+        "instruction": "Create Leads and Deals modules linked together.",
+        "dependsOn": []
+      },
+      {
+        "agent": "dataflow",
+        "instruction": "Keep the lead status in sync with the deal stage with a data flow.",
+        "dependsOn": [
+          "task_schema"
+        ]
+      },
+      {
+        "agent": "automation",
+        "instruction": "Add an automation that notifies when a deal is won.",
+        "dependsOn": [
+          "task_schema"
+        ]
+      }
+    ],
+    "ops": [
+      "dataflow.create:sync_lead_status_to_deal_stage",
+      "workflow.create:notify_deal_won"
+    ],
+    "evaluation": {
+      "ok": false,
+      "failed": [
+        "Create Leads and Deals modules linked together."
+      ],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Create Leads and Deals modules linked together.",
+            "satisfied": false,
+            "problem": "The modules already exist, but they are not linked to each other. A relationship field is missing to connect Leads to Deals.",
+            "severity": "high"
+          },
+          {
+            "text": "Keep the lead status in sync with the deal stage with a data flow.",
+            "satisfied": true,
+            "evidence": "sync_lead_status_to_deal_stage",
+            "severity": "low"
+          },
+          {
+            "text": "Add an automation that notifies when a deal is won.",
+            "satisfied": true,
+            "evidence": "notify_deal_won",
+            "severity": "low"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "revisions": 1,
+    "stats": {
+      "proposals": 4,
+      "routerCalls": 0,
+      "parallelLayers": 1,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 6,
+      "ms": 11018,
+      "inTokens": 8783,
+      "outTokens": 1398,
+      "thoughtTokens": 1954,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/Leads mein Source naam ka dropdown field add karo, phir Contacts ke liye ek form bana do": {
+    "note": "Hinglish compound",
+    "expected": [
+      "sequential",
+      "parallel",
+      "single_agent"
+    ],
+    "strategy": "sequential",
+    "mode": "workflow",
+    "reason": "jobs build on each other: fixed order",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "schema",
+        "instruction": "Contacts ke liye ek form bana do",
+        "dependsOn": []
+      },
+      {
+        "agent": "struct",
+        "instruction": "Leads mein Source naam ka dropdown field add karo",
+        "dependsOn": [
+          "task_schema"
+        ]
+      }
+    ],
+    "ops": [
+      "form.create:contacts_form_001",
+      "field.add:add_source_field_to_leads"
+    ],
+    "evaluation": {
+      "ok": true,
+      "failed": [],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Add a dropdown field named 'Source' to the Leads module.",
+            "satisfied": true,
+            "evidence": "add_source_field_to_leads adds a dropdown field 'source' to 'leads'.",
+            "severity": "low"
+          },
+          {
+            "text": "Create a form for the Contacts module.",
+            "satisfied": true,
+            "evidence": "contacts_form_001 creates a form for the 'contacts' module.",
+            "severity": "low"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "revisions": 0,
+    "stats": {
+      "proposals": 2,
+      "routerCalls": 1,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 4,
+      "ms": 3878,
+      "inTokens": 4729,
+      "outTokens": 565,
+      "thoughtTokens": 544,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/Create a Renewals module with a Renewal Date field and a Renewal Status dropdown (Due, Renewed, Churned), then add a dashboard of renewals by status, a data flow that sets the Company Industry to \"Customer\" when a renewal is Renewed, and an automation that creates a follow-up task 30 days before the renewal date. Then verify everything and give me a report.": {
+    "note": "many domains",
+    "expected": [
+      "hierarchical",
+      "sequential",
+      "orchestrator_workers"
+    ],
+    "strategy": "hierarchical",
+    "mode": "hybrid",
+    "reason": "5 kinds of work with medium risk: managers over specialists",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "schema",
+        "instruction": "Create a Renewals module with a Renewal Date field and a Renewal Status dropdown",
+        "dependsOn": []
+      },
+      {
+        "agent": "dataflow",
+        "instruction": "a data flow that sets the Company Industry to \"Customer\" when a renewal is Renew",
+        "dependsOn": [
+          "task_schema"
+        ]
+      },
+      {
+        "agent": "automation",
+        "instruction": "a data flow that sets the Company Industry to \"Customer\" when a renewal is Renew",
+        "dependsOn": [
+          "task_schema"
+        ]
+      },
+      {
+        "agent": "verification",
+        "instruction": "Then verify everything and give me a report.",
+        "dependsOn": [
+          "task_dataflow",
+          "task_automation"
+        ]
+      },
+      {
+        "agent": "reporting",
+        "instruction": "Then verify everything and give me a report.",
+        "dependsOn": [
+          "task_verification"
+        ]
+      }
+    ],
+    "ops": [
+      "module.create:renewals_module_create",
+      "dashboard.create:renewals_dashboard_create",
+      "workflow.create:renewal_followup_automation"
+    ],
+    "evaluation": {
+      "ok": false,
+      "failed": [
+        "Data flow to set Company Industry to 'Customer' when Renewal Status is 'Renewed'"
+      ],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Create a Renewals module with Renewal Date and Renewal Status fields",
+            "satisfied": true,
+            "evidence": "renewals_module_create creates the module and fields",
+            "severity": "low"
+          },
+          {
+            "text": "Create a dashboard of renewals by status",
+            "satisfied": true,
+            "evidence": "renewals_dashboard_create creates the dashboard with a chart widget",
+            "severity": "low"
+          },
+          {
+            "text": "Data flow to set Company Industry to 'Customer' when Renewal Status is 'Renewed'",
+            "satisfied": false,
+            "problem": "No operation provided to update the Company module based on Renewal status changes.",
+            "severity": "high"
+          },
+          {
+            "text": "Automation to create a follow-up task 30 days before the renewal date",
+            "satisfied": true,
+            "evidence": "renewal_followup_automation creates a task 30 days before the date",
+            "severity": "low"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "revisions": 1,
+    "stats": {
+      "proposals": 6,
+      "routerCalls": 0,
+      "parallelLayers": 1,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 9,
+      "ms": 10923,
+      "inTokens": 13047,
+      "outTokens": 2120,
+      "thoughtTokens": 1552,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/Make it better": {
+    "note": "ambiguous request",
+    "expected": [
+      "single_agent",
+      "conversation"
+    ],
+    "strategy": "single_agent",
+    "mode": "agent",
+    "reason": "the request could not be placed on specialists with confidence: the model routes it, the code verifies",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [],
+    "ops": [
+      "dataflow.create:sync_lead_status_to_contact_lifecycle",
+      "pipeline.create:lead_pipeline",
+      "pipeline.create:deal_pipeline"
+    ],
+    "evaluation": {
+      "ok": false,
+      "failed": [
+        "Improve the CRM system"
+      ],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Improve the CRM system",
+            "satisfied": false,
+            "problem": "The request 'Make it better' is too vague to define specific functional requirements.",
+            "severity": "medium"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": [
+          "sync_lead_status_to_contact_lifecycle",
+          "lead_pipeline",
+          "deal_pipeline"
+        ]
+      }
+    },
+    "revisions": 0,
+    "stats": {
+      "proposals": 1,
+      "routerCalls": 1,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 3,
+      "ms": 2857,
+      "inTokens": 2990,
+      "outTokens": 491,
+      "thoughtTokens": 302,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/Create a CRM and add its forms and workflows.": {
+    "note": "multi-objective, no punctuation",
+    "expected": [
+      "sequential",
+      "single_agent",
+      "hierarchical"
+    ],
+    "strategy": "sequential",
+    "mode": "workflow",
+    "reason": "jobs build on each other: fixed order",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "schema",
+        "instruction": "Create a CRM and add its forms",
+        "dependsOn": []
+      },
+      {
+        "agent": "automation",
+        "instruction": "add its workflows",
+        "dependsOn": [
+          "task_schema"
+        ]
+      }
+    ],
+    "ops": [
+      "form.create:leads_form",
+      "form.create:contacts_form",
+      "form.create:companies_form",
+      "form.create:deals_form"
+    ],
+    "evaluation": {
+      "ok": false,
+      "failed": [
+        "Add workflows for the CRM"
+      ],
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Create a CRM",
+            "satisfied": true,
+            "evidence": "The CRM modules (leads, contacts, companies, deals) already exist.",
+            "severity": "low"
+          },
+          {
+            "text": "Add forms for the CRM modules",
+            "satisfied": true,
+            "evidence": "leads_form, contacts_form, companies_form, deals_form create forms for all modules.",
+            "severity": "low"
+          },
+          {
+            "text": "Add workflows for the CRM",
+            "satisfied": false,
+            "problem": "No operations were provided to create workflows (automations).",
+            "severity": "high"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "revisions": 1,
+    "stats": {
+      "proposals": 4,
+      "routerCalls": 1,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 8,
+      "ms": 8152,
+      "inTokens": 8960,
+      "outTokens": 1359,
+      "thoughtTokens": 780,
+      "models": [
+        "gemini-3.1-flash-lite",
+        "gemini-3-flash-preview"
+      ]
+    }
+  },
+  "core/Leads analyze karo aur companies ke duplicate records find karo.": {
+    "note": "two read objectives (Roman Urdu)",
+    "expected": [
+      "single_agent",
+      "parallel",
+      "conversation"
+    ],
+    "strategy": "single_agent",
+    "mode": "workflow",
+    "reason": "one read-only job",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [
+      {
+        "agent": "analytics",
+        "instruction": "companies ke duplicate records find karo",
+        "dependsOn": []
+      }
+    ],
+    "ops": [],
+    "evaluation": {
+      "ok": true,
+      "failed": []
+    },
+    "revisions": 0,
+    "stats": {
+      "proposals": 0,
+      "routerCalls": 1,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 1,
+      "ms": 684,
+      "inTokens": 602,
+      "outTokens": 27,
+      "thoughtTokens": 96,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "core/deal-validation-workflow": {
+    "request": "Create an automation on Deals: when a deal is moved to Won and its Amount is empty, notify \"Won deal needs an amount\".",
+    "strategy": "single_agent",
+    "workflow": {
+      "id": "notify_won_deal_empty_amount",
+      "moduleId": "deals",
+      "name": "Notify when Won deal has empty amount",
+      "trigger": {
+        "type": "field_changed",
+        "fieldId": "stage"
+      },
+      "actions": [
+        {
+          "id": "a1",
+          "type": "notify",
+          "message": "Won deal needs an amount"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "c1",
+          "fieldId": "stage",
+          "op": "equals",
+          "value": "won"
+        },
+        {
+          "id": "c2",
+          "fieldId": "amount",
+          "op": "empty"
+        }
+      ]
+    },
+    "revisions": 0,
+    "evaluation": {
+      "passed": [],
+      "failed": [],
+      "missing": [],
+      "ok": true,
+      "semantic": {
+        "requirements": [
+          {
+            "text": "Create an automation on Deals that notifies the user when a deal is moved to Won and the Amount is empty.",
+            "satisfied": true,
+            "evidence": "notify_won_deal_empty_amount: This workflow triggers on stage change, checks if stage is 'won' and amount is empty, and sends the notification.",
+            "severity": "low"
+          }
+        ],
+        "contradictions": [],
+        "unexpected": []
+      }
+    },
+    "issues": [],
+    "usage": {
+      "calls": 2,
+      "ms": 2486,
+      "inTokens": 2330,
+      "outTokens": 311,
+      "thoughtTokens": 230,
+      "models": [
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  },
+  "crm": [
+    {
+      "id": "A modules and fields",
+      "request": "Create a Sales CRM with four modules. Leads: name, email, phone, source (dropdown: Web, Referral, Event), status (dropdown: New, Contacted, Qualified, Lost). Contacts: name, email, lifecycle stage (dropdown: Subscriber, Sales Qualified, Customer). Companies: name, industry, website. Deals: title, amount (currency), stage (dropdown: Open, Won, Lost), close date.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "module.create:leads_module",
+        "module.create:contacts_module",
+        "module.create:companies_module",
+        "module.create:deals_module"
+      ],
+      "approval": {
+        "risk": "low",
+        "planVersion": 1,
+        "modules": {
+          "created": [
+            "leads",
+            "contacts",
+            "companies",
+            "deals"
+          ],
+          "touched": []
+        },
+        "fields": [
+          "leads.lead_name",
+          "leads.lead_email",
+          "leads.lead_phone",
+          "leads.lead_source",
+          "leads.lead_status",
+          "contacts.contact_name",
+          "contacts.contact_email",
+          "contacts.contact_lifecycle_stage",
+          "companies.company_name",
+          "companies.company_industry",
+          "companies.company_website",
+          "deals.deal_title",
+          "deals.deal_amount",
+          "deals.deal_stage",
+          "deals.deal_close_date"
+        ],
+        "relationships": [],
+        "workflows": [],
+        "dataFlows": [],
+        "outcome": []
+      },
+      "response": "Plan ready: 4 changes: module.create. Risk: low. Nothing has been changed. Approve, edit or reject it.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "leads_module:done",
+          "contacts_module:done",
+          "companies_module:done",
+          "deals_module:done"
+        ],
+        "response": "Applied 4 changes and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "fourModules": true,
+        "leadStatusDropdown": true,
+        "leadSourceOptions": true,
+        "lifecycleDropdown3": true,
+        "dealAmountCurrency": true,
+        "dealStageOptions": true,
+        "dealCloseDate": true
+      },
+      "created": [],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(3)",
+          "Deals(4)",
+          "Leads(5)"
+        ],
+        "objects": [],
+        "flows": []
+      },
+      "usage": {
+        "calls": 5,
+        "ms": 6578,
+        "inTokens": 4415,
+        "outTokens": 2095,
+        "thoughtTokens": 446,
+        "models": [
+          "gemini-3-flash-preview",
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    },
+    {
+      "id": "B relationships",
+      "request": "Link each Contact to one Company, each Deal to one Company and one Contact, and each Lead to one Contact.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "field.add:add_company_to_contact",
+        "field.add:add_company_to_deal",
+        "field.add:add_contact_to_deal",
+        "field.add:add_contact_to_lead"
+      ],
+      "approval": {
+        "risk": "low",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "contacts",
+            "companies",
+            "deals",
+            "leads"
+          ]
+        },
+        "fields": [
+          "contacts.contact_company",
+          "deals.deal_company",
+          "deals.deal_contact",
+          "leads.lead_contact"
+        ],
+        "relationships": [
+          "contacts.contact_company -> companies",
+          "deals.deal_company -> companies",
+          "deals.deal_contact -> contacts",
+          "leads.lead_contact -> contacts"
+        ],
+        "workflows": [],
+        "dataFlows": [],
+        "outcome": []
+      },
+      "response": "Plan ready: 4 changes: field.add. Risk: low. Nothing has been changed. Approve, edit or reject it.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "add_company_to_contact:done",
+          "add_company_to_deal:done",
+          "add_contact_to_deal:done",
+          "add_contact_to_lead:done"
+        ],
+        "response": "Applied 4 changes and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "contactToCompany": true,
+        "dealToCompany": true,
+        "dealToContact": true,
+        "leadToContact": true
+      },
+      "created": [],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(6)",
+          "Leads(6)"
+        ],
+        "objects": [],
+        "flows": []
+      },
+      "usage": {
+        "calls": 3,
+        "ms": 3473,
+        "inTokens": 3381,
+        "outTokens": 876,
+        "thoughtTokens": 333,
+        "models": [
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    },
+    {
+      "id": "C field-to-field data flow with a condition",
+      "request": "When a Lead's status changes to Qualified, set the linked Contact's lifecycle stage to Sales Qualified.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "dataflow.create:lead_status_to_contact_lifecycle"
+      ],
+      "approval": {
+        "risk": "medium",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "leads",
+            "contacts"
+          ]
+        },
+        "fields": [],
+        "relationships": [],
+        "workflows": [],
+        "dataFlows": [
+          "leads.lead_status -> contacts.contact_lifecycle_stage"
+        ],
+        "outcome": [
+          "Data flow \"Sync Lead Status to Contact Lifecycle\" is created switched off."
+        ]
+      },
+      "response": "Plan ready: 1 change: dataflow.create. Risk: medium. Nothing has been changed. Approve, edit or reject it.\nData flow lead_status_to_contact_lifecycle: valid. It is created disabled.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "lead_status_to_contact_lifecycle:done"
+        ],
+        "response": "Applied 1 change and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "flowExists": true,
+        "createdDisabled": true,
+        "hasCondition": true,
+        "sourceIsLeadStatus": true,
+        "targetIsLifecycle": true,
+        "pathThroughLeadToContactLink": true,
+        "writesSalesQualified": true
+      },
+      "created": [
+        "dataflow:lead_status_to_contact_lifecycle {\"source\":{\"fieldId\":\"lead_status\",\"objectId\":\"leads\"},\"target\":{\"fieldId\":\"contact_lifecycle_stage\",\"objectId\":\"contacts\"},\"path\":[{\"fieldId\":\"lead_contact\",\"objectId\":\"contacts\",\"direction\":\"forward\"}],\"trigger\":{\"type\":\"record.created_or_updated\"},\"conditions\":[{\"op\":\"equals\",\"value\":\"qualified\",\"fieldId\":\"lead_status\"}],\"value\":{\"kind\":\"constant\",\"value\":\"sales_qualified\"}}"
+      ],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(6)",
+          "Leads(6)"
+        ],
+        "objects": [],
+        "flows": [
+          "lead_status_to_contact_lifecycle:off"
+        ]
+      },
+      "usage": {
+        "calls": 3,
+        "ms": 2894,
+        "inTokens": 3357,
+        "outTokens": 410,
+        "thoughtTokens": 333,
+        "models": [
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    },
+    {
+      "id": "D dropdown value mapping",
+      "request": "Keep the contact's lifecycle stage in sync with the stage of their deal: Open should give Sales Qualified, Won should give Customer, Lost should give Subscriber.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "dataflow.create:sync_deal_stage_to_contact_lifecycle"
+      ],
+      "approval": {
+        "risk": "medium",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "deals",
+            "contacts"
+          ]
+        },
+        "fields": [],
+        "relationships": [],
+        "workflows": [],
+        "dataFlows": [
+          "deals.deal_stage -> contacts.contact_lifecycle_stage"
+        ],
+        "outcome": [
+          "Data flow \"Sync Deal Stage to Contact Lifecycle\" is created switched off."
+        ]
+      },
+      "response": "Plan ready: 1 change: dataflow.create. Risk: medium. Nothing has been changed. Approve, edit or reject it.\nData flow sync_deal_stage_to_contact_lifecycle: valid. It is created disabled.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "sync_deal_stage_to_contact_lifecycle:done"
+        ],
+        "response": "Applied 1 change and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "mapFlowExists": true,
+        "threeMappings": true,
+        "wonToCustomer": true,
+        "openToSalesQualified": true,
+        "lostToSubscriber": true
+      },
+      "created": [
+        "dataflow:sync_deal_stage_to_contact_lifecycle {\"source\":{\"fieldId\":\"deal_stage\",\"objectId\":\"deals\"},\"target\":{\"fieldId\":\"contact_lifecycle_stage\",\"objectId\":\"contacts\"},\"path\":[{\"fieldId\":\"deal_contact\",\"objectId\":\"contacts\",\"direction\":\"forward\"}],\"trigger\":{\"type\":\"record.created_or_updated\"},\"conditions\":[],\"value\":{\"map\":[{\"to\":\"sales_qualified\",\"from\":\"open\"},{\"to\":\"customer\",\"from\":\"won\"},{\"to\":\"subscriber\",\"from\":\"lost\"}],\"kind\":\"map\"}}"
+      ],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(6)",
+          "Leads(6)"
+        ],
+        "objects": [],
+        "flows": [
+          "sync_deal_stage_to_contact_lifecycle:off",
+          "lead_status_to_contact_lifecycle:off"
+        ]
+      },
+      "usage": {
+        "calls": 2,
+        "ms": 2123,
+        "inTokens": 2981,
+        "outTokens": 372,
+        "thoughtTokens": 242,
+        "models": [
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    },
+    {
+      "id": "E calculation and validation rule",
+      "request": "On Deals add a calculated field \"Weighted Amount\" that is Amount times 0.5, and a validation rule that a Deal cannot be Won when its Amount is empty.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "formula.create:create_weighted_amount_field",
+        "workflow.create:notify_won_without_amount"
+      ],
+      "approval": {
+        "risk": "medium",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "deals"
+          ]
+        },
+        "fields": [],
+        "relationships": [],
+        "workflows": [
+          "Notify if Won without Amount"
+        ],
+        "dataFlows": [],
+        "outcome": [
+          "Automation \"Notify if Won without Amount\" is created switched off."
+        ]
+      },
+      "response": "Plan ready: 2 changes: formula.create, workflow.create. Risk: medium. Nothing has been changed. Approve, edit or reject it.\nNot possible in this app, so it is not in the plan:\n- Prevent a Deal from being set to 'Won' if the Amount is empty: Platform limits prevent blocking a record from saving via validation rules. The proposed automation only notifies the user, it does not prevent the action.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "create_weighted_amount_field:done",
+          "notify_won_without_amount:done"
+        ],
+        "response": "Applied 2 changes and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "formulaFieldExists": true,
+        "validationClosestEquivalentOnly": true
+      },
+      "created": [
+        "workflow:notify_won_without_amount {\"id\":\"notify_won_without_amount\",\"name\":\"Notify if Won without Amount\",\"origin\":\"ai\",\"actions\":[{\"id\":\"a1\",\"type\":\"notify\",\"message\":\"A deal cannot be set to Won without an Amount.\"}],\"enabled\":false,\"trigger\":{\"type\":\"field_changed\",\"value\":\"won\",\"fieldId\":\"deal_stage\"},\"moduleId\":\"deals\",\"createdAt\":\"2026-12-19T20:13:16.676Z\",\"updatedAt\":\"2026-12-19T20:13:16.676Z\",\"conditions\":[{\"id\":\"c1\",\"op\":\"empty\",\"fieldId\":\"deal_amount\"}],\"workspaceId\":\"ws_live_crm\",\"consequential\":true}"
+      ],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(7)",
+          "Leads(6)"
+        ],
+        "objects": [
+          "workflow:notify_won_without_amount"
+        ],
+        "flows": [
+          "sync_deal_stage_to_contact_lifecycle:off",
+          "lead_status_to_contact_lifecycle:off"
+        ]
+      },
+      "usage": {
+        "calls": 3,
+        "ms": 3946,
+        "inTokens": 2976,
+        "outTokens": 446,
+        "thoughtTokens": 884,
+        "models": [
+          "gemini-3.1-flash-lite",
+          "gemini-3-flash-preview"
+        ]
+      }
+    },
+    {
+      "id": "F form with conditional fields",
+      "request": "Create a form for new Leads asking for name, email, phone and source, and show the phone question only when source is Referral.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "form.create:new_lead_form"
+      ],
+      "approval": {
+        "risk": "low",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "leads"
+          ]
+        },
+        "fields": [],
+        "relationships": [],
+        "workflows": [],
+        "dataFlows": [],
+        "outcome": []
+      },
+      "response": "Plan ready: 1 change: form.create. Risk: low. Nothing has been changed. Approve, edit or reject it.\nNot possible in this app, so it is not in the plan:\n- Show the phone question only when source is Referral: Platform does not support conditional field visibility.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "new_lead_form:done"
+        ],
+        "response": "Applied 1 change and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "formExists": true,
+        "hasFourFields": true
+      },
+      "created": [
+        "form:new_lead_form {\"id\":\"new_lead_form\",\"name\":\"New Lead Form\",\"fieldIds\":[\"lead_name\",\"lead_email\",\"lead_source\",\"lead_phone\"],\"moduleId\":\"leads\",\"createdAt\":\"2026-12-19T20:13:30.090Z\",\"published\":false,\"updatedAt\":\"2026-12-19T20:13:30.090Z\",\"workspaceId\":\"ws_live_crm\"}"
+      ],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(7)",
+          "Leads(6)"
+        ],
+        "objects": [
+          "form:new_lead_form",
+          "workflow:notify_won_without_amount"
+        ],
+        "flows": [
+          "sync_deal_stage_to_contact_lifecycle:off",
+          "lead_status_to_contact_lifecycle:off"
+        ]
+      },
+      "usage": {
+        "calls": 3,
+        "ms": 2621,
+        "inTokens": 3542,
+        "outTokens": 271,
+        "thoughtTokens": 327,
+        "models": [
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    },
+    {
+      "id": "G workflow with real trigger and actions",
+      "request": "On Deals, when the stage changes to Won, create a follow-up task due in 3 days titled \"Send onboarding\" and notify \"Deal won\".",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "workflow.create:deal_won_automation"
+      ],
+      "approval": {
+        "risk": "medium",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "deals"
+          ]
+        },
+        "fields": [],
+        "relationships": [],
+        "workflows": [
+          "Deal Won Automation"
+        ],
+        "dataFlows": [],
+        "outcome": [
+          "Automation \"Deal Won Automation\" is created switched off."
+        ]
+      },
+      "response": "Plan ready: 1 change: workflow.create. Risk: medium. Nothing has been changed. Approve, edit or reject it.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "deal_won_automation:done"
+        ],
+        "response": "Applied 1 change and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "workflowExists": true,
+        "disabled": true,
+        "triggerWatchesStage": true,
+        "firesOnWon": true,
+        "followupIn3Days": true,
+        "notifies": true
+      },
+      "created": [
+        "workflow:deal_won_automation {\"id\":\"deal_won_automation\",\"name\":\"Deal Won Automation\",\"origin\":\"ai\",\"actions\":[{\"id\":\"a1\",\"days\":3,\"type\":\"create_task\",\"title\":\"Send onboarding\"},{\"id\":\"a2\",\"type\":\"notify\",\"message\":\"Deal won\"}],\"enabled\":false,\"trigger\":{\"type\":\"field_changed\",\"fieldId\":\"deal_stage\"},\"moduleId\":\"deals\",\"createdAt\":\"2026-12-19T20:13:39.296Z\",\"updatedAt\":\"2026-12-19T20:13:39.296Z\",\"conditions\":[{\"id\":\"c1\",\"op\":\"equals\",\"value\":\"won\",\"fieldId\":\"deal_stage\"}],\"workspaceId\":\"ws_live_crm\",\"consequential\":true}"
+      ],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(7)",
+          "Leads(6)"
+        ],
+        "objects": [
+          "form:new_lead_form",
+          "workflow:deal_won_automation",
+          "workflow:notify_won_without_amount"
+        ],
+        "flows": [
+          "sync_deal_stage_to_contact_lifecycle:off",
+          "lead_status_to_contact_lifecycle:off"
+        ]
+      },
+      "usage": {
+        "calls": 2,
+        "ms": 2384,
+        "inTokens": 2991,
+        "outTokens": 483,
+        "thoughtTokens": 261,
+        "models": [
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    },
+    {
+      "id": "H dashboard",
+      "request": "Create a Sales dashboard with deals by stage, the total amount of Won deals, and leads by source.",
+      "detected": {
+        "route": "write",
+        "lifecycle": "awaiting_approval",
+        "strategy": "single_agent",
+        "kind": null
+      },
+      "ops": [
+        "dashboard.create:sales_dashboard"
+      ],
+      "approval": {
+        "risk": "low",
+        "planVersion": 1,
+        "modules": {
+          "created": [],
+          "touched": [
+            "deals",
+            "leads"
+          ]
+        },
+        "fields": [],
+        "relationships": [],
+        "workflows": [],
+        "dataFlows": [],
+        "outcome": []
+      },
+      "response": "Plan ready: 1 change: dashboard.create. Risk: low. Nothing has been changed. Approve, edit or reject it.",
+      "noMutationBeforeApproval": true,
+      "outcome": {
+        "lifecycle": "applied",
+        "ok": true,
+        "actions": [
+          "sales_dashboard:done"
+        ],
+        "response": "Applied 1 change and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent."
+      },
+      "checks": {
+        "dashboardExists": true,
+        "threeWidgets": true,
+        "referencesStageField": true,
+        "referencesSource": true
+      },
+      "created": [
+        "dashboard:sales_dashboard {\"id\":\"sales_dashboard\",\"name\":\"Sales Dashboard\",\"widgets\":[{\"h\":1,\"w\":1,\"id\":\"deals_by_stage\",\"agg\":\"count\",\"type\":\"chart\",\"order\":0,\"title\":\"Deals by Stage\",\"fieldId\":\"deal_stage\",\"filters\":[],\"moduleId\":\"deals\",\"dateRange\":\"all\"},{\"h\":1,\"w\":1,\"id\":\"total_won_deals\",\"agg\":\"sum\",\"type\":\"number\",\"order\":1,\"title\":\"Total Amount of Won Deals\",\"fieldId\":\"deal_amount\",\"filters\":[{\"op\":\"equals\",\"value\":\"won\",\"fieldId\":\"deal_stage\"}],\"moduleId\":\"deals\",\"dateRange\":\"all\"},{\"h\":1,\"w\":1,\"id\":\"leads_by_source\",\"agg\":\"count\",\"type\":\"chart\",\"order\":2,\"title\":\"Leads by Source\",\"fieldId\":\"lead_source\",\"filters\":[],\"moduleId\":\"leads\",\"dateRange\":\"all\"}],\"createdAt\":\"2026-12-19T20:13:48.402Z\",\"updatedAt\":\"2026-12-19T20:13:48.402Z\",\"workspaceId\":\"ws_live_crm\"}"
+      ],
+      "state": {
+        "modules": [
+          "Companies(3)",
+          "Contacts(4)",
+          "Deals(7)",
+          "Leads(6)"
+        ],
+        "objects": [
+          "dashboard:sales_dashboard",
+          "form:new_lead_form",
+          "workflow:deal_won_automation",
+          "workflow:notify_won_without_amount"
+        ],
+        "flows": [
+          "sync_deal_stage_to_contact_lifecycle:off",
+          "lead_status_to_contact_lifecycle:off"
+        ]
+      },
+      "usage": {
+        "calls": 2,
+        "ms": 2401,
+        "inTokens": 3008,
+        "outTokens": 524,
+        "thoughtTokens": 213,
+        "models": [
+          "gemini-3.1-flash-lite"
+        ]
+      }
+    }
+  ],
+  "core/Make it better (after the clarification fix)": {
+    "note": "ambiguous request",
+    "expected": [
+      "single_agent",
+      "conversation"
+    ],
+    "strategy": "single_agent",
+    "mode": "agent",
+    "reason": "the request could not be placed on specialists with confidence: the model routes it, the code verifies",
+    "chain": [
+      "profile:true",
+      "route:true",
+      "select:true"
+    ],
+    "tasks": [],
+    "ops": [],
+    "revisions": 0,
+    "stats": {
+      "proposals": 0,
+      "routerCalls": 1,
+      "parallelLayers": 0,
+      "conflicts": []
+    },
+    "usage": {
+      "calls": 2,
+      "ms": 920,
+      "inTokens": 594,
+      "outTokens": 1,
+      "thoughtTokens": 104,
+      "models": [
+        "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite"
+      ]
+    }
+  }
+}

@@ -1,0 +1,549 @@
+@import "tailwindcss";
+@font-face {
+  font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('/fonts/inter-latin-variable.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20A0-20AB,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: Inter; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url('/fonts/inter-latin-ext-variable.woff2') format('woff2');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* `dark:` utilities follow the theme class the app puts on <html>, not the operating system */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Zedue design tokens. Neutral shadcn theme; light by default, dark follows the saved preference.
+ * Every component reads these tokens through the Tailwind aliases below (bg-app, bg-surface, bg-subtle, border-line,
+ * text-fg, text-muted, bg-primary, ...), so changing a value here restyles the whole product.
+ */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* one family everywhere: code and data render in the same sans */
+  --font-mono: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 12px;
+  --radius-3xl: 12px;
+
+  --shadow-*: initial;
+  --shadow-pop: 0 4px 16px var(--shadow-c);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-app: var(--app);
+  --color-side: var(--side);
+  --color-surface: var(--surface);
+  --color-subtle: var(--subtle);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-muted-2: var(--muted-2);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-primary-soft: var(--primary-soft);
+  --color-st-todo: var(--st-todo);
+  --color-st-progress: var(--st-progress);
+  --color-st-done: var(--st-done);
+  --color-st-todo-bg: var(--st-todo-bg);
+  --color-st-progress-bg: var(--st-progress-bg);
+  --color-st-done-bg: var(--st-done-bg);
+  --color-link: var(--link);
+  --color-accent: var(--link);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-upgrade: var(--upgrade);
+}
+
+:root, html.light, html[data-theme="light"] {
+  --app: #ffffff; --side: #f8f8f8; --surface: #ffffff; --subtle: #f4f4f5;
+  --line: #e4e4e7; --line-strong: #d4d4d8; --fg: #18181b;
+  --muted: #52525b; --muted-2: #71717a;
+  --primary: #155DFC; --primary-strong: #1249d1; --primary-soft: #eff6ff;
+  --link: #155DFC; --success: #17824c; --warning: #92600b; --danger: #c62828; --upgrade: #155DFC;
+  --st-todo: #52525b; --st-progress: #155DFC; --st-done: #17824c;
+  --st-todo-bg: #f4f4f5; --st-progress-bg: #eff6ff; --st-done-bg: #ecfdf5;
+  --row-y: 0.6rem; --shadow-c: rgb(24 24 27 / .10);
+  --glass: rgb(0 0 0 / .025); --glass-line: #e4e4e7; --tile-bg: #ffffff;
+  --nc-dashboard: #155DFC; --nc-modules: #52525b; --nc-tools: #17824c; --nc-settings: #92600b;
+  --rail: #000000; --rail-fg: #c4c4c4; --rail-active: #ffffff; --rail-hover: #303030; --rail-link: #90baff;
+  --composer: #ffffff; --composer-line: #e4e4e7; --studio-shell: #ffffff;
+  --radius: .625rem;
+  color-scheme: light;
+}
+html.dark, html[data-theme="dark"] {
+  --app: #242424; --side: #202020; --surface: #2d2d2d; --subtle: #353535;
+  --line: #414141; --line-strong: #575757; --fg: #f4f4f5;
+  --muted: #b0b0b4; --muted-2: #96969d;
+  --primary: #2B7FFF; --primary-strong: #155DFC; --primary-soft: rgb(43 127 255 / .13);
+  --link: #90baff; --success: #75d5a1; --warning: #e7ba65; --danger: #f47777; --upgrade: #90baff;
+  --st-todo: #b0b0b4; --st-progress: #90baff; --st-done: #75d5a1;
+  --st-todo-bg: #353535; --st-progress-bg: rgb(43 127 255 / .15); --st-done-bg: rgb(117 213 161 / .12);
+  --row-y: 0.6rem; --shadow-c: rgb(0 0 0 / .28);
+  --glass: rgb(255 255 255 / .035); --glass-line: #414141; --tile-bg: #303030;
+  --nc-dashboard: #90baff; --nc-modules: #b0b0b4; --nc-tools: #75d5a1; --nc-settings: #e7ba65;
+  --rail: #000000; --rail-fg: #c4c4c4; --rail-active: #ffffff; --rail-hover: #303030; --rail-link: #90baff;
+  --composer: #3a3a3a; --composer-line: #505050; --studio-shell: #202020;
+  color-scheme: dark;
+}
+
+/* shadcn semantic variables; legacy component tokens remain aliases of the same palette. */
+:root {
+  --background: var(--app); --foreground: var(--fg);
+  --card: var(--surface); --card-foreground: var(--fg);
+  --popover: var(--surface); --popover-foreground: var(--fg);
+  --primary-foreground: #fff; --secondary: var(--subtle); --secondary-foreground: var(--fg);
+  --muted-foreground: var(--muted-2); --accent: var(--subtle); --accent-foreground: var(--fg);
+  --destructive: var(--danger); --destructive-foreground: #fff;
+  --border: var(--line); --input: var(--line); --ring: #2B7FFF;
+}
+
+[data-density="compact"] {
+  --row-y: 0.3rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+html {
+  background: var(--app);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--app);
+  color: var(--fg);
+  font-size: 13.5px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea,
+pre,
+code,
+kbd,
+samp {
+  font-family: inherit;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--primary) 45%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+}
+
+/* Text fields use an explicit accessible focus style; the composer owns its focus treatment. */
+input:focus,
+input:focus-visible,
+textarea:focus,
+textarea:focus-visible,
+select:focus,
+select:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+input[data-slot="input"]:focus-visible, textarea[data-slot="textarea"]:focus-visible { border-color:var(--ring); box-shadow: 0 0 0 2px rgb(43 127 255 / .22); }
+
+/* text that settles in out of a blur, used for the AI's progress lines */
+@keyframes blur-in {
+  from { opacity: 0; filter: blur(8px); transform: translateY(2px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+.blur-in { animation: blur-in 0.7s ease-out both; }
+@keyframes blur-pulse {
+  0%, 100% { filter: blur(0); opacity: 1; }
+  50% { filter: blur(1.5px); opacity: 0.6; }
+}
+.blur-pulse { animation: blur-pulse 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .blur-in, .blur-pulse { animation: none; }
+}
+
+.skeleton {
+  background: var(--subtle);
+  border-radius: 8px;
+  animation: pulse-flat 1.4s ease-in-out infinite;
+}
+@keyframes pulse-flat {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 8px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.pop-in {
+  animation: pop-in 0.12s ease-out;
+}
+
+/*
+ * Shared motion for the custom controls (select, date pickers, menus, dialogs): a short fade and scale, a bottom sheet on narrow
+ * screens, and nothing at all for people who ask the system for reduced motion.
+ */
+@keyframes ui-pop {
+  from { opacity: 0; transform: scale(0.97) translateY(-2px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes ui-sheet {
+  from { opacity: 0.6; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes ui-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.ui-pop { animation: ui-pop 0.14s cubic-bezier(0.2, 0.7, 0.2, 1); transform-origin: top center; }
+.ui-pop-up { transform-origin: bottom center; }
+.ui-sheet { animation: ui-sheet 0.16s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.ui-fade { animation: ui-fade 0.14s ease-out; }
+/* dialogs: slide up as a sheet on phones, fade and scale in from the screen's middle everywhere else */
+.ui-dialog { animation: ui-sheet 0.16s cubic-bezier(0.2, 0.7, 0.2, 1); }
+@media (min-width: 640px) {
+  .ui-dialog { animation: ui-pop 0.14s cubic-bezier(0.2, 0.7, 0.2, 1); transform-origin: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ui-pop, .ui-sheet, .ui-fade, .ui-dialog, .pop-in, .slide-in-right, .slide-in-left { animation: none !important; }
+  .ui-motion { transition: none !important; }
+}
+
+/* themed scrollbars, light and dark: thin, quiet, and they follow the theme tokens everywhere (not only in .scroll-thin) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-2);
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* number fields use our own stepper: the browser's spin buttons are hidden */
+input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+@keyframes slide-in-right {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.slide-in-right {
+  animation: slide-in-right 0.16s ease-out;
+}
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: none;
+  }
+}
+.slide-in-left {
+  animation: slide-in-left 0.18s ease-out;
+}
+
+/* indeterminate progress bar of an attached file that is being read */
+@keyframes geni-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-status='reading'] .animate-\[geni-slide_1\.1s_ease-in-out_infinite\] {
+    animation: none;
+  }
+}
+
+/* data flow lines: a subtle dash that travels from source to target */
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+.flow-line-anim {
+  stroke-dasharray: 7 7;
+  animation: flow-dash 1.6s linear infinite;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .flow-line-anim {
+    animation: none;
+    stroke-dasharray: none;
+  }
+  .skeleton {
+    animation: none;
+  }
+}
+
+/* tiny muted uppercase section label (sidebar groups, panel headings) */
+.section-label {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+/* a flat video well: the preview panel shows this and nothing else while there is nothing to preview */
+.video-well {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface);
+}
+.video-well > video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: var(--surface);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* the animated CRM card: cursor glides in and clicks, then the selection box appears */
+.crm-cursor {
+  overflow: visible;
+  transform: translate3d(300px, 0, 0) scale(1);
+  transform-origin: center center;
+  transform-box: fill-box;
+  animation: crm-cursor 5s ease infinite alternate;
+}
+@keyframes crm-cursor {
+  0% { opacity: 0; transform: translate3d(300px, 0, 0) scale(1); }
+  30% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+  60% { opacity: 1; transform: translate3d(-200px, -200px, 0) scale(1); }
+  65% { opacity: 1; transform: translate3d(-200px, -200px, 0) scale(0.95); }
+  70% { opacity: 1; transform: translate3d(-200px, -200px, 0) scale(1); }
+  100% { opacity: 1; transform: translate3d(-300px, -50px, 0) scale(1); }
+}
+.crm-box {
+  opacity: 0;
+  animation: crm-box 5s ease infinite alternate;
+}
+@keyframes crm-box {
+  0%, 60% { opacity: 0; }
+  65%, 100% { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .crm-cursor, .crm-box { animation: none; opacity: 1; transform: none; }
+}
+
+/* things settle in: rise from below out of a blur; lists and grids do it one after another */
+@keyframes rise-in {
+  from { opacity: 0; filter: blur(6px); transform: translateY(10px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+.rise-in { animation: rise-in 0.55s ease-out both; }
+/* the person's own message is readable in its first frame: it only slides, it never fades or blurs in */
+@keyframes slide-in {
+  from { transform: translateY(8px); }
+  to { transform: none; }
+}
+.slide-in { animation: slide-in 0.25s ease-out both; }
+.stagger > * { animation: rise-in 0.55s ease-out both; }
+.stagger > *:nth-child(2) { animation-delay: 0.06s; }
+.stagger > *:nth-child(3) { animation-delay: 0.12s; }
+.stagger > *:nth-child(4) { animation-delay: 0.18s; }
+.stagger > *:nth-child(5) { animation-delay: 0.24s; }
+.stagger > *:nth-child(6) { animation-delay: 0.3s; }
+.stagger > *:nth-child(7) { animation-delay: 0.36s; }
+.stagger > *:nth-child(n + 8) { animation-delay: 0.42s; }
+/* an error line blurs in and gives one small shake so it is noticed */
+@keyframes shake-once {
+  0% { opacity: 0; filter: blur(8px); transform: translateX(0); }
+  30% { opacity: 1; filter: blur(0); transform: translateX(-5px); }
+  50% { transform: translateX(4px); }
+  70% { transform: translateX(-2px); }
+  100% { opacity: 1; filter: blur(0); transform: none; }
+}
+.shake-once { animation: shake-once 0.6s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .rise-in, .slide-in, .stagger > *, .shake-once { animation: none; }
+}
+
+/* ---- Genius AI ------------------------------------------------------------------------------------------------- */
+
+/* the message box is fixed to the bottom of the chat; a soft shadow on its top edge separates it from the messages */
+.composer-dock::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -18px;
+  height: 18px;
+  pointer-events: none;
+  background: none;
+}
+
+/* Quiet Genius surfaces. No decorative gradient or animated glow. */
+.fog-input { width: 100%; }
+.gen-text { display:inline-block; color:var(--fg); animation: gen-in .18s ease-out both; }
+@keyframes gen-in { from { opacity:0; transform:translateY(3px); } to { opacity:1; transform:none; } }
+.gs-btn { position:relative; display:block; border-radius:10px; color:var(--fg); transition:background-color .15s ease; }
+.gs-face { position:relative; display:flex; align-items:center; gap:10px; width:100%; height:100%; border-radius:inherit; background:var(--surface); border:1px solid var(--line); }
+.gs-btn:hover .gs-face { background:var(--subtle); border-color:var(--line-strong); }
+.gs-btn:focus-visible { outline:2px solid #2B7FFF; outline-offset:2px; }
+.gs-text { position:relative; font-weight:600; color:var(--fg); }
+.gs-tile { display:flex; flex-shrink:0; align-items:center; justify-content:center; border-radius:8px; background:#155DFC; color:#fff; }
+.gs-tile > svg { position:relative; }
+.landing-glow, .nav-fog, .nav-fog-blob { display:none !important; }
+.landing-icon { display:flex; align-items:center; justify-content:center; width:56px; height:56px; }
+@media (prefers-reduced-motion: reduce) { .gen-text { animation:none; } }
+
+@keyframes rail-in { from { opacity: 0; } to { opacity: 1; } }
+.rail-in { animation: rail-in 0.18s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .rail-in { animation: none; } }
+
+/* the floating launcher and its panel */
+@keyframes launcher-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+.launcher-in { animation: launcher-in 0.2s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .launcher-in { animation: none; } }
+
+/* a dashboard card the person has picked */
+.card-selectable { cursor: pointer; transition: box-shadow 0.15s ease, border-color 0.15s ease; }
+.card-selectable:hover { border-color: var(--line-strong); }
+.card-selected { box-shadow: 0 0 0 2px color-mix(in srgb, var(--primary) 70%, transparent); border-color: transparent !important; }
+
+/* global loading screen: the logo alone, breathing softly */
+@keyframes logo-load { 0%, 100% { transform: scale(0.94); opacity: 0.8; } 50% { transform: scale(1.04); opacity: 1; } }
+.logo-load { display: inline-flex; animation: logo-load 1.6s ease-in-out infinite;  }
+@media (prefers-reduced-motion: reduce) { .logo-load { animation: none; } }
+
+/* a change in the unpublished preview draws attention once, then stays a plain outline */
+@keyframes change-pulse { 0% { box-shadow: 0 0 0 0 rgb(59 130 246 / 0.45); } 60% { box-shadow: 0 0 0 8px rgb(59 130 246 / 0.12); } 100% { box-shadow: 0 0 0 10px rgb(59 130 246 / 0); } }
+.change-pulse { animation: change-pulse 1.4s ease-out 1; }
+@media (prefers-reduced-motion: reduce) { .change-pulse { animation: none; } }
+
+/* Map view: OpenStreetMap tiles are light, so they are inverted to sit naturally in the dark theme */
+html:not(.light) .map-tiles { filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.9); }
+
+
+/* Reference-inspired Genius composer: one continuous neutral surface in each theme. */
+.genius-composer {
+  background:var(--composer); border-color:var(--composer-line);
+  box-shadow:0 2px 8px -5px var(--shadow-c);
+  transition:border-color .16s ease,box-shadow .16s ease;
+}
+.genius-composer:focus-within { border-color:color-mix(in srgb,#2B7FFF 36%,var(--composer-line)); }
+.genius-composer-icon { display:inline-flex; width:34px; height:34px; align-items:center; justify-content:center; border:1px solid var(--line); border-radius:999px; color:var(--muted); transition:background .15s ease,color .15s ease; }
+.genius-composer-icon:hover { background:var(--subtle); color:var(--fg); }
+.genius-composer-icon:disabled { opacity:.45; cursor:not-allowed; }
+.genius-composer-pill { display:inline-flex; align-items:center; white-space:nowrap; gap:6px; min-height:32px; border:1px solid var(--line); border-radius:999px; padding:0 11px; font-size:12px; font-weight:500; color:var(--fg); transition:background .15s ease; }
+.genius-composer-pill:hover { background:var(--subtle); }
+.genius-send-button { display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; flex-shrink:0; border-radius:999px; background:#155DFC; color:#fff; transition:background .15s ease,transform .15s ease; }
+.genius-send-button:hover:not(:disabled) { background:#2B7FFF; }
+.genius-send-button:active:not(:disabled) { transform:scale(.97); }
+.genius-send-button:disabled { opacity:.42; cursor:not-allowed; }
+.genius-drop-target { background:color-mix(in srgb,#2B7FFF 9%,var(--composer)); }
+.genius-composer textarea:focus { outline:none; box-shadow:none; }
+@media (prefers-reduced-motion:reduce) { .genius-composer,.genius-composer-icon,.genius-composer-pill,.genius-send-button { transition:none; } }
+
+/* The narrow destination rail is deliberately coal-black in both themes.
+   Override only its own links; portalled menus keep the app theme. */
+.icon-rail { background: var(--rail); color: var(--rail-fg); }
+.icon-rail > a:hover { background: var(--rail-hover); }
+.icon-rail .rail-cell { color: var(--rail-fg); }
+.icon-rail .rail-cell:hover, .icon-rail .rail-cell.rail-current { background: var(--rail-hover); color: var(--rail-active); }
+.icon-rail .rail-upgrade { color: var(--rail-link); }
+.icon-rail .rail-upgrade:hover { background: var(--rail-hover); color: var(--rail-active); }
+
+.genius-mention-editor{white-space:pre-wrap;overflow-wrap:anywhere;cursor:text;min-width:0;}
+.genius-mention-editor:empty::before{content:attr(data-placeholder);color:var(--muted-2);pointer-events:none;}
+.genius-mention{display:inline-flex;align-items:center;gap:3px;color:#2563eb;font-weight:500;white-space:nowrap;vertical-align:baseline;}
+.genius-mention img{display:inline-block;flex:none;object-fit:contain;border-radius:2px;width:14px;height:14px;}
+html.dark .genius-mention{color:#93c5fd;}

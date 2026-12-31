@@ -1,0 +1,1202 @@
+{
+  "pool": "audit-policy-eligible",
+  "excludedExpectedBlocked": 0,
+  "baseline": {
+    "cases": 45,
+    "top1": 25,
+    "top5": 36,
+    "top12": 40,
+    "allExpectedTop12": 39,
+    "mrr": 0.6755020898407034
+  },
+  "upgraded": {
+    "cases": 45,
+    "top1": 32,
+    "top5": 40,
+    "top12": 43,
+    "allExpectedTop12": 42,
+    "mrr": 0.7991222523336344
+  },
+  "results": [
+    {
+      "prompt": "Create a follow-up but leave it in drafts until I check the wording.",
+      "apps": 1,
+      "pool": 43,
+      "expected": [
+        "GMAIL_CREATE_EMAIL_DRAFT"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GMAIL_CREATE_EMAIL_DRAFT",
+        "GMAIL_LIST_DRAFTS",
+        "GMAIL_GET_DRAFT"
+      ],
+      "afterTop": [
+        "GMAIL_CREATE_EMAIL_DRAFT",
+        "GMAIL_LIST_DRAFTS",
+        "GMAIL_ADD_LABEL_TO_EMAIL"
+      ],
+      "baselineMs": 28.310654000000795,
+      "upgradedMs": 107.84201800000028
+    },
+    {
+      "prompt": "Mujhe mail ke attached document ka data chahiye, mail dobara mat bhejna",
+      "apps": 1,
+      "pool": 43,
+      "expected": [
+        "GMAIL_GET_ATTACHMENT"
+      ],
+      "before": [
+        23
+      ],
+      "after": [
+        4
+      ],
+      "beforeTop": [
+        "GMAIL_SEND_EMAIL",
+        "GMAIL_FETCH_MESSAGE_BY_MESSAGE_ID",
+        "GMAIL_LIST_SEND_AS"
+      ],
+      "afterTop": [
+        "GMAIL_CREATE_EMAIL_DRAFT",
+        "GMAIL_ADD_LABEL_TO_EMAIL",
+        "GMAIL_FETCH_EMAILS"
+      ],
+      "baselineMs": 1.0076380000000427,
+      "upgradedMs": 7.942014999999628
+    },
+    {
+      "prompt": "I accidentally trashed the email. Bring it back to the mailbox.",
+      "apps": 1,
+      "pool": 43,
+      "expected": [
+        "GMAIL_UNTRASH_MESSAGE"
+      ],
+      "before": [
+        4
+      ],
+      "after": [
+        8
+      ],
+      "beforeTop": [
+        "GMAIL_ADD_LABEL_TO_EMAIL",
+        "GMAIL_FETCH_MESSAGE_BY_MESSAGE_ID",
+        "GMAIL_MOVE_TO_TRASH"
+      ],
+      "afterTop": [
+        "GMAIL_ADD_LABEL_TO_EMAIL",
+        "GMAIL_CREATE_EMAIL_DRAFT",
+        "GMAIL_SEND_EMAIL"
+      ],
+      "baselineMs": 11.012101999999686,
+      "upgradedMs": 18.70755199999985
+    },
+    {
+      "prompt": "Gmail में नया लेबल बनाना है जिसका नाम Sales हो",
+      "apps": 1,
+      "pool": 43,
+      "expected": [
+        "GMAIL_CREATE_LABEL"
+      ],
+      "before": [
+        9
+      ],
+      "after": [
+        2
+      ],
+      "beforeTop": [
+        "GMAIL_WHO_AM_I",
+        "GMAIL_GET_DRAFT",
+        "GMAIL_GET_LABEL"
+      ],
+      "afterTop": [
+        "GMAIL_ADD_LABEL_TO_EMAIL",
+        "GMAIL_CREATE_LABEL",
+        "GMAIL_GET_LABEL"
+      ],
+      "baselineMs": 17.17221199999949,
+      "upgradedMs": 7.515114999999241
+    },
+    {
+      "prompt": "Next week aisa waqt dhoondo jab mera calendar khaali ho",
+      "apps": 1,
+      "pool": 40,
+      "expected": [
+        "GOOGLECALENDAR_FIND_FREE_SLOTS"
+      ],
+      "before": [
+        31
+      ],
+      "after": [
+        2
+      ],
+      "beforeTop": [
+        "GOOGLECALENDAR_LIST_CALENDARS",
+        "GOOGLECALENDAR_GET_CALENDAR",
+        "GOOGLECALENDAR_PATCH_CALENDAR"
+      ],
+      "afterTop": [
+        "GOOGLECALENDAR_FIND_EVENT",
+        "GOOGLECALENDAR_FIND_FREE_SLOTS",
+        "GOOGLECALENDAR_CALENDAR_LIST_GET"
+      ],
+      "baselineMs": 0.949296000000686,
+      "upgradedMs": 16.189170999999988
+    },
+    {
+      "prompt": "What recurring instances belong to this calendar event?",
+      "apps": 1,
+      "pool": 40,
+      "expected": [
+        "GOOGLECALENDAR_EVENTS_INSTANCES"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GOOGLECALENDAR_EVENTS_INSTANCES",
+        "GOOGLECALENDAR_EVENTS_LIST_ALL_CALENDARS",
+        "GOOGLECALENDAR_EVENTS_LIST"
+      ],
+      "afterTop": [
+        "GOOGLECALENDAR_EVENTS_INSTANCES",
+        "GOOGLECALENDAR_EVENTS_LIST_ALL_CALENDARS",
+        "GOOGLECALENDAR_CREATE_CALENDAR"
+      ],
+      "baselineMs": 5.271078000000671,
+      "upgradedMs": 1.4439519999996264
+    },
+    {
+      "prompt": "वो मीटिंग किस-किस ने जॉइन की थी, प्रतिभागियों की सूची बताओ",
+      "apps": 1,
+      "pool": 20,
+      "expected": [
+        "GOOGLEMEET_LIST_PARTICIPANTS"
+      ],
+      "before": [
+        12
+      ],
+      "after": [
+        4
+      ],
+      "beforeTop": [
+        "GOOGLEMEET_GET_MEET",
+        "GOOGLEMEET_GET_MEMBER",
+        "GOOGLEMEET_CREATE_MEET"
+      ],
+      "afterTop": [
+        "GOOGLEMEET_LIST_CONFERENCE_RECORDS",
+        "GOOGLEMEET_LIST_MEMBERS",
+        "GOOGLEMEET_LIST_PARTICIPANT_SESSIONS"
+      ],
+      "baselineMs": 0.7650399999993169,
+      "upgradedMs": 11.411893999999847
+    },
+    {
+      "prompt": "Using the conference identifier, find any transcript documents",
+      "apps": 1,
+      "pool": 20,
+      "expected": [
+        "GOOGLEMEET_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GOOGLEMEET_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID",
+        "GOOGLEMEET_GET_MEET",
+        "GOOGLEMEET_GET_TRANSCRIPT"
+      ],
+      "afterTop": [
+        "GOOGLEMEET_GET_TRANSCRIPTS_BY_CONFERENCE_RECORD_ID",
+        "GOOGLEMEET_GET_TRANSCRIPT",
+        "GOOGLEMEET_LIST_TRANSCRIPT_ENTRIES"
+      ],
+      "baselineMs": 20.842100999999275,
+      "upgradedMs": 9.662190999999439
+    },
+    {
+      "prompt": "Pull values from range A3:C8, no editing.",
+      "apps": 1,
+      "pool": 13,
+      "expected": [
+        "GOOGLESHEETS_VALUES_GET"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GOOGLESHEETS_VALUES_GET",
+        "GOOGLESHEETS_VALUES_UPDATE",
+        "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"
+      ],
+      "afterTop": [
+        "GOOGLESHEETS_VALUES_GET",
+        "GOOGLESHEETS_VALUES_UPDATE",
+        "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"
+      ],
+      "baselineMs": 0.6033340000003591,
+      "upgradedMs": 24.505565000000388
+    },
+    {
+      "prompt": "Is sheet me aik aur tab add krdo",
+      "apps": 1,
+      "pool": 13,
+      "expected": [
+        "GOOGLESHEETS_ADD_SHEET"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GOOGLESHEETS_ADD_SHEET",
+        "GOOGLESHEETS_GET_SHEET_NAMES",
+        "GOOGLESHEETS_CREATE_GOOGLE_SHEET1"
+      ],
+      "afterTop": [
+        "GOOGLESHEETS_ADD_SHEET",
+        "GOOGLESHEETS_CREATE_GOOGLE_SHEET1",
+        "GOOGLESHEETS_AGGREGATE_COLUMN_DATA"
+      ],
+      "baselineMs": 0.9595639999997729,
+      "upgradedMs": 1.1394430000000284
+    },
+    {
+      "prompt": "Make another folder in Drive named Contracts 2027",
+      "apps": 1,
+      "pool": 16,
+      "expected": [
+        "GOOGLEDRIVE_CREATE_FOLDER"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GOOGLEDRIVE_FIND_FOLDER",
+        "GOOGLEDRIVE_CREATE_FOLDER",
+        "GOOGLEDRIVE_MOVE_FILE"
+      ],
+      "afterTop": [
+        "GOOGLEDRIVE_CREATE_FOLDER",
+        "GOOGLEDRIVE_CREATE_FILE_FROM_TEXT",
+        "GOOGLEDRIVE_MOVE_FILE"
+      ],
+      "baselineMs": 2.5917869999993854,
+      "upgradedMs": 3.8239129999992656
+    },
+    {
+      "prompt": "Get the comments people left on this file",
+      "apps": 1,
+      "pool": 16,
+      "expected": [
+        "GOOGLEDRIVE_LIST_COMMENTS"
+      ],
+      "before": [
+        6
+      ],
+      "after": [
+        6
+      ],
+      "beforeTop": [
+        "GOOGLEDRIVE_GET_COMMENT",
+        "GOOGLEDRIVE_GET_FILE_METADATA",
+        "GOOGLEDRIVE_GET_REPLY"
+      ],
+      "afterTop": [
+        "GOOGLEDRIVE_GET_FILE_METADATA",
+        "GOOGLEDRIVE_GET_COMMENT",
+        "GOOGLEDRIVE_GET_DOCUMENT"
+      ],
+      "baselineMs": 0.44208700000035606,
+      "upgradedMs": 23.666785999999775
+    },
+    {
+      "prompt": "Box folder ke andar jo documents hain unki list chahiye",
+      "apps": 1,
+      "pool": 16,
+      "expected": [
+        "BOX_LIST_ITEMS_IN_FOLDER"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "BOX_LIST_ITEMS_IN_FOLDER",
+        "BOX_LIST_METADATA_INSTANCES_ON_FOLDER",
+        "BOX_GET_FOLDER"
+      ],
+      "afterTop": [
+        "BOX_LIST_ITEMS_IN_FOLDER",
+        "BOX_LIST_METADATA_INSTANCES_ON_FOLDER",
+        "BOX_LIST_ALL_FILE_VERSIONS"
+      ],
+      "baselineMs": 0.38564799999949173,
+      "upgradedMs": 22.24884900000052
+    },
+    {
+      "prompt": "Look up the information for this particular Box file identifier",
+      "apps": 1,
+      "pool": 16,
+      "expected": [
+        "BOX_GET_FILE_INFORMATION"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "BOX_GET_FILE_INFORMATION",
+        "BOX_GET_FILE_VERSION",
+        "BOX_GET_METADATA_INSTANCE_ON_FILE"
+      ],
+      "afterTop": [
+        "BOX_GET_FILE_INFORMATION",
+        "BOX_GET_FILE_VERSION",
+        "BOX_GET_METADATA_INSTANCE_ON_FILE"
+      ],
+      "baselineMs": 1.6149359999999433,
+      "upgradedMs": 10.532209999999395
+    },
+    {
+      "prompt": "Append another paragraph to my existing Word document, don't replace any text",
+      "apps": 1,
+      "pool": 9,
+      "expected": [
+        "MICROSOFT_WORD_APPEND_CONTENT"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        2
+      ],
+      "beforeTop": [
+        "MICROSOFT_WORD_REPLACE_TEXT",
+        "MICROSOFT_WORD_APPEND_CONTENT",
+        "MICROSOFT_WORD_READ_DOCX"
+      ],
+      "afterTop": [
+        "MICROSOFT_WORD_REPLACE_TEXT",
+        "MICROSOFT_WORD_APPEND_CONTENT",
+        "MICROSOFT_WORD_FIND_DOCX_FILES"
+      ],
+      "baselineMs": 0.404037000000244,
+      "upgradedMs": 13.058452999999645
+    },
+    {
+      "prompt": "पिछले Word डॉक्यूमेंट को पढ़ो, कोई बदलाव नहीं करो",
+      "apps": 1,
+      "pool": 9,
+      "expected": [
+        "MICROSOFT_WORD_READ_DOCX"
+      ],
+      "before": [
+        3
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "MICROSOFT_WORD_REPLACE_TEXT",
+        "MICROSOFT_WORD_LIST_ONEDRIVES",
+        "MICROSOFT_WORD_READ_DOCX"
+      ],
+      "afterTop": [
+        "MICROSOFT_WORD_READ_DOCX",
+        "MICROSOFT_WORD_FIND_DOCX_FILES",
+        "MICROSOFT_WORD_LIST_DOCX_VERSIONS"
+      ],
+      "baselineMs": 0.372827000000143,
+      "upgradedMs": 0.5537110000004759
+    },
+    {
+      "prompt": "Show the notes already associated with this contact record",
+      "apps": 1,
+      "pool": 280,
+      "expected": [
+        "HUBSPOT_LIST_CONTACT_NOTES"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "HUBSPOT_LIST_CONTACT_NOTES",
+        "HUBSPOT_GET_RECORD_LIST_MEMBERSHIPS",
+        "HUBSPOT_LIST_CONTACT_TASKS"
+      ],
+      "afterTop": [
+        "HUBSPOT_LIST_CONTACT_NOTES",
+        "HUBSPOT_LIST_RECORD_ATTACHMENTS",
+        "HUBSPOT_LIST_ASSOCIATED_ENGAGEMENTS"
+      ],
+      "baselineMs": 8.165080000000671,
+      "upgradedMs": 10.67104500000005
+    },
+    {
+      "prompt": "CRM ka naya company record Northstar ke naam se banana hai HubSpot me",
+      "apps": 1,
+      "pool": 280,
+      "expected": [
+        "HUBSPOT_CREATE_COMPANY"
+      ],
+      "before": [
+        8
+      ],
+      "after": [
+        9
+      ],
+      "beforeTop": [
+        "HUBSPOT_LIST_COMPANY_ACTIVITIES",
+        "HUBSPOT_CREATE_CRM_OBJECT_FROM_NL",
+        "HUBSPOT_GET_RECORD_LIST_MEMBERSHIPS"
+      ],
+      "afterTop": [
+        "HUBSPOT_CREATE_CRM_OBJECT_FROM_NL",
+        "HUBSPOT_CREATE_CRM_OBJECT_WITH_PROPERTIES",
+        "HUBSPOT_GET_IMPORT_RECORD_INFORMATION"
+      ],
+      "baselineMs": 6.536890000000312,
+      "upgradedMs": 7.793061000000307
+    },
+    {
+      "prompt": "Search our existing lead database by name in Salesforce",
+      "apps": 1,
+      "pool": 473,
+      "expected": [
+        "SALESFORCE_SEARCH_LEADS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SALESFORCE_SEARCH_LEADS",
+        "SALESFORCE_RETRIEVE_LEAD_BY_ID",
+        "SALESFORCE_GET_LIST_VIEW_RECORDS_BY_NAME"
+      ],
+      "afterTop": [
+        "SALESFORCE_SEARCH_LEADS",
+        "SALESFORCE_SEARCH_NOTES",
+        "SALESFORCE_GET_LOOKUP_SUGGESTIONS_CASE_CONTACT"
+      ],
+      "baselineMs": 136.6877200000008,
+      "upgradedMs": 720.2306710000003
+    },
+    {
+      "prompt": "Associate this contact with an existing account rather than creating another account",
+      "apps": 1,
+      "pool": 473,
+      "expected": [
+        "SALESFORCE_ASSOCIATE_CONTACT_TO_ACCOUNT"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SALESFORCE_ASSOCIATE_CONTACT_TO_ACCOUNT",
+        "SALESFORCE_GET_UIAPI_LIST_INFO_ACCOUNT_ALL_ACCOUNTS",
+        "SALESFORCE_CREATE_CONTACT"
+      ],
+      "afterTop": [
+        "SALESFORCE_ASSOCIATE_CONTACT_TO_ACCOUNT",
+        "SALESFORCE_CREATE_CONTACT",
+        "SALESFORCE_ADD_CONTACT_TO_CAMPAIGN"
+      ],
+      "baselineMs": 144.3859339999999,
+      "upgradedMs": 374.99222999999984
+    },
+    {
+      "prompt": "Get a list of our contacts, not leads",
+      "apps": 1,
+      "pool": 473,
+      "expected": [
+        "SALESFORCE_LIST_CONTACTS"
+      ],
+      "before": [
+        17
+      ],
+      "after": [
+        30
+      ],
+      "beforeTop": [
+        "SALESFORCE_GET_RELATED_LIST_RECORDS_CONTACTS",
+        "SALESFORCE_GET_SOBJECT_LIST_VIEWS",
+        "SALESFORCE_GET_CONTACT"
+      ],
+      "afterTop": [
+        "SALESFORCE_GET_RELATED_LIST_RECORDS_CONTACTS",
+        "SALESFORCE_GET_SOBJECT_LIST_VIEWS",
+        "SALESFORCE_GET_OBJECT_LIST_VIEWS"
+      ],
+      "baselineMs": 74.57828800000061,
+      "upgradedMs": 100.17860699999983
+    },
+    {
+      "prompt": "Read all comments already attached to this Zendesk support ticket.",
+      "apps": 1,
+      "pool": 418,
+      "expected": [
+        "ZENDESK_GET_TICKET_COMMENTS"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "ZENDESK_CREATE_ZENDESK_TICKET_OR_VOICEMAIL_TICKET",
+        "ZENDESK_GET_TICKET_COMMENTS",
+        "ZENDESK_RESTORE_ZENDESK_TICKET"
+      ],
+      "afterTop": [
+        "ZENDESK_GET_TICKET_COMMENTS",
+        "ZENDESK_GET_TICKETS_COMMENTS_COUNT",
+        "ZENDESK_GET_ZENDESK_TICKET_BY_ID"
+      ],
+      "baselineMs": 88.61891099999957,
+      "upgradedMs": 277.5842759999996
+    },
+    {
+      "prompt": "Find the file uploaded to Slack, don't search the conversation text",
+      "apps": 1,
+      "pool": 148,
+      "expected": [
+        "SLACK_SEARCH_FILES"
+      ],
+      "before": [
+        4
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SLACK_LIST_SLACK_LIST_ITEMS",
+        "SLACK_LIST_FILES_WITH_FILTERS_IN_SLACK",
+        "SLACK_GET_SLACK_LIST_ITEM"
+      ],
+      "afterTop": [
+        "SLACK_SEARCH_FILES",
+        "SLACK_ADMIN_CONVERSATIONS_SEARCH",
+        "SLACK_SEARCH_MESSAGES"
+      ],
+      "baselineMs": 93.51421200000004,
+      "upgradedMs": 47.868209999998726
+    },
+    {
+      "prompt": "Show the replies under this message thread",
+      "apps": 1,
+      "pool": 148,
+      "expected": [
+        "SLACK_FETCH_MESSAGE_THREAD_FROM_A_CONVERSATION"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SLACK_FETCH_MESSAGE_THREAD_FROM_A_CONVERSATION",
+        "SLACK_LIST_UNREAD_CHANNEL_MESSAGES",
+        "SLACK_SEARCH_MESSAGES"
+      ],
+      "afterTop": [
+        "SLACK_FETCH_MESSAGE_THREAD_FROM_A_CONVERSATION",
+        "SLACK_LIST_UNREAD_CHANNEL_MESSAGES",
+        "SLACK_LIST_CONVERSATIONS"
+      ],
+      "baselineMs": 35.886420000000726,
+      "upgradedMs": 150.4321519999994
+    },
+    {
+      "prompt": "SMS ka pura delivery detail message SID se dekhna hai",
+      "apps": 1,
+      "pool": 3,
+      "expected": [
+        "TWILIO_FETCH_MESSAGE"
+      ],
+      "before": [
+        3
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "TWILIO_SEND_SMS",
+        "TWILIO_LIST_MESSAGE",
+        "TWILIO_FETCH_MESSAGE"
+      ],
+      "afterTop": [
+        "TWILIO_FETCH_MESSAGE",
+        "TWILIO_LIST_MESSAGE",
+        "TWILIO_SEND_SMS"
+      ],
+      "baselineMs": 0.07885900000110269,
+      "upgradedMs": 1.1678659999997762
+    },
+    {
+      "prompt": "Template abhi approved hai ya pending, WhatsApp par status check karo",
+      "apps": 1,
+      "pool": 4,
+      "expected": [
+        "WHATSAPP_GET_TEMPLATE_STATUS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "WHATSAPP_GET_TEMPLATE_STATUS",
+        "WHATSAPP_GET_MESSAGE_TEMPLATES",
+        "WHATSAPP_GET_PHONE_NUMBER"
+      ],
+      "afterTop": [
+        "WHATSAPP_GET_TEMPLATE_STATUS",
+        "WHATSAPP_GET_MESSAGE_TEMPLATES",
+        "WHATSAPP_GET_PHONE_NUMBER"
+      ],
+      "baselineMs": 0.13006900000073074,
+      "upgradedMs": 40.64832999999999
+    },
+    {
+      "prompt": "Read the availability status of this Aircall agent",
+      "apps": 1,
+      "pool": 20,
+      "expected": [
+        "AIRCALL_GET_USER_AVAILABILITY"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "AIRCALL_GET_USER_AVAILABILITY",
+        "AIRCALL_LIST_USERS_AVAILABILITY",
+        "AIRCALL_LIST_USERS"
+      ],
+      "afterTop": [
+        "AIRCALL_GET_USER_AVAILABILITY",
+        "AIRCALL_GET_CALL",
+        "AIRCALL_GET_CONTACT"
+      ],
+      "baselineMs": 2.2527229999996052,
+      "upgradedMs": 9.49344800000108
+    },
+    {
+      "prompt": "Locate past calls made to the given number, no new call",
+      "apps": 1,
+      "pool": 20,
+      "expected": [
+        "AIRCALL_SEARCH_CALLS"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "AIRCALL_LIST_CALLS",
+        "AIRCALL_SEARCH_CALLS",
+        "AIRCALL_LIST_USER_NUMBERS"
+      ],
+      "afterTop": [
+        "AIRCALL_SEARCH_CALLS",
+        "AIRCALL_SEARCH_CONTACTS",
+        "AIRCALL_LIST_CALLS"
+      ],
+      "baselineMs": 0.38751400000001013,
+      "upgradedMs": 2.9896169999992708
+    },
+    {
+      "prompt": "Summarize the topics detected in this meeting transcript",
+      "apps": 1,
+      "pool": 6,
+      "expected": [
+        "FIREFLIES_GET_MEETING_TOPICS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "FIREFLIES_GET_MEETING_TOPICS",
+        "FIREFLIES_SEARCH_TRANSCRIPTS",
+        "FIREFLIES_UPDATE_MEETING_TITLE"
+      ],
+      "afterTop": [
+        "FIREFLIES_GET_MEETING_TOPICS",
+        "FIREFLIES_UPDATE_MEETING_TITLE",
+        "FIREFLIES_SEARCH_TRANSCRIPTS"
+      ],
+      "baselineMs": 25.453364999999394,
+      "upgradedMs": 1.701629999999568
+    },
+    {
+      "prompt": "Get the transcript of this Gong call by its ID",
+      "apps": 1,
+      "pool": 7,
+      "expected": [
+        "GONG_GET_CALL_TRANSCRIPT"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        2
+      ],
+      "beforeTop": [
+        "GONG_GET_CALL_BY_ID",
+        "GONG_GET_CALL_TRANSCRIPT",
+        "GONG_RETRIEVE_CALL_DATA_BY_DATE_RANGE_V2_CALLS"
+      ],
+      "afterTop": [
+        "GONG_GET_CALL_BY_ID",
+        "GONG_GET_CALL_TRANSCRIPT",
+        "GONG_RETRIEVE_CALL_DATA_BY_DATE_RANGE_V2_CALLS"
+      ],
+      "baselineMs": 1.7590469999995548,
+      "upgradedMs": 96.57660299999952
+    },
+    {
+      "prompt": "Draft an invoice in PayPal, don't send or charge yet",
+      "apps": 1,
+      "pool": 7,
+      "expected": [
+        "PAYPAL_CREATE_INVOICE"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "PAYPAL_CREATE_INVOICE",
+        "PAYPAL_SEARCH_INVOICES",
+        "PAYPAL_GET_INVOICE"
+      ],
+      "afterTop": [
+        "PAYPAL_CREATE_INVOICE",
+        "PAYPAL_GET_INVOICE",
+        "PAYPAL_SEARCH_INVOICES"
+      ],
+      "baselineMs": 0.45490199999949255,
+      "upgradedMs": 1.232318000000305
+    },
+    {
+      "prompt": "Mujhe order ID se related payments check karne hain",
+      "apps": 1,
+      "pool": 9,
+      "expected": [
+        "RAZORPAY_FETCH_PAYMENTS_BY_ORDER"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "RAZORPAY_FETCH_ORDERS_BY_ID",
+        "RAZORPAY_FETCH_PAYMENTS_BY_ORDER",
+        "RAZORPAY_FETCH_ALL_PAYMENTS"
+      ],
+      "afterTop": [
+        "RAZORPAY_FETCH_PAYMENTS_BY_ORDER",
+        "RAZORPAY_FETCH_ORDERS_BY_ID",
+        "RAZORPAY_FETCH_ALL_PAYMENTS"
+      ],
+      "baselineMs": 0.2669060000007448,
+      "upgradedMs": 15.888471999998728
+    },
+    {
+      "prompt": "A checkout session is showing pending; retrieve it by session identifier",
+      "apps": 1,
+      "pool": 18,
+      "expected": [
+        "STRIPE_RETRIEVE_CHECKOUT_SESSION"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        2
+      ],
+      "beforeTop": [
+        "STRIPE_RETRIEVE_CHECKOUT_SESSION",
+        "STRIPE_GET_CHECKOUT_SESSIONS_SESSION_LINE_ITEMS",
+        "STRIPE_LIST_CHECKOUT_SESSIONS"
+      ],
+      "afterTop": [
+        "STRIPE_GET_CHECKOUT_SESSIONS_SESSION_LINE_ITEMS",
+        "STRIPE_RETRIEVE_CHECKOUT_SESSION",
+        "STRIPE_LIST_CHECKOUT_SESSIONS"
+      ],
+      "baselineMs": 0.30421000000023923,
+      "upgradedMs": 27.37728900000002
+    },
+    {
+      "prompt": "Look up the outcome of this previous decision ID, no new verification",
+      "apps": 1,
+      "pool": 4,
+      "expected": [
+        "ENIGMA_GET_DECISION"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "ENIGMA_SCREENING_VERIFICATION",
+        "ENIGMA_GET_DECISION",
+        "ENIGMA_KYB_VERIFICATION"
+      ],
+      "afterTop": [
+        "ENIGMA_GET_DECISION",
+        "ENIGMA_KYB_VERIFICATION",
+        "ENIGMA_SCREENING_VERIFICATION"
+      ],
+      "baselineMs": 0.11104300000079093,
+      "upgradedMs": 15.831317999998646
+    },
+    {
+      "prompt": "KYC ki pehle wali onboarding progress ka status retrieve karo",
+      "apps": 1,
+      "pool": 2,
+      "expected": [
+        "IDENTITYCHECK_RETRIEVE_ONBOARDING_STATUS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "IDENTITYCHECK_RETRIEVE_ONBOARDING_STATUS",
+        "IDENTITYCHECK_CHECK_API_HEALTH"
+      ],
+      "afterTop": [
+        "IDENTITYCHECK_RETRIEVE_ONBOARDING_STATUS",
+        "IDENTITYCHECK_CHECK_API_HEALTH"
+      ],
+      "baselineMs": 0.11680999999953201,
+      "upgradedMs": 0.21469900000010966
+    },
+    {
+      "prompt": "Show existing Webex messaging rooms",
+      "apps": 1,
+      "pool": 17,
+      "expected": [
+        "WEBEX_MESSAGING_LIST_ROOMS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "WEBEX_MESSAGING_LIST_ROOMS",
+        "WEBEX_ROOMS_GET_ROOM_DETAILS",
+        "WEBEX_MESSAGING_CREATE_ROOM"
+      ],
+      "afterTop": [
+        "WEBEX_MESSAGING_LIST_ROOMS",
+        "WEBEX_MESSAGING_LIST_MEMBERSHIPS",
+        "WEBEX_MESSAGING_LIST_MESSAGES"
+      ],
+      "baselineMs": 0.7265260000003764,
+      "upgradedMs": 0.48225300000012794
+    },
+    {
+      "prompt": "Create a new chat room, not a video meeting",
+      "apps": 1,
+      "pool": 17,
+      "expected": [
+        "WEBEX_MESSAGING_CREATE_ROOM"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "WEBEX_MESSAGING_CREATE_ROOM",
+        "WEBEX_ROOMS_GET_ROOM_DETAILS",
+        "WEBEX_CREATE_TEAM"
+      ],
+      "afterTop": [
+        "WEBEX_MESSAGING_CREATE_ROOM",
+        "WEBEX_CREATE_TEAM",
+        "WEBEX_MESSAGING_CREATE_MESSAGE"
+      ],
+      "baselineMs": 0.316726999999446,
+      "upgradedMs": 0.47621499999877415
+    },
+    {
+      "prompt": "All mail folders in Zoho, please list them",
+      "apps": 1,
+      "pool": 41,
+      "expected": [
+        "ZOHO_MAIL_FOLDERS_LIST_FOLDERS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "ZOHO_MAIL_FOLDERS_LIST_FOLDERS",
+        "ZOHO_MAIL_MESSAGES_LIST_EMAILS",
+        "ZOHO_MAIL_MESSAGES_GET_MESSAGE_CONTENT"
+      ],
+      "afterTop": [
+        "ZOHO_MAIL_FOLDERS_LIST_FOLDERS",
+        "ZOHO_MAIL_ACCOUNTS_LIST_ACCOUNTS",
+        "ZOHO_MAIL_MESSAGES_LIST_EMAILS"
+      ],
+      "baselineMs": 19.586417999998957,
+      "upgradedMs": 17.1536159999996
+    },
+    {
+      "prompt": "Generate a single-use scheduling link for one customer",
+      "apps": 1,
+      "pool": 46,
+      "expected": [
+        "CALENDLY_CREATE_SINGLE_USE_SCHEDULING_LINK"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "CALENDLY_CREATE_SINGLE_USE_SCHEDULING_LINK",
+        "CALENDLY_CREATE_SCHEDULING_LINK",
+        "CALENDLY_CREATE_ONE_OFF_EVENT_TYPE"
+      ],
+      "afterTop": [
+        "CALENDLY_CREATE_SINGLE_USE_SCHEDULING_LINK",
+        "CALENDLY_CREATE_SCHEDULING_LINK",
+        "CALENDLY_CREATE_ONE_OFF_EVENT_TYPE"
+      ],
+      "baselineMs": 0.8540520000005927,
+      "upgradedMs": 15.782627000000502
+    },
+    {
+      "prompt": "Is invitee ki event ID se details nikaalo",
+      "apps": 1,
+      "pool": 46,
+      "expected": [
+        "CALENDLY_GET_EVENT_INVITEE"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "CALENDLY_GET_EVENT_INVITEE",
+        "CALENDLY_LIST_EVENT_INVITEES",
+        "CALENDLY_GET_INVITEE_NO_SHOW"
+      ],
+      "afterTop": [
+        "CALENDLY_GET_EVENT_INVITEE",
+        "CALENDLY_LIST_EVENT_INVITEES",
+        "CALENDLY_GET_INVITEE_NO_SHOW"
+      ],
+      "baselineMs": 3.7136310000005324,
+      "upgradedMs": 7.376625999999305
+    },
+    {
+      "prompt": "Give me the events recorded for this agreement, don't sign it",
+      "apps": 1,
+      "pool": 8,
+      "expected": [
+        "ADOBE_ACROBAT_SIGN_LIST_AGREEMENT_EVENTS"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "ADOBE_ACROBAT_SIGN_LIST_AGREEMENT_EVENTS",
+        "ADOBE_ACROBAT_SIGN_GET_AGREEMENT",
+        "ADOBE_ACROBAT_SIGN_LIST_AGREEMENTS"
+      ],
+      "afterTop": [
+        "ADOBE_ACROBAT_SIGN_LIST_AGREEMENT_EVENTS",
+        "ADOBE_ACROBAT_SIGN_COPY_AGREEMENT_TO_DRAFT",
+        "ADOBE_ACROBAT_SIGN_GET_AGREEMENT"
+      ],
+      "baselineMs": 3.197277999999642,
+      "upgradedMs": 0.2857480000002397
+    },
+    {
+      "prompt": "Find this person's entry in Google Contacts, then prepare a new Gmail draft for the same person",
+      "apps": 2,
+      "pool": 62,
+      "expected": [
+        "GOOGLECONTACTS_SEARCH_CONTACTS",
+        "GMAIL_CREATE_EMAIL_DRAFT"
+      ],
+      "before": [
+        13,
+        26
+      ],
+      "after": [
+        1,
+        2
+      ],
+      "beforeTop": [
+        "GMAIL_GET_DRAFT",
+        "GMAIL_LIST_DRAFTS",
+        "GMAIL_GET_PEOPLE"
+      ],
+      "afterTop": [
+        "GOOGLECONTACTS_SEARCH_CONTACTS",
+        "GMAIL_CREATE_EMAIL_DRAFT",
+        "GOOGLECONTACTS_SEARCH_OTHER_CONTACTS"
+      ],
+      "baselineMs": 30.54932700000063,
+      "upgradedMs": 73.77437599999939
+    },
+    {
+      "prompt": "Read the list of Salesforce contacts and post an update to the Slack sales channel",
+      "apps": 2,
+      "pool": 621,
+      "expected": [
+        "SALESFORCE_LIST_CONTACTS",
+        "SLACK_SEND_MESSAGE"
+      ],
+      "before": [
+        30,
+        439
+      ],
+      "after": [
+        41,
+        557
+      ],
+      "beforeTop": [
+        "SLACK_UPDATE_SLACK_LIST",
+        "SLACK_GET_SLACK_LIST_ITEM",
+        "SLACK_UPDATE_SLACK_LIST_ITEM"
+      ],
+      "afterTop": [
+        "SALESFORCE_GET_RELATED_LIST_RECORDS_CONTACTS",
+        "SLACK_SET_SLACK_LIST_ACCESS",
+        "SLACK_GET_SLACK_LIST_ITEM"
+      ],
+      "baselineMs": 303.7105680000004,
+      "upgradedMs": 155.72502299999906
+    },
+    {
+      "prompt": "Find my contract file in Drive and search Notion for the contract page",
+      "apps": 2,
+      "pool": 71,
+      "expected": [
+        "GOOGLEDRIVE_FIND_FILE",
+        "NOTION_SEARCH_NOTION_PAGE"
+      ],
+      "before": [
+        7,
+        1
+      ],
+      "after": [
+        2,
+        1
+      ],
+      "beforeTop": [
+        "NOTION_SEARCH_NOTION_PAGE",
+        "NOTION_CREATE_NOTION_PAGE",
+        "NOTION_GET_PAGE_PROPERTY_ACTION"
+      ],
+      "afterTop": [
+        "NOTION_SEARCH_NOTION_PAGE",
+        "GOOGLEDRIVE_FIND_FILE",
+        "NOTION_QUERY_DATABASE_WITH_FILTER"
+      ],
+      "baselineMs": 131.9756550000002,
+      "upgradedMs": 86.90614900000037
+    },
+    {
+      "prompt": "Google Meet ke participants list kro, phir Sheet me rows append kro",
+      "apps": 2,
+      "pool": 33,
+      "expected": [
+        "GOOGLEMEET_LIST_PARTICIPANTS",
+        "GOOGLESHEETS_SPREADSHEETS_VALUES_APPEND"
+      ],
+      "before": [
+        1,
+        18
+      ],
+      "after": [
+        2,
+        18
+      ],
+      "beforeTop": [
+        "GOOGLEMEET_LIST_PARTICIPANTS",
+        "GOOGLEMEET_LIST_PARTICIPANT_SESSIONS",
+        "GOOGLEMEET_LIST_CONFERENCE_RECORDS"
+      ],
+      "afterTop": [
+        "GOOGLEMEET_LIST_CONFERENCE_RECORDS",
+        "GOOGLEMEET_LIST_PARTICIPANTS",
+        "GOOGLEMEET_LIST_PARTICIPANT_SESSIONS"
+      ],
+      "baselineMs": 8.0992040000001,
+      "upgradedMs": 3.7551060000005236
+    }
+  ]
+}

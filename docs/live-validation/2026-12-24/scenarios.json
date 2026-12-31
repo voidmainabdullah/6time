@@ -1,0 +1,421 @@
+{
+  "s2": [
+    {
+      "id": "s2",
+      "turns": [
+        {
+          "text": "Create a customer named ZT Zainab Qureshi, email zt.zainab@example.com, city Multan",
+          "ms": 3707,
+          "said": "Nothing has been changed yet. Check what would change and approve it to apply it.\n\nNothing was changed.\n… Create “ZT Zainab Qureshi” in Customers (waiting for your approval)",
+          "error": false,
+          "cards": [],
+          "approvals": [
+            "Create “ZT Zainab Qureshi” in Customers"
+          ],
+          "calls": 5,
+          "tokens": 10840,
+          "approved": {
+            "pressed": 1,
+            "state": "applied",
+            "message": "Saved and checked by reading it back. Name: ZT Zainab Qureshi, Email: zt.zainab@example.com, City: Multan"
+          }
+        },
+        {
+          "text": "find Zainab Qureshi",
+          "ms": 77329,
+          "said": "I could not complete this: “find Zainab Qureshi”.\n\nWhy: The AI service could not finish this change in the time available, even after retrying. Nothing was changed. Try again, or ask for it in smaller parts.\n\nStatus of changes: Nothing was changed.",
+          "error": true,
+          "cards": [],
+          "approvals": [],
+          "calls": 32,
+          "tokens": 61160
+        },
+        {
+          "text": "What is the email of ZT Zainab Qureshi?",
+          "ms": 64759,
+          "said": "Nothing has been changed yet. Check what would change and approve it to apply it.\n\nNothing was changed.\n… Create “ZT Hina Raza” in Customers (waiting for your approval)\nNothing has been changed yet. Check what would change and approve it to apply it.\n\nNothing was changed.\n… Change “ZT Hina Raza” in Customers (waiting for your approval)\nNothing has been changed yet. Check what would change and approve it to apply it.\n\nNothing was changed.\n… Change “ZT Hina Raza” in Customers (waiting for your approval)\nI am not sure which customer you are referring to. Could you please specify the name of the customer? Here are some of the customers currently in your system: ZT Hina Raza (Quetta), ZT Farhan Malik 6 (Karachi), ZT Elena Petrova 5 (Madrid), ZT Danish Iqbal 4 (Dubai), and ZT Carla Mendes 3 (London).\n\nBased on: customers\nThe email address for ZT Zainab Qureshi is zt.zainab@example.com.\n\nBased on: customers",
+          "error": false,
+          "cards": [],
+          "approvals": [
+            "Create “ZT Hina Raza” in Customers",
+            "Change “ZT Hina Raza” in Customers",
+            "Change “ZT Hina Raza” in Customers"
+          ],
+          "calls": 29,
+          "tokens": 53731
+        },
+        {
+          "text": "zainab qureshy ka email kya hai",
+          "ms": 5039,
+          "said": "I could not complete this: “zainab qureshy ka email kya hai”.\n\nWhy: You have reached today's usage limit for your plan (10). It resets at midnight UTC, or you can upgrade. Your CRM is unchanged.\n\nStatus of changes: Nothing was changed.",
+          "error": true,
+          "cards": [],
+          "approvals": [],
+          "calls": 5,
+          "tokens": 12520
+        }
+      ],
+      "checks": [
+        {
+          "name": "waits for approval",
+          "pass": true
+        },
+        {
+          "name": "saved with every value",
+          "pass": true
+        },
+        {
+          "name": "found in the same chat",
+          "pass": false
+        },
+        {
+          "name": "found in a new chat",
+          "pass": true
+        },
+        {
+          "name": "found with a typo after a reload",
+          "pass": false
+        }
+      ],
+      "ms": 162292,
+      "at": "2026-12-24T17:44:33.647Z"
+    },
+    {
+      "id": "s2",
+      "turns": [
+        {
+          "text": "Create a customer named ZT Zainab Qureshi, email zt.zainab@example.com, city Multan",
+          "ms": 896,
+          "said": "The AI model could not answer right now. Nothing was changed.",
+          "error": true,
+          "failure": {
+            "kind": "ai_provider",
+            "code": "ai_rejected",
+            "status": 502,
+            "traceId": "89e0e8dae47bb1b5062589788fc46a96",
+            "requestId": "req_96c364bc0aaf260cda0ab936"
+          },
+          "cards": [],
+          "approvals": [],
+          "calls": 1,
+          "tokens": 0,
+          "approved": {
+            "pressed": 0,
+            "message": ""
+          }
+        },
+        {
+          "text": "find Zainab Qureshi",
+          "ms": 933,
+          "said": "The AI model could not answer right now. Nothing was changed.",
+          "error": true,
+          "failure": {
+            "kind": "ai_provider",
+            "code": "ai_rejected",
+            "status": 502,
+            "traceId": "88094d541f013444fe699d2fdd49cc2b",
+            "requestId": "req_b5fd0ee39b19fe65b161a280"
+          },
+          "cards": [],
+          "approvals": [],
+          "calls": 0,
+          "tokens": 0
+        },
+        {
+          "text": "What is the email of ZT Zainab Qureshi?",
+          "ms": 523,
+          "said": "The AI model could not answer right now. Nothing was changed.",
+          "error": true,
+          "failure": {
+            "kind": "ai_provider",
+            "code": "ai_rejected",
+            "status": 502,
+            "traceId": "344a92735b8419c1d15702ec8bfc1f49",
+            "requestId": "req_3e9cb0746f6e3ef920b10572"
+          },
+          "cards": [],
+          "approvals": [],
+          "calls": 0,
+          "tokens": 0
+        },
+        {
+          "text": "zainab qureshy ka email kya hai",
+          "ms": 813,
+          "said": "The AI model could not answer right now. Nothing was changed.",
+          "error": true,
+          "failure": {
+            "kind": "ai_provider",
+            "code": "ai_rejected",
+            "status": 502,
+            "traceId": "1f4f34cc73edb0b020bcd8f802e38958",
+            "requestId": "req_5fa05947eda5725486fe9915"
+          },
+          "cards": [],
+          "approvals": [],
+          "calls": 0,
+          "tokens": 0
+        }
+      ],
+      "checks": [
+        {
+          "name": "waits for approval",
+          "pass": false
+        },
+        {
+          "name": "saved with every value",
+          "pass": false
+        },
+        {
+          "name": "found in the same chat",
+          "pass": false
+        },
+        {
+          "name": "found in a new chat",
+          "pass": false
+        },
+        {
+          "name": "found with a typo after a reload",
+          "pass": false
+        }
+      ],
+      "ms": 19425,
+      "model": "gemini",
+      "cutShort": true,
+      "at": "2026-12-24T18:39:17.331Z"
+    }
+  ],
+  "s3": [
+    {
+      "id": "s3",
+      "turns": [],
+      "checks": [],
+      "error": "sql: {\"message\":\"duplicate key value violates unique constraint \\\"crm_records_pkey\\\"\"}",
+      "ms": 2938,
+      "at": "2026-12-24T17:44:36.609Z"
+    }
+  ],
+  "s5": [
+    {
+      "id": "s5",
+      "turns": [
+        {
+          "text": "Build me a sales CRM for a small software reseller. We track companies, contacts and deals, and want to see the pipeline.",
+          "ms": 603,
+          "said": "Before I plan this, 3 questions. Answer what matters to you, or say \"you decide\" and I will list what I assumed.",
+          "error": false,
+          "cards": [],
+          "approvals": [],
+          "asking": [
+            "Which stages does a lead or job move through?",
+            "Who will use it?",
+            "Which currency do you work in?"
+          ],
+          "calls": 1,
+          "tokens": 2473
+        },
+        {
+          "text": "you decide",
+          "ms": 49019,
+          "said": "Before I plan this, 3 questions. Answer what matters to you, or say \"you decide\" and I will list what I assumed.",
+          "error": false,
+          "cards": [
+            {
+              "lifecycle": "awaiting_approval",
+              "ops": [
+                "module.create create_companies_module",
+                "module.create create_contacts_module",
+                "module.create create_deals_module",
+                "pipeline.create create_pipeline",
+                "form.create create_company_form",
+                "form.create create_contact_form",
+                "form.create create_deal_form",
+                "workflow.create create_followup_task_on_new_deal"
+              ],
+              "response": "Plan ready: 8 changes: 3 new modules, 1 new pipeline, 3 new forms, 1 new automation. Risk: medium. Nothing has been changed. Approve, edit or reject it.\nGenius delegated this to:\n- Schema agent: 6 operations; 1 outside its job left to other agents (corrected once after the plan was checked)\n- Automation agent: 1 operation"
+            }
+          ],
+          "approvals": [],
+          "calls": 34,
+          "tokens": 41885,
+          "approved": {
+            "pressed": 2,
+            "state": "applied",
+            "message": "Applied 8 changes and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent.\n\nRead back: 8 of 8 planned items are there (5 fields, 1 pipeline, 1 form, 1 workflow).",
+            "failed": []
+          }
+        },
+        {
+          "text": "Deals also need an expected close date and a win probability",
+          "ms": 1290,
+          "said": "I could not complete this: “Deals also need an expected close date and a win probability”.\n\nWhy: You have reached today's usage limit for your plan (10). It resets at midnight UTC, or you can upgrade. Your CRM is unchanged.\n\nStatus of changes: Nothing was changed.",
+          "error": true,
+          "cards": [],
+          "approvals": [],
+          "calls": 1,
+          "tokens": 0,
+          "approved": {
+            "pressed": 0,
+            "state": "applied",
+            "message": "Applied 8 changes and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent.\n\nRead back: 8 of 8 planned items are there (5 fields, 1 pipeline, 1 form, 1 workflow).",
+            "failed": []
+          }
+        },
+        {
+          "text": "make the probability required",
+          "ms": 15740,
+          "said": "I could not complete this: “Deals also need an expected close date and a win probability”.\n\nWhy: You have reached today's usage limit for your plan (10). It resets at midnight UTC, or you can upgrade. Your CRM is unchanged.\n\nStatus of changes: Nothing was changed.",
+          "error": true,
+          "cards": [
+            {
+              "lifecycle": "failed",
+              "ops": [
+                "module.create create_companies_module",
+                "module.create create_contacts_module",
+                "module.create create_deals_module",
+                "pipeline.create create_pipeline",
+                "form.create create_company_form",
+                "form.create create_contact_form",
+                "form.create create_deal_form",
+                "workflow.create create_followup_task_on_new_deal"
+              ],
+              "response": "Partly applied (4 of 8 done). Nothing is published.\n\nRead back: 15 of 24 planned items are there (3 modules, 10 fields, 2 forms); 9 missing, 0 failed.\n- Missing: field Deals › Deal Name (it is not in the module)\n- Missing: field Deals › Stage (3 of its options are not there)\n- Missing: field Deals › Close Date (it is not in the module)\n- Missing: field Deals › Company (it is not in the module)\n- Missing: field Deals › Contact (it is not in the module)\n- Missing: field Deals › Owner (it is not in the module)\n- Missing: pipeline Sales Pipeline (not attempted, because Deals did not finish)\n- Missing: form New Deal (not attempted, because Deals did not finish)\n- Missing: workflow Follow-up task "
+            },
+            {
+              "lifecycle": "applied",
+              "ops": [
+                "field.add create_deals_module_deal_name",
+                "field.add create_deals_module_close_date",
+                "field.add create_deals_module_company_id",
+                "field.add create_deals_module_contact_id",
+                "field.add create_deals_module_owner",
+                "pipeline.create create_pipeline",
+                "form.create create_deal_form",
+                "workflow.create create_followup_task_on_new_deal"
+              ],
+              "response": "Applied 8 changes and confirmed each by reading it back. Workflows were created disabled. Nothing is published or sent.\n\nRead back: 8 of 8 planned items are there (5 fields, 1 pipeline, 1 form, 1 workflow)."
+            },
+            {
+              "lifecycle": "awaiting_approval",
+              "ops": [
+                "field.add add_probability_field",
+                "object.update update_deal_form"
+              ],
+              "response": "Plan ready: 2 changes: 1 new field, 1 changed form, view or dashboard. Risk: medium. Nothing has been changed. Approve, edit or reject it."
+            }
+          ],
+          "approvals": [],
+          "calls": 8,
+          "tokens": 6525,
+          "approved": {
+            "pressed": 1,
+            "state": "applied",
+            "message": "Applied 2 changes and confirmed each by reading it back. Nothing is published or sent.\n\nRead back: 2 of 2 planned items are there (1 field, 1 change).",
+            "failed": []
+          }
+        },
+        {
+          "text": "now add a products module and link it to deals",
+          "ms": 24919,
+          "said": "Schema agent could not produce a usable plan for its part: The AI took too long to answer. Nothing was changed and no credits were used. Try again, or ask for less in one message. Struct agent could not produce a usable plan for its part: The AI provider rejected the server key. The owner needs to check GEMINI_API_KEY. Nothing was changed.",
+          "error": true,
+          "failure": {
+            "kind": "validation",
+            "code": "plan_invalid",
+            "status": 422,
+            "traceId": "6beaceeb2912ba959056a5d4d0314414",
+            "requestId": "req_fd951858628bfb7f0e6f18c4"
+          },
+          "cards": [],
+          "approvals": [],
+          "calls": 7,
+          "tokens": 3646,
+          "approved": {
+            "pressed": 0,
+            "state": "applied",
+            "message": "Applied 2 changes and confirmed each by reading it back. Nothing is published or sent.\n\nRead back: 2 of 2 planned items are there (1 field, 1 change).",
+            "failed": []
+          }
+        },
+        {
+          "text": "ab ek dashboard bana do jo pipeline value stage ke hisab se dikhaye",
+          "ms": 791,
+          "said": "The AI model could not answer right now. Nothing was changed.",
+          "error": true,
+          "failure": {
+            "kind": "ai_provider",
+            "code": "ai_rejected",
+            "status": 502,
+            "traceId": "3dc4851c71feb1201290a6efea83dd1c",
+            "requestId": "req_653ac44e4af0b0dd27dbe16c"
+          },
+          "cards": [],
+          "approvals": [],
+          "calls": 0,
+          "tokens": 0,
+          "approved": {
+            "pressed": 0,
+            "state": "applied",
+            "message": "Applied 2 changes and confirmed each by reading it back. Nothing is published or sent.\n\nRead back: 2 of 2 planned items are there (1 field, 1 change).",
+            "failed": []
+          }
+        }
+      ],
+      "checks": [
+        {
+          "name": "built after one approval",
+          "pass": false
+        },
+        {
+          "name": "companies, contacts and deals exist",
+          "pass": true
+        },
+        {
+          "name": "deals have a stage and link to others",
+          "pass": true
+        },
+        {
+          "name": "refinement 1 adds both fields",
+          "pass": false
+        },
+        {
+          "name": "refinement 2: \"the probability\"",
+          "pass": true
+        },
+        {
+          "name": "refinement 3: module and link",
+          "pass": false
+        },
+        {
+          "name": "refinement 4: dashboard (Roman Urdu)",
+          "pass": false
+        },
+        {
+          "name": "earlier work kept",
+          "pass": false
+        }
+      ],
+      "ms": 101178,
+      "at": "2026-12-24T17:46:17.792Z"
+    }
+  ],
+  "s6": [
+    {
+      "id": "s6",
+      "turns": [],
+      "checks": [],
+      "error": "sql: {\"message\":\"duplicate key value violates unique constraint \\\"crm_records_pkey\\\"\"}",
+      "ms": 2826,
+      "at": "2026-12-24T17:46:20.624Z"
+    }
+  ],
+  "s7": [
+    {
+      "id": "s7",
+      "turns": [],
+      "checks": [],
+      "error": "fetch failed",
+      "ms": 6694,
+      "at": "2026-12-24T17:46:27.326Z"
+    }
+  ]
+}

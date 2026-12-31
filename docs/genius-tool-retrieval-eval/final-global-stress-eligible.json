@@ -1,0 +1,282 @@
+{
+  "pool": "audit-policy-eligible",
+  "excludedExpectedBlocked": 0,
+  "baseline": {
+    "cases": 10,
+    "top1": 2,
+    "top5": 6,
+    "top12": 6,
+    "allExpectedTop12": 6,
+    "mrr": 0.3867074592074592
+  },
+  "upgraded": {
+    "cases": 10,
+    "top1": 8,
+    "top5": 9,
+    "top12": 9,
+    "allExpectedTop12": 9,
+    "mrr": 0.8576923076923076
+  },
+  "results": [
+    {
+      "prompt": "Use Gmail to prepare a draft, not send, of my renewal email",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "GMAIL_CREATE_EMAIL_DRAFT"
+      ],
+      "before": [
+        13
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "ZOHO_MAIL_MESSAGES_SEND_EMAIL",
+        "ZOHO_MAIL_MESSAGES_REPLY_TO_EMAIL",
+        "GMAIL_SETTINGS_SEND_AS_GET"
+      ],
+      "afterTop": [
+        "GMAIL_CREATE_EMAIL_DRAFT",
+        "GMAIL_ADD_LABEL_TO_EMAIL",
+        "ZOHO_CREATE_EMAIL_DRAFT"
+      ],
+      "baselineMs": 2518.797746,
+      "upgradedMs": 654.5594969999984
+    },
+    {
+      "prompt": "Salesforce, find accounts by company name",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "SALESFORCE_SEARCH_ACCOUNTS"
+      ],
+      "before": [
+        22
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SALESFORCE_GET_UIAPI_LIST_INFO_ACCOUNT_SEARCH_RESULT",
+        "SALESFORCE_GET_LIST_VIEW_RECORDS_BY_NAME",
+        "SALESFORCE_GET_UIAPI_LIST_INFO_ACCOUNT_ALL_ACCOUNTS"
+      ],
+      "afterTop": [
+        "SALESFORCE_SEARCH_ACCOUNTS",
+        "SALESFORCE_GET_UI_API_ACTIONS_LOOKUP_ACCOUNT",
+        "SALESFORCE_GET_UIAPI_LIST_INFO_ACCOUNT_SEARCH_RESULT"
+      ],
+      "baselineMs": 855.0615529999995,
+      "upgradedMs": 804.7395969999998
+    },
+    {
+      "prompt": "Google Calendar me meri aglay haftay ki free slots dhoondo",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "GOOGLECALENDAR_FIND_FREE_SLOTS"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "GOOGLECALENDAR_FREE_BUSY_QUERY",
+        "GOOGLECALENDAR_FIND_FREE_SLOTS",
+        "CAL_RETRIEVE_CALENDAR_BUSY_TIMES"
+      ],
+      "afterTop": [
+        "GOOGLECALENDAR_FIND_FREE_SLOTS",
+        "GOOGLE_ANALYTICS_LIST_SEARCH_ADS360_LINKS",
+        "GOOGLE_CHAT_FIND_DIRECT_MESSAGE"
+      ],
+      "baselineMs": 535.4873189999998,
+      "upgradedMs": 772.9374419999986
+    },
+    {
+      "prompt": "Stripe payment links ki list nikalo",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "STRIPE_LIST_PAYMENT_LINKS"
+      ],
+      "before": [
+        2
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "STRIPE_GET_PAYMENT_LINKS_PAYMENT_LINK_LINE_ITEMS",
+        "STRIPE_LIST_PAYMENT_LINKS",
+        "STRIPE_GET_PAYMENT_LINK"
+      ],
+      "afterTop": [
+        "STRIPE_LIST_PAYMENT_LINKS",
+        "STRIPE_LIST_PAYMENT_INTENTS",
+        "STRIPE_LIST_INVOICE_PAYMENTS"
+      ],
+      "baselineMs": 2076.0320439999996,
+      "upgradedMs": 2020.7244000000028
+    },
+    {
+      "prompt": "Search for a Slack message mentioning a contract",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "SLACK_SEARCH_MESSAGES"
+      ],
+      "before": [
+        3
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SLACK_UPDATES_A_SLACK_MESSAGE",
+        "SLACK_DELETES_A_MESSAGE_FROM_A_CHAT",
+        "SLACK_SEARCH_MESSAGES"
+      ],
+      "afterTop": [
+        "SLACK_SEARCH_MESSAGES",
+        "SLACK_ASSISTANT_SEARCH_CONTEXT",
+        "SLACK_FIND_USERS"
+      ],
+      "baselineMs": 609.7408429999996,
+      "upgradedMs": 1204.2043149999954
+    },
+    {
+      "prompt": "Dropbox folder ke contents ki list lao",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "DROPBOX_LIST_FILES_IN_FOLDER"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "DROPBOX_LIST_FILES_IN_FOLDER",
+        "DROPBOX_LIST_FOLDER_CONTINUE",
+        "ZOHO_MAIL_FOLDERS_LIST_FOLDERS"
+      ],
+      "afterTop": [
+        "DROPBOX_LIST_FILES_IN_FOLDER",
+        "DROPBOX_LIST_FOLDER_CONTINUE",
+        "ACTIVE_CAMPAIGN_LIST_FILES_IN_CONTENT_MANAGER_FOLDER"
+      ],
+      "baselineMs": 651.100854999997,
+      "upgradedMs": 1206.4405439999973
+    },
+    {
+      "prompt": "Look up a HubSpot deal by deal ID",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "HUBSPOT_GET_DEAL"
+      ],
+      "before": [
+        88
+      ],
+      "after": [
+        13
+      ],
+      "beforeTop": [
+        "HUBSPOT_RETRIEVE_OWNER_BY_ID_OR_USER_ID",
+        "TRELLO_GET_BOARDS_CARDS_BY_ID_BOARD_BY_ID_CARD",
+        "TRELLO_GET_BOARDS_LABELS_BY_ID_BOARD_BY_ID_LABEL"
+      ],
+      "afterTop": [
+        "HUBSPOT_RETRIEVE_OWNER_BY_ID_OR_USER_ID",
+        "HUBSPOT_PARTIALLY_UPDATE_CRM_OBJECT_BY_ID",
+        "HUBSPOT_READ_BATCH_FEEDBACK_SUBMISSIONS_BY_ID_OR_PROPERTY"
+      ],
+      "baselineMs": 694.3630009999979,
+      "upgradedMs": 1363.3895919999995
+    },
+    {
+      "prompt": "Google Meet में एक नयी मीटिंग बनाओ",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "GOOGLEMEET_CREATE_MEET"
+      ],
+      "before": [
+        15
+      ],
+      "after": [
+        2
+      ],
+      "beforeTop": [
+        "GOOGLE_CHAT_GET_SPACE",
+        "GOOGLE_CHAT_LIST_SPACES",
+        "GOOGLE_CHAT_CREATE_SPACE"
+      ],
+      "afterTop": [
+        "GOOGLE_CHAT_CREATE_MEMBER",
+        "GOOGLEMEET_CREATE_MEET",
+        "GOOGLE_ANALYTICS_CREATE_AUDIENCE"
+      ],
+      "baselineMs": 1058.4191869999995,
+      "upgradedMs": 4447.561911999997
+    },
+    {
+      "prompt": "Use Aircall to find a previous phone call, don't dial anyone",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "AIRCALL_SEARCH_CALLS"
+      ],
+      "before": [
+        3
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "SENDGRID_GET_A_LIST_OF_SUBUSERS_ASSIGNED_TO_AN_IP",
+        "AIRCALL_LIST_CALLS",
+        "AIRCALL_SEARCH_CALLS"
+      ],
+      "afterTop": [
+        "AIRCALL_SEARCH_CALLS",
+        "AIRCALL_SEARCH_CONTACTS",
+        "AIRCALL_GET_CALL"
+      ],
+      "baselineMs": 2393.4881980000064,
+      "upgradedMs": 1390.728154000004
+    },
+    {
+      "prompt": "Create a PayPal draft invoice, don't send it",
+      "apps": 166,
+      "pool": 15261,
+      "expected": [
+        "PAYPAL_CREATE_INVOICE"
+      ],
+      "before": [
+        1
+      ],
+      "after": [
+        1
+      ],
+      "beforeTop": [
+        "PAYPAL_CREATE_INVOICE",
+        "HIGHLEVEL_LOCATION_INVOICES_SEND_INVOICE",
+        "HIGHLEVEL_LOCATION_INVOICES_CREATE_INVOICE"
+      ],
+      "afterTop": [
+        "PAYPAL_CREATE_INVOICE",
+        "SHOPIFY_CREATE_DRAFT_ORDER",
+        "DROPBOX_SIGN_CREATE_EMBEDDED_TEMPLATE_DRAFT"
+      ],
+      "baselineMs": 521.9888140000039,
+      "upgradedMs": 521.3556649999955
+    }
+  ]
+}

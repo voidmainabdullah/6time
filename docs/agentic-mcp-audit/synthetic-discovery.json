@@ -1,0 +1,13 @@
+{
+  "method": "All current IDs; actual app inventory and connected-account discovery/search; compatible synthetic schemas, synthetic HTTP, no dispatch; public snapshot only.",
+  "totals": {
+    "apps": 166,
+    "documentedCurrent": 23045,
+    "readOffered": 7417,
+    "writeOffered": 7857,
+    "blocked": 7771,
+    "readOnlyWriteOffered": 0,
+    "providerDispatches": 0
+  },
+  "errors": []
+}

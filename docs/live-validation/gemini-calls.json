@@ -1,0 +1,712 @@
+[
+ {
+  "label": "intent: How can I create an automation",
+  "model": "gemini-3-flash-preview",
+  "ms": 156,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:08:45.095Z"
+ },
+ {
+  "label": "intent: How can I create an automation",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 996,
+  "status": 200,
+  "inTokens": 393,
+  "outTokens": 43,
+  "thoughtTokens": 99,
+  "at": "2026-12-19T20:08:50.443Z"
+ },
+ {
+  "label": "intent: maan lo main Deals module dele",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 749,
+  "status": 200,
+  "inTokens": 397,
+  "outTokens": 41,
+  "thoughtTokens": 111,
+  "at": "2026-12-19T20:08:54.696Z"
+ },
+ {
+  "label": "intent: Check all existing relationshi",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 767,
+  "status": 200,
+  "inTokens": 396,
+  "outTokens": 37,
+  "thoughtTokens": 112,
+  "at": "2026-12-19T20:08:59.217Z"
+ },
+ {
+  "label": "intent: Fix broken field mappings",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 785,
+  "status": 200,
+  "inTokens": 390,
+  "outTokens": 36,
+  "thoughtTokens": 99,
+  "at": "2026-12-19T20:09:03.736Z"
+ },
+ {
+  "label": "intent: agar deal won ho jaye to compa",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 780,
+  "status": 200,
+  "inTokens": 398,
+  "outTokens": 40,
+  "thoughtTokens": 106,
+  "at": "2026-12-19T20:09:08.234Z"
+ },
+ {
+  "label": "intent: kya aap Leads mein phone field",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 728,
+  "status": 200,
+  "inTokens": 397,
+  "outTokens": 36,
+  "thoughtTokens": 113,
+  "at": "2026-12-19T20:09:12.683Z"
+ },
+ {
+  "label": "core: Add a Phone field to Leads",
+  "model": "gemini-3-flash-preview",
+  "ms": 260,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:09:18.818Z"
+ },
+ {
+  "label": "core: Add a Phone field to Leads",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 990,
+  "status": 200,
+  "inTokens": 1597,
+  "outTokens": 76,
+  "thoughtTokens": 181,
+  "at": "2026-12-19T20:09:24.048Z"
+ },
+ {
+  "label": "core: Add a Phone field to Leads",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1059,
+  "status": 200,
+  "inTokens": 612,
+  "outTokens": 83,
+  "thoughtTokens": 140,
+  "at": "2026-12-19T20:09:28.618Z"
+ },
+ {
+  "label": "core: Create a Sales Notes module. Add an auto",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1348,
+  "status": 200,
+  "inTokens": 1706,
+  "outTokens": 317,
+  "thoughtTokens": 135,
+  "at": "2026-12-19T20:09:33.410Z"
+ },
+ {
+  "label": "core: Create a Sales Notes module. Add an auto",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 953,
+  "status": 200,
+  "inTokens": 1825,
+  "outTokens": 137,
+  "thoughtTokens": 116,
+  "at": "2026-12-19T20:09:37.516Z"
+ },
+ {
+  "label": "core: Create a Sales Notes module. Add an auto",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 901,
+  "status": 200,
+  "inTokens": 818,
+  "outTokens": 130,
+  "thoughtTokens": 99,
+  "at": "2026-12-19T20:09:41.967Z"
+ },
+ {
+  "label": "core: Create Leads and Deals modules linked to",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 837,
+  "status": 200,
+  "inTokens": 1723,
+  "outTokens": 105,
+  "thoughtTokens": 132,
+  "at": "2026-12-19T20:09:46.408Z"
+ },
+ {
+  "label": "core: Create Leads and Deals modules linked to",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1088,
+  "status": 200,
+  "inTokens": 1725,
+  "outTokens": 222,
+  "thoughtTokens": 111,
+  "at": "2026-12-19T20:09:51.163Z"
+ },
+ {
+  "label": "core: Create Leads and Deals modules linked to",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1156,
+  "status": 200,
+  "inTokens": 1705,
+  "outTokens": 175,
+  "thoughtTokens": 101,
+  "at": "2026-12-19T20:09:51.231Z"
+ },
+ {
+  "label": "core: Create Leads and Deals modules linked to",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 2408,
+  "status": 200,
+  "inTokens": 918,
+  "outTokens": 370,
+  "thoughtTokens": 104,
+  "at": "2026-12-19T20:09:56.991Z"
+ },
+ {
+  "label": "core: Create Leads and Deals modules linked to",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 4298,
+  "status": 200,
+  "inTokens": 1794,
+  "outTokens": 207,
+  "thoughtTokens": 1390,
+  "at": "2026-12-19T20:10:03.383Z"
+ },
+ {
+  "label": "core: Create Leads and Deals modules linked to",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1231,
+  "status": 200,
+  "inTokens": 918,
+  "outTokens": 319,
+  "thoughtTokens": 116,
+  "at": "2026-12-19T20:10:04.816Z"
+ },
+ {
+  "label": "core: Leads mein Source naam ka dropdown field",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 741,
+  "status": 200,
+  "inTokens": 609,
+  "outTokens": 46,
+  "thoughtTokens": 111,
+  "at": "2026-12-19T20:10:08.827Z"
+ },
+ {
+  "label": "core: Leads mein Source naam ka dropdown field",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 960,
+  "status": 200,
+  "inTokens": 1707,
+  "outTokens": 100,
+  "thoughtTokens": 130,
+  "at": "2026-12-19T20:10:13.547Z"
+ },
+ {
+  "label": "core: Leads mein Source naam ka dropdown field",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1124,
+  "status": 200,
+  "inTokens": 1699,
+  "outTokens": 181,
+  "thoughtTokens": 194,
+  "at": "2026-12-19T20:10:18.213Z"
+ },
+ {
+  "label": "core: Leads mein Source naam ka dropdown field",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1053,
+  "status": 200,
+  "inTokens": 714,
+  "outTokens": 238,
+  "thoughtTokens": 109,
+  "at": "2026-12-19T20:10:22.645Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3-flash-preview",
+  "ms": 109,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:10:26.208Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 2504,
+  "status": 200,
+  "inTokens": 1792,
+  "outTokens": 341,
+  "thoughtTokens": 675,
+  "at": "2026-12-19T20:10:33.104Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1205,
+  "status": 200,
+  "inTokens": 1849,
+  "outTokens": 238,
+  "thoughtTokens": 124,
+  "at": "2026-12-19T20:10:36.307Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1424,
+  "status": 200,
+  "inTokens": 1852,
+  "outTokens": 354,
+  "thoughtTokens": 118,
+  "at": "2026-12-19T20:10:36.526Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1296,
+  "status": 200,
+  "inTokens": 1909,
+  "outTokens": 200,
+  "thoughtTokens": 139,
+  "at": "2026-12-19T20:10:40.899Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1100,
+  "status": 200,
+  "inTokens": 905,
+  "outTokens": 241,
+  "thoughtTokens": 134,
+  "at": "2026-12-19T20:10:45.206Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 983,
+  "status": 200,
+  "inTokens": 1895,
+  "outTokens": 198,
+  "thoughtTokens": 109,
+  "at": "2026-12-19T20:10:49.590Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1209,
+  "status": 200,
+  "inTokens": 1940,
+  "outTokens": 301,
+  "thoughtTokens": 120,
+  "at": "2026-12-19T20:10:54.319Z"
+ },
+ {
+  "label": "core: Create a Renewals module with a Renewal ",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1093,
+  "status": 200,
+  "inTokens": 905,
+  "outTokens": 247,
+  "thoughtTokens": 133,
+  "at": "2026-12-19T20:10:58.706Z"
+ },
+ {
+  "label": "core: Make it better",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 609,
+  "status": 200,
+  "inTokens": 594,
+  "outTokens": 0,
+  "thoughtTokens": 99,
+  "at": "2026-12-19T20:11:02.725Z"
+ },
+ {
+  "label": "core: Make it better",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1137,
+  "status": 200,
+  "inTokens": 1594,
+  "outTokens": 346,
+  "thoughtTokens": 104,
+  "at": "2026-12-19T20:11:07.756Z"
+ },
+ {
+  "label": "core: Make it better",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1111,
+  "status": 200,
+  "inTokens": 802,
+  "outTokens": 145,
+  "thoughtTokens": 99,
+  "at": "2026-12-19T20:11:12.233Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 703,
+  "status": 200,
+  "inTokens": 601,
+  "outTokens": 39,
+  "thoughtTokens": 120,
+  "at": "2026-12-19T20:11:16.329Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 2013,
+  "status": 200,
+  "inTokens": 1698,
+  "outTokens": 324,
+  "thoughtTokens": 113,
+  "at": "2026-12-19T20:11:22.143Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 617,
+  "status": 200,
+  "inTokens": 1673,
+  "outTokens": 1,
+  "thoughtTokens": 90,
+  "at": "2026-12-19T20:11:25.249Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 943,
+  "status": 200,
+  "inTokens": 776,
+  "outTokens": 172,
+  "thoughtTokens": 105,
+  "at": "2026-12-19T20:11:30.077Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3-flash-preview",
+  "ms": 60,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:11:33.697Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1335,
+  "status": 200,
+  "inTokens": 1705,
+  "outTokens": 329,
+  "thoughtTokens": 129,
+  "at": "2026-12-19T20:11:39.471Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1422,
+  "status": 200,
+  "inTokens": 1731,
+  "outTokens": 320,
+  "thoughtTokens": 118,
+  "at": "2026-12-19T20:11:44.061Z"
+ },
+ {
+  "label": "core: Create a CRM and add its forms and workf",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1059,
+  "status": 200,
+  "inTokens": 776,
+  "outTokens": 174,
+  "thoughtTokens": 105,
+  "at": "2026-12-19T20:11:48.200Z"
+ },
+ {
+  "label": "core: Leads analyze karo aur companies ke dupl",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 684,
+  "status": 200,
+  "inTokens": 602,
+  "outTokens": 27,
+  "thoughtTokens": 96,
+  "at": "2026-12-19T20:11:52.327Z"
+ },
+ {
+  "label": "core: deal validation workflow",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1386,
+  "status": 200,
+  "inTokens": 1618,
+  "outTokens": 208,
+  "thoughtTokens": 123,
+  "at": "2026-12-19T20:11:57.533Z"
+ },
+ {
+  "label": "core: deal validation workflow",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1100,
+  "status": 200,
+  "inTokens": 712,
+  "outTokens": 103,
+  "thoughtTokens": 107,
+  "at": "2026-12-19T20:12:01.750Z"
+ },
+ {
+  "label": "crm A modules and fields",
+  "model": "gemini-3-flash-preview",
+  "ms": 122,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:12:08.157Z"
+ },
+ {
+  "label": "crm A modules and fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1053,
+  "status": 200,
+  "inTokens": 677,
+  "outTokens": 95,
+  "thoughtTokens": 109,
+  "at": "2026-12-19T20:12:13.588Z"
+ },
+ {
+  "label": "crm A modules and fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1811,
+  "status": 200,
+  "inTokens": 1296,
+  "outTokens": 669,
+  "thoughtTokens": 111,
+  "at": "2026-12-19T20:12:18.850Z"
+ },
+ {
+  "label": "crm A modules and fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 2213,
+  "status": 200,
+  "inTokens": 1437,
+  "outTokens": 900,
+  "thoughtTokens": 106,
+  "at": "2026-12-19T20:12:23.754Z"
+ },
+ {
+  "label": "crm A modules and fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1379,
+  "status": 200,
+  "inTokens": 1005,
+  "outTokens": 431,
+  "thoughtTokens": 120,
+  "at": "2026-12-19T20:12:27.422Z"
+ },
+ {
+  "label": "crm B relationships",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 693,
+  "status": 200,
+  "inTokens": 614,
+  "outTokens": 32,
+  "thoughtTokens": 103,
+  "at": "2026-12-19T20:12:31.239Z"
+ },
+ {
+  "label": "crm B relationships",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1329,
+  "status": 200,
+  "inTokens": 1927,
+  "outTokens": 419,
+  "thoughtTokens": 123,
+  "at": "2026-12-19T20:12:36.378Z"
+ },
+ {
+  "label": "crm B relationships",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1451,
+  "status": 200,
+  "inTokens": 840,
+  "outTokens": 425,
+  "thoughtTokens": 107,
+  "at": "2026-12-19T20:12:41.003Z"
+ },
+ {
+  "label": "crm C field-to-field data flow with a condition",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 767,
+  "status": 200,
+  "inTokens": 408,
+  "outTokens": 40,
+  "thoughtTokens": 116,
+  "at": "2026-12-19T20:12:44.822Z"
+ },
+ {
+  "label": "crm C field-to-field data flow with a condition",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1016,
+  "status": 200,
+  "inTokens": 2130,
+  "outTokens": 201,
+  "thoughtTokens": 105,
+  "at": "2026-12-19T20:12:49.575Z"
+ },
+ {
+  "label": "crm C field-to-field data flow with a condition",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1111,
+  "status": 200,
+  "inTokens": 819,
+  "outTokens": 169,
+  "thoughtTokens": 112,
+  "at": "2026-12-19T20:12:54.172Z"
+ },
+ {
+  "label": "crm D dropdown value mapping",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1190,
+  "status": 200,
+  "inTokens": 2140,
+  "outTokens": 272,
+  "thoughtTokens": 127,
+  "at": "2026-12-19T20:12:58.754Z"
+ },
+ {
+  "label": "crm D dropdown value mapping",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 933,
+  "status": 200,
+  "inTokens": 841,
+  "outTokens": 100,
+  "thoughtTokens": 115,
+  "at": "2026-12-19T20:13:03.001Z"
+ },
+ {
+  "label": "crm E calculation and validation rule",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 2846,
+  "status": 200,
+  "inTokens": 2143,
+  "outTokens": 281,
+  "thoughtTokens": 759,
+  "at": "2026-12-19T20:13:09.416Z"
+ },
+ {
+  "label": "crm E calculation and validation rule",
+  "model": "gemini-3-flash-preview",
+  "ms": 57,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:13:11.128Z"
+ },
+ {
+  "label": "crm E calculation and validation rule",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1043,
+  "status": 200,
+  "inTokens": 833,
+  "outTokens": 165,
+  "thoughtTokens": 125,
+  "at": "2026-12-19T20:13:16.614Z"
+ },
+ {
+  "label": "crm F form with conditional fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 726,
+  "status": 200,
+  "inTokens": 618,
+  "outTokens": 42,
+  "thoughtTokens": 104,
+  "at": "2026-12-19T20:13:20.801Z"
+ },
+ {
+  "label": "crm F form with conditional fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 934,
+  "status": 200,
+  "inTokens": 2198,
+  "outTokens": 108,
+  "thoughtTokens": 105,
+  "at": "2026-12-19T20:13:25.512Z"
+ },
+ {
+  "label": "crm F form with conditional fields",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 961,
+  "status": 200,
+  "inTokens": 726,
+  "outTokens": 121,
+  "thoughtTokens": 118,
+  "at": "2026-12-19T20:13:30.040Z"
+ },
+ {
+  "label": "crm G workflow with real trigger and actions",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1218,
+  "status": 200,
+  "inTokens": 2203,
+  "outTokens": 206,
+  "thoughtTokens": 155,
+  "at": "2026-12-19T20:13:34.799Z"
+ },
+ {
+  "label": "crm G workflow with real trigger and actions",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1166,
+  "status": 200,
+  "inTokens": 788,
+  "outTokens": 277,
+  "thoughtTokens": 106,
+  "at": "2026-12-19T20:13:39.250Z"
+ },
+ {
+  "label": "crm H dashboard",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1138,
+  "status": 200,
+  "inTokens": 2192,
+  "outTokens": 301,
+  "thoughtTokens": 105,
+  "at": "2026-12-19T20:13:43.725Z"
+ },
+ {
+  "label": "crm H dashboard",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 1263,
+  "status": 200,
+  "inTokens": 816,
+  "outTokens": 223,
+  "thoughtTokens": 108,
+  "at": "2026-12-19T20:13:48.353Z"
+ },
+ {
+  "label": "core: Make it better",
+  "model": "gemini-3-flash-preview",
+  "ms": 160,
+  "status": 429,
+  "inTokens": 0,
+  "outTokens": 0,
+  "thoughtTokens": 0,
+  "at": "2026-12-19T20:22:14.631Z"
+ },
+ {
+  "label": "core: Make it better",
+  "model": "gemini-3.1-flash-lite",
+  "ms": 760,
+  "status": 200,
+  "inTokens": 594,
+  "outTokens": 1,
+  "thoughtTokens": 104,
+  "at": "2026-12-19T20:22:19.731Z"
+ }
+]

@@ -1,0 +1,33 @@
+ID,Priority,Workflow,Steps,Steps_pass,Steps_partial,Steps_blocked,Verdict,Blocking_steps
+W01,P0,Check my connection before touching CRM data,3,0,3,0,Partial,
+W02,P0,Turn each demo form submission into one assigned lead,9,3,2,4,Blocked,T153 T091 T152 T009
+W03,P0,Stop duplicate leads from spreadsheet uploads,6,1,4,1,Blocked,T268
+W04,P0,Route unassigned leads fairly,5,2,2,1,Blocked,T167
+W05,P0,Tell me which new leads waited over 15 minutes,4,1,3,0,Partial,
+W06,P0,Give me my morning follow-up list,6,1,5,0,Partial,
+W07,P0,Recover deals that have gone quiet for 14 days,6,1,5,0,Partial,
+W08,P0,Turn my discovery notes into CRM updates,6,4,2,0,Partial,
+W09,P0,Prepare me five minutes before a sales call,7,0,7,0,Partial,
+W10,P0,Show a reliable weekly forecast,5,0,5,0,Partial,
+W11,P0,Stop outreach to ineligible prospects,6,0,2,4,Blocked,T072 T075 T076 T230
+W12,P0,Build and approve a follow-up workflow in Genius chat,7,0,1,6,Blocked,T118 T115 T052 T055 T076 T116
+W13,P0,Hand closed deals to customer success,7,4,3,0,Partial,
+W14,P0,Find pipeline data that makes forecasts misleading,5,1,4,0,Partial,
+W15,P0,Explain why my automation did nothing,7,0,1,6,Blocked,T126 T118 T115 T117 T076 T116
+W16,P1,Fix a failed CSV import without repeating good rows,6,0,5,1,Blocked,T056
+W17,P1,Identify missing decision makers,6,1,5,0,Partial,
+W18,P1,Make a proposal from selected products,7,2,5,0,Partial,
+W19,P1,Warn me about expiring quotes,4,1,3,0,Partial,
+W20,P1,Catch renewal risks before the account churns,5,1,3,1,Blocked,T222
+W21,P1,Show accounts with unanswered support conversations,5,1,1,3,Blocked,T139 T138 T140
+W22,P1,Reassign a departing rep’s book of business,8,4,4,0,Partial,
+W23,P1,Run a safe outbound sequence,6,0,1,5,Blocked,T164 T107 T075 T072 T054
+W24,P1,Recover from a bounced outreach email,5,1,4,0,Partial,
+W25,P1,Show which campaign led to qualified pipeline,8,0,3,5,Blocked,T214 T069 T152 T179 T058
+W26,P1,Move prospects between audience segments,5,1,4,0,Partial,
+W27,P1,Keep Zedue and HubSpot in sync,5,2,3,0,Partial,
+W28,P1,Explain what changed in my sales process,5,0,3,2,Blocked,T125 T117
+W29,P2,Launch webinar content without publishing the wrong draft,9,2,3,4,Blocked,T012 T001 T007 T174
+W30,P2,Plan a safe custom CRM field rollout,7,3,4,0,Partial,
+W31,P2,Report weekly activity without inflated totals,6,0,6,0,Partial,
+W32,P2,Find leads that need enrichment,5,2,3,0,Partial,

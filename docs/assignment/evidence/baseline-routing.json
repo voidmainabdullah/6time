@@ -1,0 +1,272 @@
+[
+ {
+  "id": "Z01",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z02",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z03",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z04",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z05",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z06",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z07",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z08",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z09",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z10",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z11",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z12",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z13",
+  "cap": "crm.ask",
+  "apps": "gmail",
+  "decides": false
+ },
+ {
+  "id": "Z14",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z15",
+  "cap": "crm.ask",
+  "apps": "gmail",
+  "decides": false
+ },
+ {
+  "id": "Z16",
+  "cap": "crm.ask",
+  "apps": "hubspot",
+  "decides": false
+ },
+ {
+  "id": "Z17",
+  "cap": "crm.ask",
+  "apps": "hubspot",
+  "decides": false
+ },
+ {
+  "id": "Z18",
+  "cap": "crm.ask",
+  "apps": "slack",
+  "decides": false
+ },
+ {
+  "id": "Z19",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z20",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z21",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z22",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z23",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z24",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z25",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z26",
+  "cap": "crm.ask",
+  "apps": "googlesheets",
+  "decides": false
+ },
+ {
+  "id": "Z27",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z28",
+  "cap": "crm.ask",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z29",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z30",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z31",
+  "cap": "crm.ask",
+  "apps": "hubspot",
+  "decides": false
+ },
+ {
+  "id": "Z32",
+  "cap": "crm.ask",
+  "apps": "hubspot",
+  "decides": false
+ },
+ {
+  "id": "Z33",
+  "cap": "crm.ask",
+  "apps": "hubspot",
+  "decides": false
+ },
+ {
+  "id": "Z34",
+  "cap": "crm.ask",
+  "apps": "gmail",
+  "decides": false
+ },
+ {
+  "id": "Z35",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z36",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z37",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z38",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z39",
+  "cap": "crm.ask",
+  "apps": "whatsapp",
+  "decides": false
+ },
+ {
+  "id": "Z40",
+  "cap": "crm.ask",
+  "apps": "salesforce",
+  "decides": false
+ },
+ {
+  "id": "Z41",
+  "cap": "crm.ask",
+  "apps": "hubspot",
+  "decides": false
+ },
+ {
+  "id": "Z42",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z43",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ },
+ {
+  "id": "Z44",
+  "cap": "crm.ask",
+  "apps": "slack",
+  "decides": false
+ },
+ {
+  "id": "Z45",
+  "cap": "studio.propose",
+  "apps": "",
+  "decides": false
+ }
+]

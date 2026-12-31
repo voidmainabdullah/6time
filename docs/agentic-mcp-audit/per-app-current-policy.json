@@ -1,0 +1,1175 @@
+{
+  "method": "Public snapshot; policy and isolated exact-ID score only. Deprecated entries not counted as current, uncertain subset flagged. Model selection, live schemas, account scopes and provider execution not verified by this inventory.",
+  "total": {
+    "read": 7417,
+    "approval": 7857,
+    "blocked": 7771,
+    "uncertain": 226,
+    "deprecated": 522
+  },
+  "catalogApps": 166,
+  "byApp": {
+    "_21risk": {
+      "read": 2,
+      "approval": 0,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "active_campaign": {
+      "read": 253,
+      "approval": 170,
+      "blocked": 88,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "acuity_scheduling": {
+      "read": 23,
+      "approval": 9,
+      "blocked": 4,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "adobe_acrobat_sign": {
+      "read": 7,
+      "approval": 1,
+      "blocked": 160,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "aircall": {
+      "read": 17,
+      "approval": 3,
+      "blocked": 29,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "airtable": {
+      "read": 8,
+      "approval": 4,
+      "blocked": 14,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "amplitude": {
+      "read": 28,
+      "approval": 20,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "apollo": {
+      "read": 3,
+      "approval": 3,
+      "blocked": 74,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "asana": {
+      "read": 118,
+      "approval": 90,
+      "blocked": 39,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "attio": {
+      "read": 47,
+      "approval": 46,
+      "blocked": 12,
+      "uncertain": 0,
+      "deprecated": 9
+    },
+    "avoma": {
+      "read": 9,
+      "approval": 0,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "better_proposals": {
+      "read": 19,
+      "approval": 3,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "bigcommerce": {
+      "read": 198,
+      "approval": 221,
+      "blocked": 113,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "box": {
+      "read": 12,
+      "approval": 4,
+      "blocked": 268,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "brevo": {
+      "read": 32,
+      "approval": 23,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "cal": {
+      "read": 70,
+      "approval": 64,
+      "blocked": 36,
+      "uncertain": 0,
+      "deprecated": 7
+    },
+    "calendly": {
+      "read": 34,
+      "approval": 12,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 4
+    },
+    "callpage": {
+      "read": 10,
+      "approval": 13,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "callrail": {
+      "read": 14,
+      "approval": 2,
+      "blocked": 49,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "chartmogul": {
+      "read": 56,
+      "approval": 46,
+      "blocked": 19,
+      "uncertain": 109,
+      "deprecated": 0
+    },
+    "clay": {
+      "read": 2,
+      "approval": 1,
+      "blocked": 12,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "clickfunnels": {
+      "read": 220,
+      "approval": 185,
+      "blocked": 71,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "clickmeeting": {
+      "read": 23,
+      "approval": 9,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "clicksend": {
+      "read": 3,
+      "approval": 1,
+      "blocked": 162,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "clickup": {
+      "read": 63,
+      "approval": 69,
+      "blocked": 31,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "close": {
+      "read": 41,
+      "approval": 24,
+      "blocked": 10,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "constant_contact": {
+      "read": 52,
+      "approval": 34,
+      "blocked": 13,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "conveyor": {
+      "read": 2,
+      "approval": 0,
+      "blocked": 23,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "copper": {
+      "read": 28,
+      "approval": 24,
+      "blocked": 13,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "crisp": {
+      "read": 7,
+      "approval": 5,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "crunchbase": {
+      "read": 0,
+      "approval": 1,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "crustdata": {
+      "read": 6,
+      "approval": 8,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "customerio": {
+      "read": 32,
+      "approval": 12,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "databricks": {
+      "read": 19,
+      "approval": 264,
+      "blocked": 127,
+      "uncertain": 0,
+      "deprecated": 17
+    },
+    "demio": {
+      "read": 4,
+      "approval": 2,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "dialpad": {
+      "read": 13,
+      "approval": 2,
+      "blocked": 379,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "docusign": {
+      "read": 124,
+      "approval": 128,
+      "blocked": 83,
+      "uncertain": 0,
+      "deprecated": 3
+    },
+    "dropbox": {
+      "read": 7,
+      "approval": 3,
+      "blocked": 165,
+      "uncertain": 0,
+      "deprecated": 3
+    },
+    "dropbox_sign": {
+      "read": 20,
+      "approval": 28,
+      "blocked": 8,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "dropcontact": {
+      "read": 1,
+      "approval": 1,
+      "blocked": 5,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "dynamics365": {
+      "read": 35,
+      "approval": 63,
+      "blocked": 22,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "enigma": {
+      "read": 1,
+      "approval": 3,
+      "blocked": 15,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "eventbrite": {
+      "read": 55,
+      "approval": 34,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "excel": {
+      "read": 24,
+      "approval": 6,
+      "blocked": 95,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "facebook": {
+      "read": 3,
+      "approval": 1,
+      "blocked": 137,
+      "uncertain": 0,
+      "deprecated": 5
+    },
+    "fathom": {
+      "read": 3,
+      "approval": 0,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "fillout_forms": {
+      "read": 10,
+      "approval": 17,
+      "blocked": 13,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "fireflies": {
+      "read": 5,
+      "approval": 1,
+      "blocked": 20,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "folk": {
+      "read": 36,
+      "approval": 37,
+      "blocked": 24,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "freshbooks": {
+      "read": 6,
+      "approval": 3,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "freshdesk": {
+      "read": 64,
+      "approval": 84,
+      "blocked": 36,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "freshsales": {
+      "read": 36,
+      "approval": 48,
+      "blocked": 20,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "front": {
+      "read": 80,
+      "approval": 74,
+      "blocked": 26,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "fullenrich": {
+      "read": 1,
+      "approval": 2,
+      "blocked": 21,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "gainsight_mcp": {
+      "read": 5,
+      "approval": 0,
+      "blocked": 15,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "gmail": {
+      "read": 25,
+      "approval": 18,
+      "blocked": 18,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "gong": {
+      "read": 7,
+      "approval": 0,
+      "blocked": 50,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "google_address_validation": {
+      "read": 0,
+      "approval": 1,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "google_analytics": {
+      "read": 47,
+      "approval": 29,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "google_chat": {
+      "read": 21,
+      "approval": 19,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "googleads": {
+      "read": 18,
+      "approval": 54,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "googlebigquery": {
+      "read": 76,
+      "approval": 78,
+      "blocked": 25,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "googlecalendar": {
+      "read": 19,
+      "approval": 21,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 3
+    },
+    "googlecontacts": {
+      "read": 12,
+      "approval": 7,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "googledocs": {
+      "read": 5,
+      "approval": 8,
+      "blocked": 33,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "googledrive": {
+      "read": 11,
+      "approval": 5,
+      "blocked": 76,
+      "uncertain": 0,
+      "deprecated": 13
+    },
+    "googleforms": {
+      "read": 4,
+      "approval": 4,
+      "blocked": 2,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "googlemeet": {
+      "read": 18,
+      "approval": 2,
+      "blocked": 5,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "googlesheets": {
+      "read": 9,
+      "approval": 4,
+      "blocked": 37,
+      "uncertain": 0,
+      "deprecated": 8
+    },
+    "googleslides": {
+      "read": 2,
+      "approval": 3,
+      "blocked": 2,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "googletasks": {
+      "read": 5,
+      "approval": 8,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "highlevel_location": {
+      "read": 8,
+      "approval": 450,
+      "blocked": 96,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "hubspot": {
+      "read": 165,
+      "approval": 117,
+      "blocked": 73,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "hunter": {
+      "read": 2,
+      "approval": 4,
+      "blocked": 33,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "identitycheck": {
+      "read": 1,
+      "approval": 1,
+      "blocked": 9,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "instagram": {
+      "read": 4,
+      "approval": 1,
+      "blocked": 49,
+      "uncertain": 0,
+      "deprecated": 7
+    },
+    "instantly": {
+      "read": 51,
+      "approval": 54,
+      "blocked": 16,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "intercom": {
+      "read": 113,
+      "approval": 117,
+      "blocked": 37,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "jira": {
+      "read": 107,
+      "approval": 42,
+      "blocked": 18,
+      "uncertain": 0,
+      "deprecated": 5
+    },
+    "jotform": {
+      "read": 20,
+      "approval": 10,
+      "blocked": 4,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "kickbox": {
+      "read": 0,
+      "approval": 2,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "klaviyo": {
+      "read": 175,
+      "approval": 140,
+      "blocked": 74,
+      "uncertain": 0,
+      "deprecated": 54
+    },
+    "leadfeeder": {
+      "read": 6,
+      "approval": 0,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "leadiq": {
+      "read": 3,
+      "approval": 2,
+      "blocked": 4,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "lemlist": {
+      "read": 37,
+      "approval": 26,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "linear": {
+      "read": 20,
+      "approval": 20,
+      "blocked": 7,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "linkedin": {
+      "read": 4,
+      "approval": 0,
+      "blocked": 27,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "linkedin_ads": {
+      "read": 22,
+      "approval": 6,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "livechat": {
+      "read": 36,
+      "approval": 56,
+      "blocked": 19,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "lusha": {
+      "read": 1,
+      "approval": 2,
+      "blocked": 64,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "mailchimp": {
+      "read": 143,
+      "approval": 113,
+      "blocked": 56,
+      "uncertain": 0,
+      "deprecated": 3
+    },
+    "make": {
+      "read": 47,
+      "approval": 14,
+      "blocked": 5,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "meetgeek": {
+      "read": 6,
+      "approval": 0,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "metaads": {
+      "read": 170,
+      "approval": 111,
+      "blocked": 28,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "metabase": {
+      "read": 88,
+      "approval": 99,
+      "blocked": 19,
+      "uncertain": 0,
+      "deprecated": 5
+    },
+    "microsoft_advertising": {
+      "read": 5,
+      "approval": 7,
+      "blocked": 2,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "microsoft_bookings": {
+      "read": 14,
+      "approval": 15,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "microsoft_dynamics_365_business_central": {
+      "read": 111,
+      "approval": 133,
+      "blocked": 54,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "microsoft_planner": {
+      "read": 21,
+      "approval": 20,
+      "blocked": 5,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "microsoft_power_bi": {
+      "read": 123,
+      "approval": 117,
+      "blocked": 39,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "microsoft_powerpoint": {
+      "read": 7,
+      "approval": 5,
+      "blocked": 16,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "microsoft_teams": {
+      "read": 173,
+      "approval": 170,
+      "blocked": 35,
+      "uncertain": 0,
+      "deprecated": 16
+    },
+    "microsoft_todo": {
+      "read": 10,
+      "approval": 11,
+      "blocked": 4,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "microsoft_word": {
+      "read": 5,
+      "approval": 4,
+      "blocked": 13,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "mixpanel": {
+      "read": 23,
+      "approval": 57,
+      "blocked": 20,
+      "uncertain": 0,
+      "deprecated": 7
+    },
+    "monday": {
+      "read": 25,
+      "approval": 74,
+      "blocked": 23,
+      "uncertain": 0,
+      "deprecated": 4
+    },
+    "netsuite": {
+      "read": 34,
+      "approval": 35,
+      "blocked": 16,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "notion": {
+      "read": 24,
+      "approval": 31,
+      "blocked": 4,
+      "uncertain": 0,
+      "deprecated": 3
+    },
+    "one_drive": {
+      "read": 12,
+      "approval": 4,
+      "blocked": 85,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "otter_ai_mcp": {
+      "read": 3,
+      "approval": 0,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "outlook": {
+      "read": 133,
+      "approval": 130,
+      "blocked": 54,
+      "uncertain": 0,
+      "deprecated": 19
+    },
+    "pandadoc": {
+      "read": 48,
+      "approval": 51,
+      "blocked": 12,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "paypal": {
+      "read": 6,
+      "approval": 1,
+      "blocked": 74,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "pipedrive": {
+      "read": 200,
+      "approval": 136,
+      "blocked": 69,
+      "uncertain": 0,
+      "deprecated": 3
+    },
+    "posthog": {
+      "read": 309,
+      "approval": 272,
+      "blocked": 105,
+      "uncertain": 0,
+      "deprecated": 4
+    },
+    "postmark": {
+      "read": 36,
+      "approval": 18,
+      "blocked": 10,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "predict_leads": {
+      "read": 8,
+      "approval": 3,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "quickbooks": {
+      "read": 93,
+      "approval": 93,
+      "blocked": 33,
+      "uncertain": 58,
+      "deprecated": 0
+    },
+    "razorpay": {
+      "read": 8,
+      "approval": 1,
+      "blocked": 33,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "realphonevalidation": {
+      "read": 0,
+      "approval": 1,
+      "blocked": 9,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "reply_io": {
+      "read": 16,
+      "approval": 12,
+      "blocked": 8,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "resend": {
+      "read": 50,
+      "approval": 43,
+      "blocked": 20,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "ring_central": {
+      "read": 9,
+      "approval": 2,
+      "blocked": 762,
+      "uncertain": 0,
+      "deprecated": 30
+    },
+    "salesforce": {
+      "read": 298,
+      "approval": 175,
+      "blocked": 83,
+      "uncertain": 0,
+      "deprecated": 39
+    },
+    "salesforce_data_360": {
+      "read": 196,
+      "approval": 153,
+      "blocked": 75,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "salesforce_service_cloud": {
+      "read": 6,
+      "approval": 12,
+      "blocked": 4,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "sap_s4hana": {
+      "read": 0,
+      "approval": 534,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 17
+    },
+    "savvycal": {
+      "read": 12,
+      "approval": 8,
+      "blocked": 2,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "segment": {
+      "read": 5,
+      "approval": 9,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "sendgrid": {
+      "read": 148,
+      "approval": 143,
+      "blocked": 68,
+      "uncertain": 0,
+      "deprecated": 5
+    },
+    "sharepoint_graph": {
+      "read": 19,
+      "approval": 5,
+      "blocked": 165,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "shopify": {
+      "read": 160,
+      "approval": 174,
+      "blocked": 52,
+      "uncertain": 0,
+      "deprecated": 92
+    },
+    "sign_now": {
+      "read": 90,
+      "approval": 170,
+      "blocked": 57,
+      "uncertain": 0,
+      "deprecated": 16
+    },
+    "slack": {
+      "read": 63,
+      "approval": 85,
+      "blocked": 19,
+      "uncertain": 0,
+      "deprecated": 9
+    },
+    "smartlead": {
+      "read": 34,
+      "approval": 14,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "snowflake": {
+      "read": 129,
+      "approval": 216,
+      "blocked": 63,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "square": {
+      "read": 7,
+      "approval": 0,
+      "blocked": 115,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "stripe": {
+      "read": 17,
+      "approval": 1,
+      "blocked": 410,
+      "uncertain": 0,
+      "deprecated": 7
+    },
+    "tableau": {
+      "read": 128,
+      "approval": 209,
+      "blocked": 100,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "tally": {
+      "read": 11,
+      "approval": 5,
+      "blocked": 2,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "telegram": {
+      "read": 2,
+      "approval": 1,
+      "blocked": 15,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "tiktok_ads": {
+      "read": 182,
+      "approval": 191,
+      "blocked": 27,
+      "uncertain": 0,
+      "deprecated": 4
+    },
+    "tldv": {
+      "read": 4,
+      "approval": 0,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "trello": {
+      "read": 141,
+      "approval": 149,
+      "blocked": 39,
+      "uncertain": 0,
+      "deprecated": 7
+    },
+    "twilio": {
+      "read": 2,
+      "approval": 1,
+      "blocked": 449,
+      "uncertain": 0,
+      "deprecated": 2
+    },
+    "typeform": {
+      "read": 17,
+      "approval": 13,
+      "blocked": 6,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "webex": {
+      "read": 12,
+      "approval": 5,
+      "blocked": 9,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "webflow": {
+      "read": 27,
+      "approval": 24,
+      "blocked": 9,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "whatsapp": {
+      "read": 3,
+      "approval": 1,
+      "blocked": 123,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "whop": {
+      "read": 7,
+      "approval": 0,
+      "blocked": 40,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "wix": {
+      "read": 28,
+      "approval": 58,
+      "blocked": 56,
+      "uncertain": 0,
+      "deprecated": 5
+    },
+    "woodpecker_co": {
+      "read": 3,
+      "approval": 4,
+      "blocked": 1,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "wordpress_com": {
+      "read": 12,
+      "approval": 11,
+      "blocked": 3,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "xero": {
+      "read": 69,
+      "approval": 32,
+      "blocked": 8,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zendesk": {
+      "read": 260,
+      "approval": 158,
+      "blocked": 65,
+      "uncertain": 0,
+      "deprecated": 1
+    },
+    "zerobounce": {
+      "read": 1,
+      "approval": 1,
+      "blocked": 79,
+      "uncertain": 59,
+      "deprecated": 0
+    },
+    "zoho": {
+      "read": 62,
+      "approval": 40,
+      "blocked": 13,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zoho_bigin": {
+      "read": 24,
+      "approval": 21,
+      "blocked": 9,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zoho_books": {
+      "read": 121,
+      "approval": 158,
+      "blocked": 58,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zoho_desk": {
+      "read": 36,
+      "approval": 17,
+      "blocked": 0,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zoho_mail": {
+      "read": 19,
+      "approval": 22,
+      "blocked": 5,
+      "uncertain": 0,
+      "deprecated": 5
+    },
+    "zoho_sheet": {
+      "read": 16,
+      "approval": 4,
+      "blocked": 107,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zoho_sign": {
+      "read": 14,
+      "approval": 24,
+      "blocked": 5,
+      "uncertain": 0,
+      "deprecated": 0
+    },
+    "zoom": {
+      "read": 16,
+      "approval": 4,
+      "blocked": 78,
+      "uncertain": 0,
+      "deprecated": 15
+    },
+    "zoom_phone": {
+      "read": 11,
+      "approval": 1,
+      "blocked": 370,
+      "uncertain": 0,
+      "deprecated": 31
+    },
+    "zoominfo": {
+      "read": 0,
+      "approval": 2,
+      "blocked": 14,
+      "uncertain": 0,
+      "deprecated": 0
+    }
+  }
+}

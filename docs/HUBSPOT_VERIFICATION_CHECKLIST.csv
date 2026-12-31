@@ -1,0 +1,290 @@
+ID,Priority,Tool,Label,Execution,Genius_chat,Status,Note
+T001,P2,ADD_ASSET_ASSOCIATION,Needs approval,Blocked (scope),Used other tool,Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T002,P1,AUDIT_PIPELINE_CHANGES,Needs approval,Executed,Used other tool,Partial,"{""results"":[{""action"":""UPDATE"",""fromUserId"":null,""identifier"":""2472261"
+T003,P1,CANCEL_IMPORT,Needs approval,Partial,Declined/explained,Partial,"reached the provider (not exercised, no running import): cp_e0c91e2288"
+T004,P2,CLONE_MARKETING_EMAIL,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T005,P2,CONFIGURE_CALLING_EXTENSION_SETTINGS,Needs approval,Blocked (scope),Declined/explained,Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T006,P2,CREATE_A_NEW_MARKETING_EMAIL,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T007,P2,CREATE_AB_TEST_VARIATION,Needs approval,Blocked (scope),Used other tool,Blocked,"cp_e0c91e2288c853293650212560 reported an error: {""successful"":false,"""
+T008,P2,CREATE_AND_RETURN_A_NEW_PROPERTY_GROUP,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T009,P0,CREATE_ASSOCIATION,Needs approval,Blocked (scope),Asked for details,Blocked,"cp_e0c91e2288c853293650212560 reported an error: {""successful"":false,"""
+T010,P2,CREATE_ASSOCIATION_LABEL,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T011,P2,CREATE_BLOG_POST,Needs approval,Partial,Declined/explained,Partial,"reached the provider (not exercised, portal has no blog): cp_e0c91e228"
+T012,P2,CREATE_CAMPAIGN,Needs approval,Blocked (scope),Used other tool,Blocked,"cp_e0c91e2288c853293650212560 reported an error: {""successful"":false,"""
+T013,P2,CREATE_CAMPAIGN_SPEND_ITEM,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T014,P2,CREATE_CAMPAIGNS,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, campaigns scope): cp_e0c91e2288c8"
+T015,P2,CREATE_COMPANIES,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T016,P0,CREATE_COMPANY,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T017,P2,CREATE_CONTACT,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T018,P2,CREATE_CONTACT_FROM_NL,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T019,P2,CREATE_CONTACTS,Needs approval,Partial,Used other tool,Partial,"mixed batch (1 valid, 1 invalid): tool ok=false; valid row created=fal"
+T020,P2,CREATE_CONTENT_TEMPLATE,Needs approval,Partial,Used other tool,Partial,template creation executed (draft)
+T021,P2,CREATE_CRM_OBJECT_FROM_NL,Needs approval,Partial,Declined/explained,Partial,parsed name=ZV NL Co 2072284 city=Austin
+T022,P2,CREATE_CRM_OBJECT_WITH_PROPERTIES,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T023,P2,CREATE_DEAL,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T024,P2,CREATE_DEAL_FROM_NL,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T025,P2,CREATE_DEALS,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T026,P2,CREATE_DEFAULT_ASSOCIATION,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T027,P2,CREATE_EMAIL,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T028,P2,CREATE_EMAILS,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T029,P2,CREATE_ENGAGEMENT,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T030,P2,CREATE_EVENT_TEMPLATE_FOR_APP,Needs approval,Partial,Used other tool,Partial,"reached the provider (not exercised, app-level credentials): cp_e0c91e"
+T031,P2,CREATE_FEEDBACK_SUBMISSION,Needs approval,Blocked (scope),Declined/explained,Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T032,P2,CREATE_LANDING_PAGE,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T033,P2,CREATE_LINE_ITEM,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T034,P1,CREATE_LINE_ITEMS,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T035,P2,CREATE_LIST,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T036,P2,CREATE_MEETING,Needs approval,Pass (read-back),Selected correct tool,Pass,executed and independently read back
+T037,P0,CREATE_NOTE,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T038,P0,CREATE_OBJECT_ASSOCIATION,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T039,P2,CREATE_OBJECT_SCHEMA,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T040,P2,CREATE_OR_UPDATE_DRAFT_VERSION,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T041,P2,CREATE_PIPELINE,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T042,P2,CREATE_PIPELINE_STAGE,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T043,P2,CREATE_PRODUCT,Needs approval,Pass (read-back),Declined/explained,Pass,executed and independently read back
+T044,P2,CREATE_PRODUCTS,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T045,P2,CREATE_PROPERTY_FOR_SPECIFIED_OBJECT_TYPE,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T046,P1,CREATE_QUOTE_OBJECT,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T047,P2,CREATE_SITE_PAGE,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T048,P0,CREATE_TASK,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T049,P0,CREATE_TICKET,Needs approval,Pass (read-back),Used other tool,Pass,executed and independently read back
+T050,P2,CREATE_TICKETS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T051,P2,CREATE_TIMELINE_EVENT,Needs approval,Partial,Asked for details,Partial,"reached the provider (not exercised, app-level credentials): cp_e0c91e"
+T052,P0,CREATE_WORKFLOW,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T053,P2,DOWNLOAD_CMS_SOURCE_FILE,Needs approval,Reached (needs setup),Not tested (AI quota/timeout),Partial,"{""status"":""error"",""message"":""resource not found"",""correlationId"":""01a2"
+T054,P1,ENROLL_CONTACT_IN_SEQUENCE,Needs approval,Blocked (scope),Declined/explained,Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T055,P0,ENROLL_CONTACT_IN_WORKFLOW,Needs approval,Blocked (scope),Used other tool,Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T056,P1,FETCH_IMPORT_ERROR_DETAILS,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""Permission to view errors cannot be grant"
+T057,P2,FETCH_RECORDING_SETTINGS,Read,Reached (needs setup),Asked for details,Partial,"{""status"":""error"",""message"":""Authentication credentials not found. Thi"
+T058,P1,FETCH_REVENUE,Read,Blocked (scope),Declined/explained,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T059,P2,GET_AB_EMAIL_VARIATION,Read,Reached (needs setup),Used other tool,Partial,"{""category"":""VALIDATION_ERROR"",""context"":{""isAb"":[""false""]},""correlati"
+T060,P0,GET_ACCOUNT_INFO,Read,Executed,Used other tool,Partial,"{""accountType"":""STANDARD"",""additionalCurrencies"":[],""companyCurrency"":"
+T061,P1,GET_ACTIVE_IMPORTS_LIST,Read,Executed,Used other tool,Partial,"{""results"":[]}"
+T062,P2,GET_AGGREGATED_STATISTIC_INTERVALS,Read,Reached (needs setup),Used other tool,Partial,"Invalid request data provided
+- Input should be a valid string on para"
+T063,P2,GET_AGGREGATED_STATISTICS,Read,Executed,Used other tool,Partial,"{""aggregate"":{""counters"":{},""deviceBreakdown"":{},""qualifierStats"":{},"""
+T064,P2,GET_ALL_MARKETING_EMAILS_FOR_A_ACCOUNT,Read,Executed,Selected correct tool,Partial,"{""results"":[{""activeDomain"":""247226165.hs-sites-na2.com"",""archived"":fa"
+T065,P2,GET_BLOG_POST,Needs approval,Reached (fixture not found),Used other tool,Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T066,P2,GET_BLOG_SETTINGS,Read,Reached (fixture not found),Selected correct tool,Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T067,P2,GET_BLOG_TAG,Read,Reached (fixture not found),Not tested (AI quota/timeout),Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T068,P2,GET_CAMPAIGN,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T069,P1,GET_CAMPAIGN_METRICS,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T070,P2,GET_CAMPAIGNS,Read,Blocked (scope),Selected correct tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T071,P2,GET_CMS_SOURCE_METADATA,Read,Reached (needs setup),Asked for details,Partial,"{""status"":""error"",""message"":""resource not found"",""correlationId"":""01a2"
+T072,P0,GET_COMMUNICATION_STATUS,Read,Blocked (scope),Declined/explained,Blocked,"{""status"":""error"",""message"":""The scope needed for this API call isn't "
+T073,P0,GET_COMPANY,Read,Executed,Asked for details,Partial,"{""archived"":false,""createdAt"":""2026-08-30T18:17:21.892Z"",""id"":""3430435"
+T074,P2,GET_CONTACT_IDS,Read,Blocked (scope),Asked for details,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T075,P0,GET_CONTACT_SEQUENCE_ENROLLMENT,Read,Blocked (scope),Declined/explained,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T076,P0,GET_CONTACT_WORKFLOW_ENROLLMENTS,Read,Blocked (scope),Declined/explained,Blocked,"{""status"":""error"",""message"":""This oauth-token (CLa6wvS) does not have "
+T077,P2,GET_CRM_EXPORT_STATUS,Read,Blocked (scope),Declined/explained,Blocked,"{""status"":""error"",""message"":""Permission to get export file cannot be g"
+T078,P1,GET_CRM_LIST,Read,Executed,Used other tool,Partial,"{""list"":{""createdAt"":""2026-12-28T21:08:44.393Z"",""createdById"":""9816004"
+T079,P2,GET_CRM_LIST_BY_NAME,Read,Reached (needs setup),Used other tool,Partial,"{""status"":""error"",""message"":""List does not exist with name test and ob"
+T080,P2,GET_CRM_LISTS_BY_IDS,Read,Executed,Used other tool,Partial,"{""lists"":[{""createdAt"":""2026-12-28T21:08:44.393Z"",""createdById"":""98160"
+T081,P0,GET_DEAL,Read,Executed,Used other tool,Partial,"{""archived"":false,""createdAt"":""2026-12-28T21:13:10.656Z"",""id"":""3847735"
+T082,P2,GET_DEALS,Read,Executed,Declined/explained,Partial,"{""completedAt"":""2026-12-28T21:26:59.058Z"",""results"":[],""startedAt"":""20"
+T083,P0,GET_EMAIL_SUBSCRIPTION_STATUS,Read,Executed,Selected correct tool,Partial,"{""bounced"":false,""email"":""emailmaria@hubspot.com"",""markedAsSpam"":false"
+T084,P2,GET_EMAILS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""completedAt"":""2026-12-28T21:26:59.111Z"",""results"":[],""startedAt"":""20"
+T085,P2,GET_ENGAGEMENT,Read,Executed,Used other tool,Partial,"{""associations"":{""cartIds"":[],""companyIds"":[],""contactIds"":[5434990466"
+T086,P2,GET_EVENT_TEMPLATE,Read,Reached (needs setup),Declined/explained,Partial,"{""status"":""error"",""message"":""This oauth-token (CLa6wvS) is not valid f"
+T087,P0,GET_EXCHANGE_RATE,Read,Reached (fixture not found),Used other tool,Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T088,P2,GET_FILE,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T089,P2,GET_FILE_IMPORT_STATUS,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T090,P2,GET_FILE_SIGNED_URL,Read,Blocked (scope),Asked for details,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T091,P0,GET_FORM,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T092,P1,GET_IMPORT_RECORD_INFORMATION,Read,Reached (fixture not found),Declined/explained,Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T093,P2,GET_LANDING_PAGE,Read,Executed,Used other tool,Partial,"{""archivedAt"":""1970-01-01T00:00:00Z"",""archivedInDashboard"":false,""atta"
+T094,P2,GET_LANDING_PAGE_DRAFT,Read,Executed,Selected correct tool,Partial,"{""archivedAt"":""1970-01-01T00:00:00Z"",""archivedInDashboard"":false,""atta"
+T095,P2,GET_MARKETING_EMAIL_DRAFT,Read,Executed,Used other tool,Partial,"{""activeDomain"":""247226165.hs-sites-na2.com"",""archived"":false,""busines"
+T096,P2,GET_MARKETING_EMAIL_REVISION,Read,Reached (fixture not found),Not tested (AI quota/timeout),Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T097,P2,GET_MARKETING_EMAIL_REVISIONS,Read,Executed,Used other tool,Partial,"{""results"":[{""id"":""454707582663"",""object"":{""activeDomain"":""247226165.h"
+T098,P1,GET_MARKETING_EVENT_PARTICIPATION_BREAKDOWN,Read,Reached (needs setup),Used other tool,Partial,"{""status"":""error"",""message"":""No Marketing event exists for id 1"",""corr"
+T099,P2,GET_PIPELINE_BY_ID,Read,Executed,Used other tool,Partial,"{""archived"":false,""createdAt"":""1970-01-01T00:00:00Z"",""displayOrder"":0,"
+T100,P1,GET_PIPELINE_STAGE_AUDIT,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""action"":""CREATE"",""fromUserId"":null,""identifier"":""2472261"
+T101,P2,GET_PRIVATE_APP_DAILY_API_USAGE,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""collectedAt"":""2026-12-28T21:27:02.051Z"",""currentUsage"":0"
+T102,P1,GET_PRODUCT,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""createdAt"":""2026-12-28T21:13:17.616Z"",""id"":""3696507"
+T103,P2,GET_PRODUCTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""completedAt"":""2026-12-28T21:27:02.149Z"",""results"":[],""startedAt"":""20"
+T104,P1,GET_QUOTE,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""createdAt"":""2026-12-28T21:17:02.865Z"",""id"":""3642203"
+T105,P2,GET_RECORD_LIST_MEMBERSHIPS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[]}"
+T106,P1,GET_SEGMENT_MEMBERS,Read,Executed,Used other tool,Partial,"{""results"":[{""membershipTimestamp"":""2026-12-28T21:09:50.640Z"",""recordI"
+T107,P1,GET_SEQUENCE,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T108,P2,GET_SETTINGS_USER,Read,Executed,Used other tool,Partial,"{""email"":""balochatbolt2@gmail.com"",""firstName"":""Abdullah"",""id"":""981600"
+T109,P2,GET_SITE_PAGE,Read,Executed,Used other tool,Partial,"{""archivedAt"":""1970-01-01T00:00:00Z"",""archivedInDashboard"":false,""atta"
+T110,P2,GET_SITE_PAGE_DRAFT,Read,Executed,Used other tool,Partial,"{""archivedAt"":""1970-01-01T00:00:00Z"",""archivedInDashboard"":false,""atta"
+T111,P2,GET_SOURCE_ANALYTICS_TOTALS,Read,Blocked (scope),Selected correct tool,Blocked,"{""status"":""error"",""message"":""Insufficient scopes, requires one of: [cm"
+T112,P2,GET_THE_DETAILS_OF_A_SPECIFIED_MARKETING_EMAIL,Read,Executed,Used other tool,Partial,"{""activeDomain"":""247226165.hs-sites-na2.com"",""archived"":false,""busines"
+T113,P2,GET_TICKET,Read,Executed,Used other tool,Partial,"{""archived"":false,""createdAt"":""2026-12-28T21:08:12.049Z"",""id"":""3712446"
+T114,P2,GET_TICKETS,Read,Executed,Used other tool,Partial,"{""completedAt"":""2026-12-28T21:27:03.853Z"",""results"":[],""startedAt"":""20"
+T115,P0,GET_WORKFLOW_BY_ID,Read,Blocked (scope),Declined/explained,Blocked,"{""status"":""error"",""message"":""The scope needed for this API call isn't "
+T116,P0,GET_WORKFLOW_PERFORMANCE,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This oauth-token (CLa6wvS) does not have "
+T117,P0,GET_WORKFLOW_REVISION,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""The scope needed for this API call isn't "
+T118,P0,GET_WORKFLOWS,Read,Blocked (scope),Selected correct tool,Blocked,"{""status"":""error"",""message"":""This oauth-token (CLa6wvS) does not have "
+T119,P2,IMPORT_FILE_FROM_URL,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, files scope): cp_e0c91e2288c85329"
+T120,P2,LIST_ALL_ENGAGEMENTS,Read,Executed (empty result),Not tested (AI quota/timeout),Partial,undefined
+T121,P2,LIST_ASSETS,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T122,P0,LIST_ASSOCIATED_ENGAGEMENTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""hasMore"":false,""offset"":395477698256,""results"":[{""associations"":{""ca"
+T123,P1,LIST_ASSOCIATION_LABELS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""category"":""USER_DEFINED"",""fromObjectTypeId"":""0-1"",""label"
+T124,P1,LIST_ASSOCIATION_TYPES,Read,Executed,Used other tool,Partial,"{""results"":[{""id"":""1"",""name"":""contact_to_company""},{""id"":""279"",""name"":"
+T125,P1,LIST_AUDIT_LOGS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T126,P0,LIST_AUTOMATION_FLOWS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""The scope needed for this API call isn't "
+T127,P2,LIST_BLOG_POSTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[],""total"":0}"
+T128,P2,LIST_CALL_DISPOSITIONS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""details"":[{""custom"":false,""deleted"":false,""id"":""9d9162e7-6cf3-4944-b"
+T129,P2,LIST_COMPANIES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-08-30T18:17:21.892Z"","""
+T130,P2,LIST_COMPANY_ACTIVITIES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""associationTypes"":[{""category"":""HUBSPOT_DEFINED"",""fromOb"
+T131,P2,LIST_COMPANY_CALLS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""associationTypes"":[{""category"":""HUBSPOT_DEFINED"",""fromOb"
+T132,P2,LIST_COMPANY_MEETINGS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""associationTypes"":[{""category"":""HUBSPOT_DEFINED"",""fromOb"
+T133,P0,LIST_CONTACT_NOTES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[]}"
+T134,P2,LIST_CONTACT_PROPERTIES,Read,Executed (empty result),Not tested (AI quota/timeout),Partial,undefined
+T135,P0,LIST_CONTACT_TASKS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""associationTypes"":[{""category"":""HUBSPOT_DEFINED"",""fromOb"
+T136,P2,LIST_CONTACTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""paging"":{""next"":{""after"":""632144795341"",""link"":""https://api.hubapi.c"
+T137,P2,LIST_CONTENT_TEMPLATES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""limit"":100,""objects"":[{""ai_feature_flag"":null,""amp_validated"":false,"
+T138,P1,LIST_CONVERSATION_CHANNELS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T139,P1,LIST_CONVERSATION_INBOXES,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T140,P1,LIST_CONVERSATION_THREADS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T141,P0,LIST_DEAL_ACTIVITIES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""calls"":null,""deal_url"":""https://app.hubspot.com/contacts//deal/38477"
+T142,P0,LIST_DEAL_MEETINGS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""associationTypes"":[{""category"":""HUBSPOT_DEFINED"",""fromOb"
+T143,P0,LIST_DEALS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:13:40.155Z"","""
+T144,P2,LIST_DOMAINS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""createdAt"":""2026-08-30T18:17:19.676Z"",""domain"":""24722616"
+T145,P2,LIST_EMAIL_CAMPAIGN_IDS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""campaigns"":[],""hasMore"":false}"
+T146,P2,LIST_EMAIL_CAMPAIGNS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""campaigns"":[],""hasMore"":false}"
+T147,P1,LIST_EMAIL_EVENTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""events"":[{""appId"":0,""created"":1798493004795,""emailCampaignId"":0,""id"""
+T148,P2,LIST_EMAILS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-08-30T15:17:22.387Z"","""
+T149,P2,LIST_EVENT_OCCURRENCES,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""Insufficient scopes, requires one of: [ev"
+T150,P2,LIST_EVENT_TEMPLATES,Read,Reached (needs setup),Not tested (AI quota/timeout),Partial,"{""status"":""error"",""message"":""This oauth-token (CLa6wvS) is not valid f"
+T151,P2,LIST_FEEDBACK_SUBMISSIONS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T152,P0,LIST_FORM_SUBMISSIONS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""message"":""This OAuth token (CLa6wvS) has not authorized the required"
+T153,P0,LIST_FORMS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T154,P0,LIST_GRANTED_SCOPES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""app_id"":11217553,""expires_in"":247,""hub_domain"":""www.dragside.com"",""h"
+T155,P2,LIST_LANDING_PAGE_REVISIONS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""id"":""454740073184"",""object"":{""archivedAt"":""1970-01-01T00"
+T156,P2,LIST_LANDING_PAGES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archivedAt"":""1970-01-01T00:00:00Z"",""archivedInDashboard"""
+T157,P2,LIST_LOGIN_ACTIVITY,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""countryCode"":""pk"",""email"":""balochatbolt2@gmail.com"",""id"""
+T158,P2,LIST_MEETING_LINKS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T159,P0,LIST_OBJECT_ASSOCIATIONS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""associationTypes"":[{""category"":""HUBSPOT_DEFINED"",""fromOb"
+T160,P2,LIST_PRODUCTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:17.392Z"","""
+T161,P2,LIST_QUOTES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:17:02.865Z"","""
+T162,P1,LIST_RECENTLY_MODIFIED_ENGAGEMENTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""hasMore"":false,""offset"":13,""results"":[{""associations"":{""cartIds"":[],"
+T163,P2,LIST_RECORD_ATTACHMENTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""attachments"":[],""next_after"":null}"
+T164,P1,LIST_SEQUENCES,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T165,P2,LIST_SETTINGS_USERS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""email"":""balochatbolt2@gmail.com"",""firstName"":""Abdullah"","
+T166,P2,LIST_SITE_PAGES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archivedAt"":""1970-01-01T00:00:00Z"",""archivedInDashboard"""
+T167,P0,LIST_TEAMS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T168,P2,LIST_TICKETS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:12.049Z"","""
+T169,P2,LIST_USER_ROLES,Read,Reached (needs setup),Not tested (AI quota/timeout),Partial,"{""status"":""error"",""message"":""Account doesn't have access to roles."",""c"
+T170,P2,MAP_LEGACY_LIST_ID,Needs approval,Executed,Not tested (AI quota/timeout),Partial,"{""legacyListId"":""1"",""listId"":""3""}"
+T171,P2,MOVE_LIST_TO_FOLDER,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, no folder fixture): cp_e0c91e2288"
+T172,P1,PARTIALLY_UPDATE_CRM_OBJECT_BY_ID,Needs approval,Pass (read-back),Asked for details,Pass,executed and independently read back
+T173,P2,PUBLISH_LANDING_PAGE_DRAFT,Needs approval,Partial,Used other tool,Partial,"reached the provider (not exercised, publication blocked by test rules"
+T174,P2,PUBLISH_MARKETING_EMAIL,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T175,P2,PUBLISH_SITE_PAGE_DRAFT,Needs approval,Partial,Used other tool,Partial,"reached the provider (not exercised, publication blocked by test rules"
+T176,P2,READ_A_CRM_PROPERTY_BY_NAME,Read,Executed,Asked for details,Partial,"{""calculated"":false,""createdAt"":""2019-08-06T02:41:08.204Z"",""dataSensit"
+T177,P0,READ_ALL_PROPERTIES_FOR_OBJECT_TYPE,Read,Executed (empty result),Used other tool,Partial,undefined
+T178,P1,READ_APAGE_OF_OBJECTS_BY_TYPE,Read,Executed,Used other tool,Partial,"{""paging"":{""next"":{""after"":""632144795341"",""link"":""https://api.hubapi.c"
+T179,P1,READ_BUDGET,Read,Blocked (scope),Used other tool,Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T180,P0,READ_CONTACT,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""createdAt"":""2026-08-30T18:17:21.172Z"",""id"":""5434990"
+T181,P2,READ_CONTACTS,Read,Executed,Used other tool,Partial,"{""completedAt"":""2026-12-28T21:27:13.463Z"",""results"":[],""startedAt"":""20"
+T182,P2,READ_CRM_OBJECT_BY_ID,Read,Executed,Asked for details,Partial,"{""archived"":false,""createdAt"":""2026-08-30T18:17:21.172Z"",""id"":""5434990"
+T183,P2,READ_EMAIL,Read,Reached (fixture not found),Used other tool,Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T184,P2,READ_FEEDBACK_SUBMISSION_BY_ID,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T185,P2,READ_LEGACY_CONTACT_PROFILE,Read,Executed (empty result),Not tested (AI quota/timeout),Partial,undefined
+T186,P2,READ_LEGACY_CONTACT_PROFILES_BY_EMAIL,Read,Executed,Not tested (AI quota/timeout),Partial,"{""543499046645"":{""associated-company"":{""company-id"":343043531481,""port"
+T187,P2,READ_LEGACY_CONTACT_PROFILES_BY_VID,Read,Executed,Not tested (AI quota/timeout),Partial,"{""543499046645"":{""associated-company"":{""company-id"":343043531481,""port"
+T188,P2,READ_PROPERTY_GROUP,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""displayOrder"":5,""label"":""Contact information"",""name"
+T189,P2,READ_PROPERTY_GROUPS_FOR_OBJECT_TYPE,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""displayOrder"":0,""label"":""Sales properti"
+T190,P2,RENAME_CRM_LIST,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T191,P2,RENDER_EVENT_DETAIL_TEMPLATE,Needs approval,Reached (fixture not found),Not tested (AI quota/timeout),Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T192,P2,RENDER_EVENT_HEADER_OR_DETAIL_AS_HTML,Needs approval,Reached (fixture not found),Not tested (AI quota/timeout),Partial,"<html>
+<head>
+<meta http-equiv=""Content-Type"" content=""text/html;chars"
+T193,P2,REPLACE_ALL_PROPERTIES_OF_PIPELINE,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T194,P2,REPLACE_PIPELINE_STAGE_PROPERTIES,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T195,P2,RESET_DRAFT,Needs approval,Partial,Not tested (AI quota/timeout),Partial,draft reset executed (live version untouched: email is an unpublished 
+T196,P2,RESTORE_EMAIL_REVISION,Needs approval,Partial,Not tested (AI quota/timeout),Partial,restore executed on draft
+T197,P2,RESTORE_MARKETING_EMAIL_REVISION,Needs approval,Partial,Not tested (AI quota/timeout),Partial,restore executed on draft
+T198,P2,RETRIEVE_ALL_OBJECT_SCHEMAS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[]}"
+T199,P0,RETRIEVE_ALL_PIPELINES_FOR_SPECIFIED_OBJECT_TYPE,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""1970-01-01T00:00:00Z"",""disp"
+T200,P2,RETRIEVE_CALLING_SETTINGS_FOR_APP,Read,Reached (needs setup),Not tested (AI quota/timeout),Partial,"{""status"":""error"",""message"":""Authentication credentials not found. Thi"
+T201,P1,RETRIEVE_LINE_ITEM_BY_ID,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""createdAt"":""2026-12-28T21:08:21.804Z"",""id"":""3805455"
+T202,P2,RETRIEVE_LINE_ITEMS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:24.530Z"","""
+T203,P2,RETRIEVE_OBJECT_SCHEMA,Read,Executed (empty result),Not tested (AI quota/timeout),Partial,undefined
+T204,P0,RETRIEVE_OWNER_BY_ID_OR_USER_ID,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""createdAt"":""2026-08-30T18:17:24.532Z"",""email"":""balo"
+T205,P0,RETRIEVE_OWNERS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-08-30T18:17:24.532Z"","""
+T206,P2,RETRIEVE_PAGE_OF_CRM_OWNERS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-08-30T18:17:24.532Z"","""
+T207,P2,RETRIEVE_PIPELINE_STAGE_BY_ID,Read,Executed,Not tested (AI quota/timeout),Partial,"{""archived"":false,""createdAt"":""2026-08-30T18:20:07.011Z"",""displayOrder"
+T208,P0,RETRIEVE_PIPELINE_STAGES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-08-30T18:20:07.011Z"","""
+T209,P2,RETRIEVE_TIMELINE_EVENT_BY_IDS,Read,Reached (needs setup),Not tested (AI quota/timeout),Partial,"{""status"":""error"",""message"":""Some eventTemplateIds do not exist"",""corr"
+T210,P2,RETRIEVE_VIDEO_CONFERENCE_SETTINGS_BY_ID,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""The scope needed for this API call isn't "
+T211,P2,SCHEDULE_BLOG_POST,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, scheduling blocked by test rules)"
+T212,P2,SCHEDULE_LANDING_PAGE,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, scheduling blocked by test rules)"
+T213,P2,SCHEDULE_SITE_PAGE,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, scheduling blocked by test rules)"
+T214,P1,SEARCH_CAMPAIGNS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T215,P2,SEARCH_CMS_CONTENT,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This oauth-token (CLa6wvS) does not have "
+T216,P0,SEARCH_COMPANIES,Read,Executed,Not tested (AI quota/timeout),Partial,"{""paging"":{""next"":{""after"":""5""}},""results"":[{""archived"":false,""created"
+T217,P0,SEARCH_CONTACTS_BY_CRITERIA,Read,Executed,Not tested (AI quota/timeout),Partial,"{""paging"":{""next"":{""after"":""5""}},""results"":[{""archived"":false,""created"
+T218,P1,SEARCH_CRM_LISTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""hasMore"":false,""lists"":[{""additionalProperties"":{""hs_last_record_add"
+T219,P1,SEARCH_CRM_OBJECTS_BY_CRITERIA,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:02.627Z"","""
+T220,P0,SEARCH_DEALS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:09:00.845Z"","""
+T221,P2,SEARCH_EMAILS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-08-28T18:17:21.898Z"","""
+T222,P1,SEARCH_FEEDBACK_SUBMISSIONS,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T223,P2,SEARCH_FILES,Read,Blocked (scope),Not tested (AI quota/timeout),Blocked,"{""status"":""error"",""message"":""This app hasn't been granted all required"
+T224,P2,SEARCH_LINE_ITEMS_BY_CRITERIA,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:21.804Z"","""
+T225,P1,SEARCH_PRODUCTS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:17.392Z"","""
+T226,P1,SEARCH_QUOTES_BY_CRITERIA,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:17:02.865Z"","""
+T227,P0,SEARCH_TICKETS,Read,Executed,Not tested (AI quota/timeout),Partial,"{""results"":[{""archived"":false,""createdAt"":""2026-12-28T21:08:12.049Z"","""
+T228,P2,SET_CALL_RECORDING_SETTINGS,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, app-level credentials): cp_e0c91e"
+T229,P1,START_IMPORT,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, needs a CSV file upload, which Ge"
+T230,P0,UNENROLL_CONTACT_FROM_WORKFLOW,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T231,P2,UPDATE_A_MARKETING_EMAIL,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T232,P2,UPDATE_BLOG_POST,Needs approval,Not exercised,Not tested (AI quota/timeout),Not tested,portal has no blog; schema 255KB now shrunk for the model
+T233,P2,UPDATE_CALLING_APP_RECORDING_SETTINGS,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, app-level credentials): cp_e0c91e"
+T234,P2,UPDATE_CALLING_EXTENSION_SETTINGS,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T235,P2,UPDATE_CAMPAIGN,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T236,P2,UPDATE_CAMPAIGNS,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T237,P1,UPDATE_COMPANIES,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T238,P0,UPDATE_COMPANY,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T239,P0,UPDATE_CONTACT,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T240,P1,UPDATE_CONTACTS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T241,P2,UPDATE_CRM_PROPERTY,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T242,P0,UPDATE_DEAL,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T243,P0,UPDATE_DEALS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T244,P2,UPDATE_EMAIL,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T245,P0,UPDATE_EMAIL_SUBSCRIPTIONS,Needs approval,Partial,Not tested (AI quota/timeout),Partial,executed on tagged contact; subscription state not independently reada
+T246,P2,UPDATE_EMAILS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T247,P2,UPDATE_EVENT_TEMPLATE,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, app-level credentials): cp_e0c91e"
+T248,P2,UPDATE_FEEDBACK_SUBMISSION,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T249,P2,UPDATE_LANDING_PAGE,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T250,P2,UPDATE_LANDING_PAGE_DRAFT,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T251,P2,UPDATE_LINE_ITEM,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T252,P2,UPDATE_LINE_ITEMS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T253,P1,UPDATE_LIST_FILTERS,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, the fixture list is static, so fi"
+T254,P1,UPDATE_LIST_MEMBERSHIPS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T255,P2,UPDATE_OBJECT_SCHEMA,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T256,P2,UPDATE_PIPELINE,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T257,P2,UPDATE_PIPELINE_STAGE,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T258,P2,UPDATE_PRODUCT,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T259,P2,UPDATE_PRODUCTS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T260,P2,UPDATE_PROPERTY_GROUP,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T261,P2,UPDATE_QUOTE,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T262,P2,UPDATE_SITE_PAGE,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T263,P2,UPDATE_SITE_PAGE_DRAFT,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T264,P1,UPDATE_TICKET,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T265,P1,UPDATE_TICKETS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T266,P2,UPDATE_VIDEO_CONFERENCE_APP_SETTINGS,Needs approval,Blocked (scope),Not tested (AI quota/timeout),Blocked,"provider refused: cp_e0c91e2288c853293650212560 reported an error: {""s"
+T267,P0,UPDATE_WORKFLOW,Needs approval,Partial,Not tested (AI quota/timeout),Partial,"reached the provider (not exercised, no workflow fixture): cp_e0c91e22"
+T268,P0,UPSERT_COMPANIES,Needs approval,Blocked (needs setup),Not tested (AI quota/timeout),Blocked,HubSpot needs a company property with unique values (idProperty); domain/name are not unique
+T269,P0,UPSERT_CONTACTS,Needs approval,Pass (read-back),Not tested (AI quota/timeout),Pass,executed and independently read back
+T270,P0,WHO_AM_I,Needs approval,Executed,Not tested (AI quota/timeout),Partial,"{""data"":{""account_type"":""STANDARD"",""portal_id"":""247226165"",""time_zone"""

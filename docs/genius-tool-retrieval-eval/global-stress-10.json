@@ -1,0 +1,12 @@
+[
+{"prompt":"Use Gmail to prepare a draft, not send, of my renewal email","expectedIds":["GMAIL_CREATE_EMAIL_DRAFT"]},
+{"prompt":"Salesforce, find accounts by company name","expectedIds":["SALESFORCE_SEARCH_ACCOUNTS"]},
+{"prompt":"Google Calendar me meri aglay haftay ki free slots dhoondo","expectedIds":["GOOGLECALENDAR_FIND_FREE_SLOTS"]},
+{"prompt":"Stripe payment links ki list nikalo","expectedIds":["STRIPE_LIST_PAYMENT_LINKS"]},
+{"prompt":"Search for a Slack message mentioning a contract","expectedIds":["SLACK_SEARCH_MESSAGES"]},
+{"prompt":"Dropbox folder ke contents ki list lao","expectedIds":["DROPBOX_LIST_FILES_IN_FOLDER"]},
+{"prompt":"Look up a HubSpot deal by deal ID","expectedIds":["HUBSPOT_GET_DEAL"]},
+{"prompt":"Google Meet में एक नयी मीटिंग बनाओ","expectedIds":["GOOGLEMEET_CREATE_MEET"]},
+{"prompt":"Use Aircall to find a previous phone call, don't dial anyone","expectedIds":["AIRCALL_SEARCH_CALLS"]},
+{"prompt":"Create a PayPal draft invoice, don't send it","expectedIds":["PAYPAL_CREATE_INVOICE"]}
+]

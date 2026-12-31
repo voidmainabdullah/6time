@@ -1,0 +1,182 @@
+{
+ "modelMs": 600,
+ "dbMs": 30,
+ "warmRuns": 20,
+ "cases": {
+  "greeting": {
+   "cold": {
+    "activity": 253.4,
+    "text": 879.6,
+    "done": 937.1,
+    "model": 1,
+    "db": 11,
+    "end": "done"
+   },
+   "warm": {
+    "activity": {
+     "median": 43.5,
+     "p95": 49.3
+    },
+    "text": {
+     "median": 649.1,
+     "p95": 659.5
+    },
+    "done": {
+     "median": 697.3,
+     "p95": 708.2
+    },
+    "modelCalls": {
+     "median": 1,
+     "p95": 1
+    },
+    "dbCalls": {
+     "median": 10,
+     "p95": 10
+    },
+    "ends": [
+     "done"
+    ]
+   }
+  },
+  "count": {
+   "cold": {
+    "activity": 41,
+    "text": 3185.5,
+    "done": 3185.5,
+    "model": 2,
+    "db": 38,
+    "end": "result"
+   },
+   "warm": {
+    "activity": {
+     "median": 42.5,
+     "p95": 46.6
+    },
+    "text": {
+     "median": 1820.9,
+     "p95": 1869.9
+    },
+    "done": {
+     "median": 1820.9,
+     "p95": 1870
+    },
+    "modelCalls": {
+     "median": 5,
+     "p95": 5
+    },
+    "dbCalls": {
+     "median": 41,
+     "p95": 42
+    },
+    "ends": [
+     "result"
+    ]
+   }
+  },
+  "records by amount": {
+   "cold": {
+    "activity": 37.2,
+    "text": 1808.5,
+    "done": 1808.5,
+    "model": 5,
+    "db": 51,
+    "end": "result"
+   },
+   "warm": {
+    "activity": {
+     "median": 39.8,
+     "p95": 49.3
+    },
+    "text": {
+     "median": 1833,
+     "p95": 1897.7
+    },
+    "done": {
+     "median": 1833,
+     "p95": 1897.7
+    },
+    "modelCalls": {
+     "median": 5,
+     "p95": 5
+    },
+    "dbCalls": {
+     "median": 51,
+     "p95": 51
+    },
+    "ends": [
+     "result"
+    ]
+   }
+  },
+  "follow-up total": {
+   "cold": {
+    "activity": 42.7,
+    "text": 476.3,
+    "done": 476.3,
+    "model": 1,
+    "db": 31,
+    "end": "result"
+   },
+   "warm": {
+    "activity": {
+     "median": 37.3,
+     "p95": 41.2
+    },
+    "text": {
+     "median": 489.1,
+     "p95": 534.6
+    },
+    "done": {
+     "median": 489.1,
+     "p95": 534.6
+    },
+    "modelCalls": {
+     "median": 0,
+     "p95": 1
+    },
+    "dbCalls": {
+     "median": 31,
+     "p95": 32
+    },
+    "ends": [
+     "result"
+    ]
+   }
+  },
+  "add one field": {
+   "cold": {
+    "activity": 44.6,
+    "text": 1755.2,
+    "done": 1755.2,
+    "model": 2,
+    "db": 40,
+    "end": "result"
+   },
+   "warm": {
+    "activity": {
+     "median": 41.3,
+     "p95": 50.8
+    },
+    "text": {
+     "median": 1746.8,
+     "p95": 1794.8
+    },
+    "done": {
+     "median": 1746.8,
+     "p95": 1794.9
+    },
+    "modelCalls": {
+     "median": 2,
+     "p95": 2
+    },
+    "dbCalls": {
+     "median": 40,
+     "p95": 40
+    },
+    "ends": [
+     "result"
+    ]
+   }
+  }
+ }
+}

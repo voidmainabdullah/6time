@@ -1,0 +1,185 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`code-owned prompt release foundation > records chat, classifier, data, schema, shared integrity and structured prompt versions in the release manifest 1`] = `
+[
+  {
+    "id": "genius.chat-defer",
+    "output": "text",
+    "sha256": "829f982b4f449ec6c62bbc66e8fce86a35c630eb27696ccd30501f7c24ba068a",
+    "version": "1.1.0",
+  },
+  {
+    "id": "genius.chat-general",
+    "output": "text",
+    "sha256": "a298a033750ab68020136050948a0e7b2e1dbec954c5cab7a85fc35d4aa9fd8b",
+    "version": "1.1.0",
+  },
+  {
+    "id": "genius.data-assistant",
+    "output": "tools",
+    "sha256": "6351e0fa1d718fcc6284c1b9ec1aad798458f725da8f6019652eee11871fb784",
+    "version": "1.3.0",
+  },
+  {
+    "id": "genius.fast-router",
+    "output": "enum",
+    "sha256": "9660927cab01eac39072989127e1f7fc5a402f9791ba23327b36fd079b372e1a",
+    "version": "1.1.0",
+  },
+  {
+    "id": "genius.prompt-integrity",
+    "output": "text",
+    "sha256": "13248c0d5219f10da23f5be56478fd006143b3321f496311a5780f660b785935",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.schema-proposal",
+    "output": "json",
+    "sha256": "271ec21137e109b80469bbeceaa453c77508dc60ce0006287dec2b0503f36d1f",
+    "version": "1.2.0",
+  },
+  {
+    "id": "genius.structured.answer.generate",
+    "output": "json",
+    "sha256": "991e0d284cdac6da75ba36916990b554b3e2457b2e47b5ef97ca52625963867b",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.answer.repair",
+    "output": "json",
+    "sha256": "23efe016ec45bbb2e0afe6e2450476e2c859640b27e61fb9e8bb215b6ac4958b",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.blueprint.generate",
+    "output": "json",
+    "sha256": "42f9239a5e0ab0f1442cd8743454c635f31bfa984bad5a85ef26fedb5b7dae18",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.blueprint.repair",
+    "output": "json",
+    "sha256": "ff6426ebe84b124530a1e27aafb8e54a8e2a7fc69a5458abd772108247c61b50",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.config.generate",
+    "output": "json",
+    "sha256": "91fa52b3785848027bffa235f6407e78735c730e38e731206b8d5f720ca9197b",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.config.repair",
+    "output": "json",
+    "sha256": "5d9eb68284c5b2ee75eca8630026c0dfeb1840d02f2c6b1bd1410e5e92d5a6cd",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.extend.generate",
+    "output": "json",
+    "sha256": "59a51d94e762eccc4c147ad055f76cf251f88f4b3e7c6fa6e9cb665d40acf217",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.extend.repair",
+    "output": "json",
+    "sha256": "59a51d94e762eccc4c147ad055f76cf251f88f4b3e7c6fa6e9cb665d40acf217",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.extract.generate",
+    "output": "json",
+    "sha256": "b3045a879a5e8bd6d00e5cdcb7c5e6f02174ad6e93e84226719ce1449e5287ed",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.extract.repair",
+    "output": "json",
+    "sha256": "b3045a879a5e8bd6d00e5cdcb7c5e6f02174ad6e93e84226719ce1449e5287ed",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.fragment.generate",
+    "output": "json",
+    "sha256": "d98fd9c42e1b4bec18bdb6b6de371f315b65125a9962a2ff259b7be895894ae2",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.fragment.repair",
+    "output": "json",
+    "sha256": "d98fd9c42e1b4bec18bdb6b6de371f315b65125a9962a2ff259b7be895894ae2",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.operate.generate",
+    "output": "json",
+    "sha256": "ecfc6a8ac63ea67a627429c856da11038734a2866b9fcdc25e094bfee0faf4cb",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.operate.repair",
+    "output": "json",
+    "sha256": "ecfc6a8ac63ea67a627429c856da11038734a2866b9fcdc25e094bfee0faf4cb",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.patch.generate",
+    "output": "json",
+    "sha256": "0db499e2d43f6872a0bab187763719cbcd7df7d9cdee86f44e1c359c9e8d6262",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.patch.repair",
+    "output": "json",
+    "sha256": "0a697d28e6d5ffb020603793f65c9ce1fe346f9c696815348ca5f38e97e9c3fe",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.queryspec.generate",
+    "output": "json",
+    "sha256": "297533d053da0bf990468969885b74b86da5cd4cbdb9530ea39617895a2d9b47",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.queryspec.repair",
+    "output": "json",
+    "sha256": "297533d053da0bf990468969885b74b86da5cd4cbdb9530ea39617895a2d9b47",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.route.generate",
+    "output": "json",
+    "sha256": "aa726ad7ad1f7526406d075948efd922800025063a014847421ec7ffcab50776",
+    "version": "2.0.0",
+  },
+  {
+    "id": "genius.structured.route.repair",
+    "output": "json",
+    "sha256": "aa726ad7ad1f7526406d075948efd922800025063a014847421ec7ffcab50776",
+    "version": "2.0.0",
+  },
+]
+`;
+
+exports[`code-owned prompt release foundation > versions the actual active fast-lane prompts 1`] = `
+[
+  {
+    "id": "genius.chat-defer",
+    "output": "text",
+    "sha256": "829f982b4f449ec6c62bbc66e8fce86a35c630eb27696ccd30501f7c24ba068a",
+    "version": "1.1.0",
+  },
+  {
+    "id": "genius.chat-general",
+    "output": "text",
+    "sha256": "a298a033750ab68020136050948a0e7b2e1dbec954c5cab7a85fc35d4aa9fd8b",
+    "version": "1.1.0",
+  },
+  {
+    "id": "genius.fast-router",
+    "output": "enum",
+    "sha256": "9660927cab01eac39072989127e1f7fc5a402f9791ba23327b36fd079b372e1a",
+    "version": "1.1.0",
+  },
+]
+`;
